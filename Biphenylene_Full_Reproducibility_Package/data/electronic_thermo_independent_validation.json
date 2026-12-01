@@ -1,0 +1,37 @@
+{
+  "auditor": "Independent thesis_review agent",
+  "method": "Separate direct raw-band GL64 integration with electron-minus-hole charge neutrality, exact T=0 global filling, normalized spin-two half-zone weights and intervals split at mu0. This file records the independent audit report; the audit program itself is not part of this compact package.",
+  "representative_cases": [
+    "armchair ribbon tension0 at300K and800K",
+    "armchair ribbon tension10 at300K and800K",
+    "zigzag ribbon compression7 at300K and800K",
+    "armchair ribbon tension10 at50K"
+  ],
+  "maximum_reported_absolute_difference": {
+    "delta_U_or_F_eV_cell": 9.5e-14,
+    "S_kB_cell": 3.3e-13,
+    "C_kB_cell": 1.8e-11
+  },
+  "derivative_identity_check": {
+    "temperature_K": 300,
+    "central_increment_K": 0.05,
+    "identities": [
+      "C/kB=(dU/dT)/kB",
+      "C/kB=T d(S/kB)/dT",
+      "S/kB=-(dF/dT)/kB"
+    ],
+    "max_reported_absolute_difference_in_kB_units": 2e-09
+  },
+  "low_temperature_corrected_case": {
+    "geometry": "armchair ribbon nominal tension10%",
+    "temperature_K": 50,
+    "mu_minus_mu0_eV": 0.00253085509661,
+    "delta_U_eV_cell": 3.94642753066e-22,
+    "S_kB_cell": 9.36075415469e-20,
+    "C_kB_cell": 4.16545092881e-18,
+    "delta_F_eV_cell": -8.68093761345e-24,
+    "charge_residual_electrons": 9.7e-34
+  },
+  "status": "PASS after correcting low-temperature total-count and energy-subtraction cancellation",
+  "limits": "This verifies the integration of the specified interpolated frozen spectra, not physical convergence of the underlying DFT or stored reciprocal-space sampling."
+}

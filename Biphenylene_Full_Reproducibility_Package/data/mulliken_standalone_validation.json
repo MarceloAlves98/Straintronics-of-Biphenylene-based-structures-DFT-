@@ -1,0 +1,24 @@
+{
+  "test": "Cache-only regeneration by analyze_frontier_mulliken.py without --repo reproduced each existing CSV byte-for-byte",
+  "passed": true,
+  "csv_sha256": {
+    "mulliken_availability.csv": "71bd74c0cf2a57d1d100ed0180874531c0df444929f5373431c1f1bef760f918",
+    "mulliken_extrema.csv": "dc98b557cc204d29c21ff9a17dcb480a50c96fc456657fbd73b21b8b8272d8f3",
+    "mulliken_extrema_atoms.csv": "9a233fc4fa4628e24b1b2baec5c3b7093645d6c5135fea761ba0eccb7ff65014",
+    "mulliken_group_geometry.csv": "da6478a705cd0cfdc62034735b6a98f66d2296f3e4bef1d87b74a4bfd436da73",
+    "mulliken_runs.csv": "987ebbf404cc18627c7cc541de06e3db8f7702dada764d1025e1949ba72a04a8",
+    "mulliken_states.csv": "ea93500b6a60fe70a250b4007e3945be3346942a8e7970ecf67da5deb2dd0af3"
+  },
+  "cache_sha256": "7d7187c4588bc6b82fe3a2b541c2b383489308ed5b3751a6f9b0fbc2e4df98ca",
+  "independent_raw_population_check": {
+    "cases": [
+      "armchair ribbon tension10 \u0393 n146",
+      "armchair ribbon tension10 Z n145",
+      "zigzag ribbon compression7 \u0393 n147",
+      "zigzag ribbon compression7 Z n146"
+    ],
+    "all_atom_l_vectors_match": true,
+    "AR_Gamma_144_145_complete_cluster_1meV_mean_verified": true,
+    "auditor": "independent thesis_review agent using direct raw line parser"
+  }
+}

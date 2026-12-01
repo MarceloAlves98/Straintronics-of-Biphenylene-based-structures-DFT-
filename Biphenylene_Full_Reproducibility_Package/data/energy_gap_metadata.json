@@ -1,0 +1,44 @@
+{
+  "source_files": {
+    "deformation_energy_summary.csv": "ee13fcc295f7bf0faf04c0bf17490ec82bdad7440df996e6e2754fd914a95f32",
+    "canonical_band_runs.csv": "c91f1dfdf45b27b17c7d0be94b32495f71f6c2f537fe583d5f894316f509f728"
+  },
+  "definitions": {
+    "energy": "(Whole-cell HSE06 uncorrected energy minus same loading-branch zero energy)/N_C. Ribbon numerator includes hydrogen.",
+    "gap": "Signed canonical fixed-index separation, positive for a gap on the declared sampled path. Plot clips overlaps to zero; comparisons use signed values.",
+    "window": "Only sheet/x/strain, ribbons/armchair/strain, ribbons/zigzag/compression, nominal magnitudes 0 through 14 inclusive.",
+    "eligibility": "Within principal window, final SCF and normal completion true, no provisional geometry/reference, and neither descriptive shape nor reference-graph distance screen triggered. All 45 principal states pass; passing is not a stability certificate.",
+    "large_shape_change_screen": "Carbon periodic-plane RMS >=0.10 Angstrom or tube PCA ovality >=0.10. Descriptive screening thresholds only, not critical distortion thresholds.",
+    "reference_graph_distance_screen": "Any new C-C contact below1.85 Angstrom or any tracked reference C-C edge above1.85 Angstrom; not proof of bond formation/breakage.",
+    "threshold": "Minimum recorded energy cost among eligible discrete samples whose signed gap >= target; no interpolation. Exact cost ties choose lowest nominal magnitude then source path.",
+    "pareto": "Positive-gap eligible samples only. Minimise energy cost and maximise signed sampled gap; no other sample may be no worse in both and strictly better in one. Exact ties retained. Comparison tolerance1e-10 in eV/C and eV is numerical roundoff, not uncertainty.",
+    "cross_model_scope": "Descriptive costs of these fixed models relative to their own branch references, with differing dimensionality/composition/geometry routes/numerical settings. Not relative thermodynamic stability, activation barriers, device switching energies or a universal family ranking.",
+    "smearing": "Actual numerical Gaussian widths are retained. The audit of printed energy conventions is not a fixed-width SCF convergence test.",
+    "full_sweep": "All252 states retained with flags as diagnostics; no global0--20 stability Pareto frontier is claimed."
+  },
+  "validation": {
+    "production_rows": 252,
+    "principal_eligible_rows": 45,
+    "canonical_max_gap_error_eV": 1.1102230246251565e-16,
+    "canonical_max_strain_error_pct": 3.552713678800501e-15,
+    "threshold_rows": 12,
+    "pooled_positive_pareto_rows": 7,
+    "principal_max_gap_matches": {
+      "ribbons/armchair/strain": {
+        "nominal_magnitude_pct": 10,
+        "signed_path_gap_eV": 0.3862599999999999
+      },
+      "ribbons/zigzag/compression": {
+        "nominal_magnitude_pct": 7,
+        "signed_path_gap_eV": 0.11541
+      },
+      "sheet/x/strain": {
+        "nominal_magnitude_pct": 9,
+        "signed_path_gap_eV": 0.14315
+      }
+    },
+    "full_sweep_provisional_rows": 21,
+    "full_sweep_large_shape_screen_rows": 8,
+    "full_sweep_reference_graph_screen_rows": 28
+  }
+}

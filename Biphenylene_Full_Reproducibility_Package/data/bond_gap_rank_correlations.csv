@@ -1,0 +1,13 @@
+system,orientation,mode,n_states,nominal_interval,reference_geometry_provisional,rho_D_gap,rho_ECN_gap,rho_angles_gap,interpretation
+nanotubes,armchair,compression,15,0-14%,False,-0.9892857142857142,0.9892857142857142,-0.9892857142857142,descriptive ranks only; shared strain driver
+nanotubes,armchair,strain,15,0-14%,False,0.15714285714285714,-0.15714285714285714,0.1607142857142857,descriptive ranks only; shared strain driver
+nanotubes,zigzag,compression,15,0-14%,False,0.34642857142857136,-0.34642857142857136,0.34642857142857136,descriptive ranks only; shared strain driver
+nanotubes,zigzag,strain,15,0-14%,False,-0.9964285714285712,0.9964285714285712,-0.9892857142857142,descriptive ranks only; shared strain driver
+ribbons,armchair,compression,15,0-14%,False,-1.0,1.0,-1.0,descriptive ranks only; shared strain driver
+ribbons,armchair,strain,15,0-14%,False,0.8964285714285712,-0.8964285714285712,0.8964285714285712,descriptive ranks only; shared strain driver
+ribbons,zigzag,compression,15,0-14%,False,0.5285714285714286,-0.5285714285714286,0.5285714285714286,descriptive ranks only; shared strain driver
+ribbons,zigzag,strain,15,0-14%,True,,,,excluded: provisional zero reference
+sheet,x,compression,15,0-14%,False,-1.0,1.0,-1.0,descriptive ranks only; shared strain driver
+sheet,x,strain,15,0-14%,False,0.7035714285714285,-0.7035714285714285,0.7035714285714285,descriptive ranks only; shared strain driver
+sheet,y,compression,15,0-14%,False,-0.33571428571428563,0.33571428571428563,-0.33571428571428563,descriptive ranks only; shared strain driver
+sheet,y,strain,15,0-14%,False,-1.0,1.0,-1.0,descriptive ranks only; shared strain driver

@@ -1,0 +1,422 @@
+[
+  {
+    "path": "AIMS-run/compress/Compress-x/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "lattice": [
+      [
+        3.73532172,
+        2e-08,
+        -5.54e-06
+      ],
+      [
+        1e-08,
+        4.48555813,
+        3e-08
+      ],
+      [
+        -0.0,
+        -0.0,
+        40.26250673
+      ]
+    ],
+    "n_atoms": {
+      "C": 6
+    },
+    "extent_xyz": [
+      2.287353024002859,
+      3.042829986259577,
+      3.4128123900245555e-06
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/compress/Compress-y/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "lattice": [
+      [
+        3.73532172,
+        2e-08,
+        -5.54e-06
+      ],
+      [
+        1e-08,
+        4.48555813,
+        3e-08
+      ],
+      [
+        -0.0,
+        -0.0,
+        40.26250673
+      ]
+    ],
+    "n_atoms": {
+      "C": 6
+    },
+    "extent_xyz": [
+      2.287353024002859,
+      3.042829986259577,
+      3.4128123900245555e-06
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/nanotubes/armchair/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        55.11782964,
+        0.0,
+        0.0
+      ],
+      [
+        -0.02035906,
+        55.11765158,
+        0.0
+      ],
+      [
+        -0.00335835,
+        -0.00044683,
+        3.75730167
+      ]
+    ],
+    "n_atoms": {
+      "C": 48
+    },
+    "extent_xyz": [
+      11.55444153704407,
+      11.546406650946437,
+      2.3118141384291855
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/nanotubes/armchair/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        55.11782964,
+        0.0,
+        0.0
+      ],
+      [
+        -0.02035906,
+        55.11765158,
+        0.0
+      ],
+      [
+        -0.00335835,
+        -0.00044683,
+        3.75730167
+      ]
+    ],
+    "n_atoms": {
+      "C": 48
+    },
+    "extent_xyz": [
+      11.55444153704407,
+      11.546406650946437,
+      2.3118141384291855
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/nanotubes/zigzag/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        52.6787472,
+        0.0,
+        0.0
+      ],
+      [
+        8.82e-05,
+        52.6789731,
+        0.0
+      ],
+      [
+        3.663e-05,
+        1.467e-05,
+        4.51138547
+      ]
+    ],
+    "n_atoms": {
+      "C": 48
+    },
+    "extent_xyz": [
+      9.584170025056569,
+      9.584500309141408,
+      3.060514970304769
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/nanotubes/zigzag/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        52.6787472,
+        0.0,
+        0.0
+      ],
+      [
+        8.82e-05,
+        52.6789731,
+        0.0
+      ],
+      [
+        3.663e-05,
+        1.467e-05,
+        4.51138547
+      ]
+    ],
+    "n_atoms": {
+      "C": 48
+    },
+    "extent_xyz": [
+      9.584170025056569,
+      9.584500309141408,
+      3.060514970304769
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/ribbons/armchair/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        77.91838422,
+        2.565e-05,
+        0.0
+      ],
+      [
+        -0.00013188,
+        3.76052704,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        50.01731979
+      ]
+    ],
+    "n_atoms": {
+      "C": 48,
+      "H": 2
+    },
+    "extent_xyz": [
+      36.90509125677768,
+      2.3094780930935377,
+      0.0
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/ribbons/armchair/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        77.91838422,
+        2.565e-05,
+        0.0
+      ],
+      [
+        -0.00013187,
+        3.76052707,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        50.01731979
+      ]
+    ],
+    "n_atoms": {
+      "C": 48,
+      "H": 2
+    },
+    "extent_xyz": [
+      36.905091256791685,
+      2.3094778858857055,
+      0.0
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/ribbons/zigzag/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        71.48676211,
+        -0.00016962,
+        5.5e-07
+      ],
+      [
+        0.00015781,
+        4.48547888,
+        -0.00038583
+      ],
+      [
+        7.9e-07,
+        -1e-08,
+        49.87237105
+      ]
+    ],
+    "n_atoms": {
+      "C": 48,
+      "H": 4
+    },
+    "extent_xyz": [
+      30.86484922283281,
+      3.041760031660925,
+      0.00917724616416038
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/ribbons/zigzag/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        71.48676211,
+        -0.00016962,
+        5.5e-07
+      ],
+      [
+        0.00016447,
+        4.48602446,
+        -0.00026117
+      ],
+      [
+        7.9e-07,
+        -1e-08,
+        49.87237105
+      ]
+    ],
+    "n_atoms": {
+      "C": 48,
+      "H": 4
+    },
+    "extent_xyz": [
+      30.854618694978914,
+      3.0425064256047403,
+      0.009667202360290617
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/ribbons/zigzag/strain/1.0%/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        71.48676211,
+        -0.00016962,
+        5.5e-07
+      ],
+      [
+        0.00016447,
+        4.48602446,
+        -0.00026117
+      ],
+      [
+        7.9e-07,
+        -1e-08,
+        49.87237105
+      ]
+    ],
+    "n_atoms": {
+      "C": 48,
+      "H": 4
+    },
+    "extent_xyz": [
+      30.854618694978914,
+      3.0425064256047403,
+      0.009667202360290617
+    ],
+    "constraints": [
+      [
+        1,
+        ".true."
+      ],
+      [
+        3,
+        ".true."
+      ]
+    ]
+  },
+  {
+    "path": "AIMS-run/strain/Strain-x-tight/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "lattice": [
+      [
+        3.73532172,
+        2e-08,
+        -5.54e-06
+      ],
+      [
+        1e-08,
+        4.48555813,
+        3e-08
+      ],
+      [
+        0.0,
+        0.0,
+        40.26250673
+      ]
+    ],
+    "n_atoms": {
+      "C": 6
+    },
+    "extent_xyz": [
+      2.287353024002859,
+      3.0428299862595765,
+      3.4128123900245555e-06
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/strain/Strain-x/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "lattice": [
+      [
+        3.73532172,
+        2e-08,
+        -5.54e-06
+      ],
+      [
+        1e-08,
+        4.48555813,
+        3e-08
+      ],
+      [
+        -0.0,
+        -0.0,
+        40.26250673
+      ]
+    ],
+    "n_atoms": {
+      "C": 6
+    },
+    "extent_xyz": [
+      2.287353024002859,
+      3.042829986259577,
+      3.4128123900245555e-06
+    ],
+    "constraints": []
+  },
+  {
+    "path": "AIMS-run/strain/Strain-y/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "lattice": [
+      [
+        3.73532172,
+        2e-08,
+        -5.54e-06
+      ],
+      [
+        1e-08,
+        4.48555813,
+        3e-08
+      ],
+      [
+        -0.0,
+        -0.0,
+        40.26250673
+      ]
+    ],
+    "n_atoms": {
+      "C": 6
+    },
+    "extent_xyz": [
+      2.287353024002859,
+      3.042829986259577,
+      3.4128123900245555e-06
+    ],
+    "constraints": []
+  }
+]

@@ -1,0 +1,208 @@
+\documentclass[10pt]{article}
+\input{preamble}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{Supplementary Information\\[8pt]\large\manuscripttitle}
+\author{\parbox{0.96\linewidth}{\centering\normalsize\authorline\\[9pt]\small\affiliationblock}}
+\date{16 October 2026 --- author-review draft}
+\begin{document}
+\maketitle
+\section*{Scope and provenance}
+This supplement records the complete nominal 0--20\% loading sweeps used in the manuscript. The repository snapshot is commit \texttt{9506c3207c1b332fb8adab2bf18742e1a0e05216}. It contains 10,450 tracked files and 277 directories with band outputs. Of these, 252 form the canonical electronic-structure sweeps: six model/direction combinations, two loading signs and 21 magnitudes including zero. Repeated zero-reference calculations are counted as archived runs, not as independent physical systems. The other 25 band calculations are retained in the auxiliary-run inventory and are not pooled with the canonical sweeps.
+
+The main comparison uses the nominal 0--14\% interval emphasized by the source plotting notebooks. Every subsequent point through 20\% is reported below and in the machine-readable data, including structurally distorted endpoints. Neither interval should be interpreted as a verified mechanically stable range. All final electronic calculations converge, but this is distinct from precursor force convergence and dynamical stability.
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Numerical settings and zero-input structural parameters.} Values identify the archived models. The sheet has a second in-plane period of 4.48556~\AA. The zigzag-ribbon tension reference is provisional because its precursor did not satisfy the force target.}
+\begin{tabular}{@{}lclll@{}}\toprule
+Model & Cell & Period (\AA) & Final $k$ mesh & Final defaults\\\midrule
+Sheet & C$_6$ & 3.73532 & $24\times24\times1$ & tight\\
+Armchair tube & C$_{48}$ & 3.75730 & $1\times1\times24$ & intermediate\\
+Zigzag tube & C$_{48}$ & 4.51139 & $1\times1\times24$ & intermediate\\
+Armchair ribbon & C$_{48}$H$_2$ & 3.76053 & $1\times24\times1$ & intermediate\\
+Zigzag ribbon & C$_{48}$H$_4$ & 4.48548 / 4.48602 & $1\times24\times1$ & intermediate\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Executed inputs and geometry lineage}
+All 84 final sheet geometries match their HSE06-\texttt{light} relaxation restart. In the one-dimensional set, 167 of 168 final geometries match the PBE-\texttt{light} restart. The nominal $+1\%$ zigzag-ribbon geometry does not exactly match a canonical relaxation endpoint. Additional stages present in the folders therefore cannot be assumed to precede the final band input. The final logs echo the same geometries as the analyzed single-point inputs in all 252 cases.
+
+Forty nanotube tension folders contain extra, undeclared band files. Only the segments requested by the executed control echoed in \texttt{aims.out} are included. Three zero-label nanotube current control files request 200 points, but their executed logs and actual output both use 150; these are metadata edits, not inconsistent electronic spectra. The zero-label cases are armchair-tube compression and zigzag-tube compression/tension. Full path-level flags are in \texttt{canonical\_band\_runs.csv}.
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Zigzag-ribbon tensile precursors without verified force convergence.} These are final logged maximum force components, not residual-force values recomputed at the HSE06 single-point geometry. The configured target is 0.005~eV\,\AA$^{-1}$. The nominal $+1\%$ case also lacks an exact matching relaxation endpoint.}
+\begin{tabular}{@{}rrl@{}}\toprule
+Nominal label (\%) & Last maximum force (eV\,\AA$^{-1}$) & Final HSE06 electronic run\\\midrule
+0 & 0.0132822 & Converged\\
+1 & 0.0132822 & Converged\\
+3 & 0.0169997 & Converged\\
+4 & 0.0341500 & Converged\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Band-edge convention and numerical precision}
+For neutral spin-unpolarized cells, $N_e=6N_{\rm C}+N_{\rm H}$ because the calculations explicitly include carbon core electrons. The band index is $n=N_e/2$: 18 for the sheet, 144 for each nanotube, 145 for the armchair ribbon and 146 for the zigzag ribbon. At every stored wavevector, the eigenvalues are ordered and the signed separation is $\Delta_{\mathcal K}=\min E_{n+1}-\max E_n$. We do not assign band edges from smeared occupation cutoffs. Five decimal places in the data tables preserve extraction precision; they are not an estimate of physical or numerical accuracy. No interpolation is used to determine extrema or critical strains.
+
+All eigenvalues in the figures are referenced to the Fermi level of their own calculation. This convention supports gap comparisons but does not establish absolute band alignment between different structures. The finite set of sheet paths gives an upper bound on a possible global gap. Finite sampling can also overestimate a one-dimensional gap or miss a narrow crossing. Negative separations directly establish overlap within the sampled states.
+
+\clearpage
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/full_signed_sweep.pdf}
+\caption{\textbf{Complete signed band-edge separation across all loading series.} Actual strains are recomputed from the electronic input lattice relative to each series' zero input. Positive values are sampled separations; negative values are band overlap. All nominal magnitudes 0--20\% are shown. Lines guide the eye. The larger final gaps in the zigzag tube and ribbon occur on strongly distorted structures; the four provisional zigzag-ribbon tensile precursors are identified in Supplementary Table~S2 and the full data tables.}\label{fig:full}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Geometry diagnostics for extended deformations.} Spans refer to carbon atoms and are computed from the archived Cartesian coordinates. The largest third-carbon-neighbor distance is a geometric descriptor, not a bond-order or fracture criterion.}
+\begin{tabularx}{\linewidth}{@{}l r X@{}}\toprule
+Model and loading & Nominal magnitude (\%) & Diagnostic\\\midrule
+Zigzag ribbon, compression & 19 & Carbon $z$ span $\approx0.02$~\AA; width 31.06~\AA\\
+Zigzag ribbon, compression & 20 & Carbon $z$ span 4.98~\AA; width 24.84~\AA\\
+Zigzag tube, compression & 19 & Cross-section spans $10.33\times10.33$~\AA\\
+Zigzag tube, compression & 20 & Cross-section spans $8.64\times12.97$~\AA\\
+Zigzag tube, tension & 17 & Largest third-carbon-neighbor distance 1.7829~\AA\\
+Zigzag tube, tension & 18 / 19 / 20 & Corresponding distances 1.8557 / 1.9337 / 2.0188~\AA\\\bottomrule
+\end{tabularx}
+\end{table}
+
+\clearpage
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/sampling_check.pdf}
+\caption{\textbf{Electron-count indexing resolves a misleading HOMO--LUMO estimate.} Armchair nanotube at nominal $+8\%$ (actual $+7.8829\%$). (a) The 150-point axial path. (b) The narrow conduction minimum near fractional $k_z=0.0067114$. Points are stored eigenvalues; straight segments are visual guides. The occupation-defined self-consistent estimate of 0.308774~eV is not a fundamental gap. Fixed band indexing already establishes at least 0.01055~eV overlap from the self-consistent $\Gamma$ and zone-edge states; the denser sampled path refines this to $\Delta_{\mathcal K}=-0.01252$~eV, with a valence maximum at the opposite axial boundary.}\label{fig:sampling}
+\end{figure}
+
+\clearpage
+\section*{Reference connectivity and local geometric descriptors}
+The geometry analysis uses the exact inputs of all 252 final electronic calculations and performs no new DFT or force evaluation. For each loading branch, carbon contacts shorter than 1.80~\AA\ in its zero-input geometry define the reference graph. Edges retain both atom indices and the periodic-image translation; only the physical periodic directions are included. The same edges are followed after fractional-coordinate unwrapping. All baseline edges are shorter than 1.501~\AA, and the nearest excluded contact is at least 2.044~\AA; cutoffs of 1.60 and 2.00~\AA\ therefore recover the same graph. New contacts and long inherited edges are screened separately at 1.85~\AA. These geometric flags do not establish bond formation or rupture.
+
+Reference rings are simple, chordless, zero-winding cycles of length four, six or eight in the explicit periodic-image graph, identified up to translation, cyclic permutation and reversal. Their identities remain fixed during deformation. The respective numbers per cell are $(1,1,1)$ for the sheet, $(8,8,8)$ for each tube, $(8,8,7)$ for the armchair ribbon and $(7,8,7)$ for the zigzag ribbon. Ring-angle changes are measured at the same reference vertices. They differ from the RMS change $A$ of \emph{all} local C--C--C angles, which includes every unordered pair of reference carbon neighbours at each site.
+
+We use the iterative effective coordination number (ECN) convention described and referenced in the main Methods, restricted to the reference carbon shell $G_i^0$. Starting from the shortest reference-shell distance in the current geometry, the weighted mean and weights are iterated as
+\begin{equation}
+w_{ij}^{(t)}=\exp\!\left[1-\left(d_{ij}/\bar d_i^{(t)}\right)^6\right],
+\qquad
+\bar d_i^{(t+1)}=\frac{\sum_{j\in G_i^0}d_{ij}w_{ij}^{(t)}}{\sum_{j\in G_i^0}w_{ij}^{(t)}}.
+\end{equation}
+Iteration stops when $|\bar d_i^{(t+1)}-\bar d_i^{(t)}|<10^{-12}$~\AA, and $\mathrm{ECN}_i=\sum_{j\in G_i^0}w_{ij}$ uses the converged mean. Hydrogen is excluded. Edge and interior sites have two and three reference carbon neighbours, respectively. Uniform scaling leaves this ECN unchanged; unequal bond lengths can lower it without changing connectivity. The plotted site values are members of one periodic calculation, not independent replicates.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/geometry_coordination.pdf}
+\caption{\textbf{Carbon-site coordination weights and bond lengths at selected loading points.} (a--c) Fixed-reference carbon-only ECN and (d--f) its corresponding weighted mean C--C distance for sheet $x$ tension, armchair-ribbon tension and zigzag-ribbon compression. Each column compares the zero reference, the principal sampled gap maximum within nominal 0--14\%, and nominal 14\%; axis labels report actual strain. Circles and squares distinguish interior and edge sites by their zero-state carbon degree. Every carbon site is shown; horizontal offsets only separate coincident points. Lower ECN describes unequal distances within the retained shell, not a measured loss of neighbours.}\label{fig:coordination}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Direction-resolved reference-bond strains at the principal sampled gap maxima.} Entries give the mean of $100(d/d_0-1)$ in percent, followed by the number of distinct periodic-image reference edges in parentheses. Orientation groups use the acute angle to the loading direction in the zero geometry and retain this membership under deformation: axial $0$--$30^\circ$, oblique $30$--$60^\circ$ and transverse $60$--$90^\circ$. Counts describe bonds within one periodic cell, not independent replicates. Values derive from \texttt{bond\_summary.csv} at nominal magnitudes 9, 10 and 7\%, respectively.}\label{tab:directional_bonds}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model and loading & Actual strain (\%) & Axial & Oblique & Transverse\\\midrule
+Sheet $x$, tension & $+8.9964$ & $+11.488$ (2) & $+3.171$ (4) & $-1.748$ (3)\\
+Armchair ribbon, tension & $+9.8772$ & $+12.476$ (16) & $+3.619$ (32) & $-2.024$ (23)\\
+Zigzag ribbon, compression & $-7.7087$ & $-4.325$ (24) & $-1.678$ (32) & $+2.100$ (14)\\\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section*{Shape descriptors and strongly compressed endpoints}
+Shape descriptors use carbon coordinates, with vacuum directions unwrapped at their largest empty fractional interval. Sheet plane residuals refer to the centroidal plane parallel to both periodic lattice vectors. The ribbon plane is the least-squares centroidal plane constrained to contain its exact periodic vector; its normal is the minor eigenvector of the transverse carbon covariance. RMS buckling is the root-mean-square distance to this plane. This constraint prevents a finite fragment from tilting artificially to absorb displacement. For tubes, coordinates are projected perpendicular to the exact axial vector, including lattice shear. With population covariance eigenvalues $\lambda_{\max}$ and $\lambda_{\min}$ of the transverse carbon positions, the equivalent second-moment ellipse has $a=\sqrt{2\lambda_{\max}}$, $b=\sqrt{2\lambda_{\min}}$ and ovality $O=2(a-b)/(a+b)$. Figure~\ref{fig:shape} reports $100O$; this is not a fitted contour or a mechanical stability criterion.
+
+Between nominal compression magnitudes 19 and 20\%, zigzag-ribbon RMS buckling rises from 0.00789 to 1.45653~\AA\ (actual strains $-19.6173$ and $-20.6096\%$). Zigzag-tube ovality rises from 0.00178 to 36.4730\% (actual strains $-19.0509$ and $-20.0503\%$). Their signed separations change from $-0.81021$ to $+1.25560$~eV and from $-0.78775$ to $+0.58289$~eV, respectively. Thus the final positive separations coincide with substantial shape changes. Adjacent archived configurations do not determine a critical buckling strain, a transition pathway or mechanical stability.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/geometry_shape.pdf}
+\caption{\textbf{Shape changes and band separation on the full compression branches.} (a) Carbon RMS displacement from the periodic-compatible plane for the zigzag ribbon. (b) PCA-equivalent ovality of the zigzag tube. (c,d) Corresponding signed path separations, aligned on the same actual-strain axes. All nominal magnitudes 0--20\% are shown without interpolation; straight segments guide the eye. Highlighting identifies the final nominal 19--20\% interval, where both geometry and the electronic spectrum change markedly. The comparison is descriptive and does not establish a causal mechanism or a stable post-buckling phase.}\label{fig:shape}
+\end{figure}
+
+\clearpage
+\section*{Representative band dispersions}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/selected_bands.pdf}
+\caption{\textbf{Representative gap openings, near-touching bands and a buckled endpoint.} (a) Sheet under $x$ tension; (b) stretched armchair ribbon; (c) compressed zigzag ribbon; (d) armchair tube where an occupation-defined HOMO--LUMO estimate suggests a gap but fixed band indexing reveals overlap; (e) compressed zigzag tube with a small sampled separation; (f) strongly buckled zigzag ribbon at the maximum compression label. Panel titles give actual strain, not directory labels. Teal and orange denote bands $n$ and $n+1$; the Fermi level is dashed. Panels use different energy windows. The large endpoint gap in (f) is not evidence of an elastically accessible switching state.}\label{fig:selected}
+\end{figure}
+
+\clearpage
+\section*{Descriptive geometry--spectrum comparisons}
+Table~\ref{tab:geometry_correlations} reports within-branch Spearman ranks over the nominal 0--14\% window. Here $D=100\,\mathrm{std}(d)/\langle d\rangle$ is the population coefficient of variation of reference C--C lengths, ECN is the mean over carbon sites, and $A$ is the RMS change of all local reference C--C--C angles. Geometry and band separation share the imposed strain as a control variable. Consequently, these ranks summarize deterministic sweeps; neither atoms nor strain points are treated as independent experimental replicates.
+
+The four individually provisional zigzag-ribbon tensile inputs are retained and flagged in the data. Because their nominal zero reference lacks verified force convergence, \emph{all 21 states} in this tensile branch also carry a provisional-reference flag and are excluded from the reference-derived rank comparisons. Absolute shape descriptors remain available, but no apparent feature in those provisional coordinates is assigned to a converged buckling transition.
+
+\input{data/bond_correlations_table}
+\FloatBarrier
+
+\clearpage
+\section*{Archived PBE mesh checks}
+The archive contains 72 completed mesh tests: $n=2,4,\ldots,48$ for the sheet and each ribbon. Executed meshes are $n\times n\times1$ for the sheet and $1\times n\times1$ for ribbons. All use PBE and unchanged \texttt{light} species settings within each series. The sheet and zigzag ribbon retain one fixed geometry. The armchair ribbon instead starts from the same input at every mesh and activates \texttt{relax\_geometry trm 0.005} and \texttt{relax\_unit\_cell full}, producing 24 distinct converged final geometries. All electronic blocks converge and all logs terminate normally. Its energy differences therefore include both sampling and geometry changes.
+
+Figure~\ref{fig:k_convergence} and Table~\ref{tab:k_convergence} compare the last uncorrected energy, printed corrected energy and electronic free energy with their respective $n=48$ values, divided by carbon count. Gaussian broadening starts at 0.01~eV and automatically changes to 0.05~eV except for sheet $n=2$ and 4. At $n=24$, uncorrected differences are $-0.08172$, $-0.00262$ and $-0.09264$~meV/C for the sheet, zigzag ribbon and armchair ribbon, respectively. The sequences remain oscillatory, and the finest stored mesh is a comparison reference rather than an exact limit. These are reference-geometry PBE energy checks, not orbital-basis tests or convergence tests for strained HSE06 gaps. Full state-indexed eigenvalue tables are printed only at $\Gamma$; occupation-defined frontier summaries at other wavevectors cannot reconstruct the required fixed-index gap over the full SCF grid.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/k_convergence.pdf}
+\caption{\textbf{Archived PBE energy sensitivity to the executed $k$ mesh.} Signed differences from each series' finest stored mesh, normalized per carbon, are shown for three printed energy conventions. (a,b) Fixed-geometry sheet and zigzag-ribbon calculations. (c) Armchair ribbon relaxed independently at every mesh. Dashed vertical lines identify $n=24$; open squares mark the two sheet calculations that retain 0.01~eV Gaussian broadening instead of 0.05~eV. The symmetric-log ordinate is linear within $\pm0.02$~meV/C. Lines connect archived calculations and do not define a convergence extrapolation.}\label{fig:k_convergence}
+\end{figure}
+\input{data/k_convergence_table}
+\FloatBarrier
+
+\clearpage
+\section*{Energy differences along the archived deformation paths}
+For each of the 252 final HSE06 single-point calculations, we extract the last compact uncorrected total energy and define
+\begin{equation}
+\Delta E_{\rm C}(\varepsilon)=
+\frac{E_{\rm uncorr}(\varepsilon)-E_{\rm uncorr}(0;\text{same branch})}{N_{\rm C}}.
+\end{equation}
+Each loading sign uses its own zero reference. The numerator is the whole-cell energy, including hydrogen for ribbons; the denominator is the carbon count. Composition and executed SCF input settings are constant within each branch. The geometries follow the audited routes above: HSE06-\texttt{light} endpoints for the sheet and predominantly PBE-\texttt{light} endpoints for the one-dimensional structures. No final energy calculation requests forces or further relaxation. The curves consequently describe the archived paths rather than fully relaxed HSE06 elastic energies, and absolute energies are not used to rank different compositions.
+
+The three principal sampled gap maxima have energy differences of 0.133372, 0.186106 and 0.096612~eV/C for sheet $x$ tension, armchair-ribbon tension and zigzag-ribbon compression, respectively (Table~\ref{tab:deformation_selected}). Between nominal compression magnitudes 19 and 20\%, the zigzag-tube and zigzag-ribbon energies decrease by 20.751924 and 80.704130~meV/C while their shapes change markedly (Fig.~\ref{fig:shape}). These adjacent structures have \emph{different imposed strains}. Their energy decrease does not establish that a reshaped structure is favoured over an unreshaped competitor at the same strain, or determine an instability threshold, activation barrier or elastic modulus.
+
+Actual Gaussian widths are 0.05~eV for 240 states and 0.01~eV for 12 states, including both reshaped compression endpoints. The source cache retains the complete width-adjustment history. Replacing the uncorrected relative energies with the printed corrected or electronic-free convention changes them by at most 0.103972 or 0.207944~meV/C, respectively. These algebraic differences are diagnostics, not uncertainty bounds, a fixed-width SCF test or validated thermodynamic free energies. All zigzag-ribbon tensile energies remain available, but their provisional zero reference is marked in the figure and excludes the entire branch from reference-derived correlations.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/deformation_energy_sweeps.pdf}
+\caption{\textbf{HSE06 total-energy differences along the archived deformation paths.} Each tensile and compressive branch uses its own zero-strain calculation and carbon normalization. Stars identify the three principal sampled gap maxima; squares mark the reshaped compression endpoints. The open, dashed zigzag-ribbon tensile curve inherits a provisional zero geometry. All nominal magnitudes 0--20\% are shown at their actual signed strains. These single-point energies do not establish elastic constants, mechanical stability or activation barriers. Occupation-width and energy-convention diagnostics are retained in the accompanying data.}\label{fig:deformation_energy}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Energy differences at selected gap maxima and compression endpoints.} The first three rows are the principal sampled gap maxima within nominal 0--14\%; the remaining rows compare nominal compression magnitudes 19 and 20\%. Each $\Delta E_{\rm C}$ is referenced to its own loading branch. $\Delta_{\mathcal K}$ is the signed sampled band separation, and $\sigma$ is the actual numerical Gaussian width. Values are energy differences along different constrained geometries, not activation energies. Source: \texttt{deformation\_energy\_selected\_points.csv}.}\label{tab:deformation_selected}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model and loading & Actual strain (\%) & $\Delta E_{\rm C}$ (eV/C) & $\Delta_{\mathcal K}$ (eV) & $\sigma$ (eV)\\\midrule
+Sheet $x$, tension & $+8.9964$ & 0.133372 & $+0.14315$ & 0.05\\
+Armchair ribbon, tension & $+9.8772$ & 0.186106 & $+0.38626$ & 0.01\\
+Zigzag ribbon, compression & $-7.7087$ & 0.096612 & $+0.11541$ & 0.05\\
+Zigzag tube, compression & $-19.0509$ & 0.789105 & $-0.78775$ & 0.05\\
+Zigzag tube, compression & $-20.0503$ & 0.768353 & $+0.58289$ & 0.01\\
+Zigzag ribbon, compression & $-19.6173$ & 0.912828 & $-0.81021$ & 0.05\\
+Zigzag ribbon, compression & $-20.6096$ & 0.832124 & $+1.25560$ & 0.01\\\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\clearpage
+\section*{Site character at moving and fixed-wavevector frontier states}
+Figure~\ref{fig:mulliken_sweeps} separates two questions: which atomic environments contribute to the maximum of band $n$ on the original 24-point SCF grid, and how the energy-ordered states at fixed $Z$ and $\Gamma$ change with strain. For each selected state, contributions are averaged over the complete group formed by joining adjacent eigenvalues separated by at most 1~meV at the same wavevector. The data retain a 0.1~meV sensitivity comparison; the four ribbon extrema at the principal gap maxima are single states under both thresholds. The disjoint atom classes are fixed by the zero-state carbon degree and incident reference rings. The remaining three-carbon-neighbour class is 4--6 in the armchair ribbon and 6--8 in the zigzag ribbon, distinct from the two-carbon-neighbour edges.
+
+For armchair tension, the 6--8--8 contribution to the moving SCF-grid valence maximum rises from 2.53\% at zero strain to 57.79\% at the gap maximum, whereas its contribution to band $n$ at fixed $Z$ changes only from 57.71 to 57.79\%. The maximum has moved to a state whose site character was already different. Band $n+1$ at fixed $\Gamma$ instead changes from 2.38 to 58.80\% on the same class. Fixed wavevector therefore separates some changes of extremum location from changes of energy-ordered state character, but does not provide adiabatic tracking through crossings. The original SCF grids do not resolve every extremum on the denser band paths. Signed atomic and angular-momentum contributions are retained without clipping or occupation weighting; negative angular-momentum components can occur even when the displayed atom-class sums are positive. They are not probabilities, transferred charges, bond orders or a unique $\pi/\sigma$ decomposition.
+
+\begin{figure}[p]
+\centering\includegraphics[width=\linewidth]{figures/mulliken_character_sweeps.pdf}
+\caption{\textbf{Site character follows both the motion of band extrema and changes at fixed wavevector.} Armchair-ribbon tension (left) and zigzag-ribbon compression (right) over nominal magnitudes 0--14\%. (a,b) Contributions at the SCF-grid maximum of band $n$; its wavevector can change with strain. (c,d) Band $n$ at fixed $Z$. (e,f) Band $n+1$ at fixed $\Gamma$. Curves are complete 1~meV state-group means, summed over disjoint reference-site classes; hydrogen is retained separately. Dotted lines mark the principal dense-path gap maxima. Actual signed strain is shown, with loading magnitude increasing from left to right in both columns. State indices are energy ordered, not adiabatic orbital labels. All projections use the original 24-point SCF grid and must not be interpreted as dense-path fat bands. Lines join stored calculations only.}\label{fig:mulliken_sweeps}
+\end{figure}
+\FloatBarrier
+
+\input{sections/thermodynamics_supplement}
+
+\section*{Machine-readable data and reproduction}
+\path{data/canonical_band_runs.csv} records the 252 canonical spectra, source paths, electron counts, strain, extrema and provenance flags; \texttt{all\_band\_runs.csv} adds the 25 auxiliary runs. The \texttt{frontier\_bands.npz} cache and manifest retain exact plotted eigenvalues and band indices. Representative geometry inputs support structure-figure regeneration.
+
+The \texttt{band\_competition\_frontier.npz} cache and manifest retain bands $n-2$ through $n+3$, occupations, fractional wavevectors, declared segment identities and original row numbers for all 252 runs. The accompanying \texttt{band\_competition\_*.csv} tables report sampled extrema, endpoint comparisons and changes between adjacent archived states. The \texttt{mulliken\_frontier.npz} cache and manifest preserve signed atom- and angular-momentum-resolved state weights on the original SCF grids for 171 available sources: all 168 one-dimensional runs and sheet $x$ tension at nominal 0, 1 and 2\%. Sheet populations at the principal gap maximum are unavailable. Its availability, state, extrema and atom tables retain source provenance and complete near-degenerate groups at 1~meV, with a 0.1~meV sensitivity comparison. These projections are not dense-path fat bands; total $p$ weight does not distinguish $p_x$, $p_y$, $p_z$ or establish $\pi$ character.
+
+The \texttt{bond\_geometry.npz} cache preserves exact original geometry text, lattices, fractional coordinates and species for all 252 inputs, with source paths and SHA256 hashes in its manifest. Files \texttt{bond\_summary.csv}, \texttt{bond\_atoms.csv}, \texttt{bond\_edges.csv} and \texttt{bond\_rings.csv} provide cell-, site-, edge- and ring-family-level descriptors. Reference graphs, selected-state comparisons, descriptive ranks and validation records are included separately. The \texttt{shape\_geometry.csv} file and JSON metadata contain shape metrics and definitions. Provisional-geometry and provisional-reference flags accompany the derived data.
+
+The \texttt{k\_convergence\_cache.json} file retains extracted settings, energies, completion flags and initial/final geometries for all 72 PBE tests; its run and selected-state CSVs reproduce Fig.~\ref{fig:k_convergence} and Table~\ref{tab:k_convergence}. The compressed \path{deformation_energy_source_cache.json.gz} preserves final HSE energy strings, source line numbers, log hashes, executed inputs, width histories and joined geometry descriptors. Its summary, selected-point, branch-audit, endpoint and correlation tables retain all 252 states and explicit provenance flags.
+
+Scripts \path{analyze_band_competition.py}, \path{analyze_frontier_mulliken.py}, \path{analyze_bond_geometry.py}, \path{analyze_shape_geometry.py}, \path{analyze_k_convergence.py} and \path{analyze_deformation_energy.py} regenerate their analyses from the bundled caches without new DFT. The corresponding plotting scripts redraw the figures, including \path{make_mulliken_character_sweeps.py} for Fig.~\ref{fig:mulliken_sweeps}; the README lists dependencies and commands. Reextracting source data requires the cited repository snapshot. The following full sweep tables use the same canonical CSV as the electronic figures; internal author-review notes are supplied separately.
+
+The thermodynamic extension adds \path{energy_gap_*.csv}, \path{tube_excess_*.csv}, \path{energy_asymmetry_*.csv} and \path{electronic_thermo_*.csv}, together with their compact source caches and validation records. Scripts \path{analyze_energy_gap_tradeoff.py}, \path{analyze_tube_excess_energy.py}, \path{analyze_energy_asymmetry.py} and \path{analyze_electronic_thermo.py} reproduce these analyses; \path{make_thermodynamic_response.py} draws the combined main figure. All quantities are obtained from existing outputs without new DFT or vibrational information.
+
+\input{data/full_sweep_tables}
+\end{document}

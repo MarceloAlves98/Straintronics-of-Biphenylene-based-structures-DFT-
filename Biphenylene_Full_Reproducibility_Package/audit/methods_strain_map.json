@@ -1,0 +1,362 @@
+[
+  {
+    "series": "compress/Compress-x",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.7353217200041082,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.69784696000415,
+    "strain_relative_to_actual_zero_percent": -1.003253877685184
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal_strain_abs": 10,
+    "axial_length": 3.3616790500045646,
+    "strain_relative_to_actual_zero_percent": -10.002958192290134
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.2122711000047777,
+    "strain_relative_to_actual_zero_percent": -14.002826508843668
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal_strain_abs": 20,
+    "axial_length": 2.9881591600051354,
+    "strain_relative_to_actual_zero_percent": -20.002629385244784
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.48555813,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.44093344,
+    "strain_relative_to_actual_zero_percent": -0.99485256252827
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.03721222,
+    "strain_relative_to_actual_zero_percent": -9.995320470855217
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.8577805600000006,
+    "strain_relative_to_actual_zero_percent": -13.99552857873675
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal_strain_abs": 20,
+    "axial_length": 3.58863308,
+    "strain_relative_to_actual_zero_percent": -19.99584051762139
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.7353217200041082,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.7725509400040678,
+    "strain_relative_to_actual_zero_percent": 0.9966804144495134
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.108718850003735,
+    "strain_relative_to_actual_zero_percent": 9.99638472905664
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal_strain_abs": 14,
+    "axial_length": 4.2581268000036046,
+    "strain_relative_to_actual_zero_percent": 13.996253045612406
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal_strain_abs": 20,
+    "axial_length": 4.482238740003424,
+    "strain_relative_to_actual_zero_percent": 19.99605592201825
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.48555813,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.53064926,
+    "strain_relative_to_actual_zero_percent": 1.0052512684747938
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.93437049,
+    "strain_relative_to_actual_zero_percent": 10.005719399739444
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal_strain_abs": 14,
+    "axial_length": 5.11380214,
+    "strain_relative_to_actual_zero_percent": 14.005927284683285
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal_strain_abs": 20,
+    "axial_length": 5.38294962,
+    "strain_relative_to_actual_zero_percent": 20.006239223567924
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.7573031974484783,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.715695970014989,
+    "strain_relative_to_actual_zero_percent": -1.107369441511774
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal_strain_abs": 10,
+    "axial_length": 3.3779055790164687,
+    "strain_relative_to_actual_zero_percent": -10.097604544920735
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.2277765194358286,
+    "strain_relative_to_actual_zero_percent": -14.093264508763692
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal_strain_abs": 20,
+    "axial_length": 3.002582937643495,
+    "strain_relative_to_actual_zero_percent": -20.086754252824235
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.7573031974484783,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.7907605043711308,
+    "strain_relative_to_actual_zero_percent": 0.8904606619282829
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.128550911013505,
+    "strain_relative_to_actual_zero_percent": 9.880696181695825
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal_strain_abs": 14,
+    "axial_length": 4.278679976065668,
+    "strain_relative_to_actual_zero_percent": 13.87635629116244
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal_strain_abs": 20,
+    "axial_length": 4.503873591762389,
+    "strain_relative_to_actual_zero_percent": 19.869846937582626
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.511385470172559,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.463465990312501,
+    "strain_relative_to_actual_zero_percent": -1.0621898788494732
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.0576963503437495,
+    "strain_relative_to_actual_zero_percent": -10.05653635293231
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.8773542903597384,
+    "strain_relative_to_actual_zero_percent": -14.054023625442259
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal_strain_abs": 20,
+    "axial_length": 3.6068412003867185,
+    "strain_relative_to_actual_zero_percent": -20.050254534140755
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.511385470172559,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.553637020306312,
+    "strain_relative_to_actual_zero_percent": 0.9365537574455463
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.959406650281251,
+    "strain_relative_to_actual_zero_percent": 9.930900010004118
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal_strain_abs": 14,
+    "axial_length": 5.139748710271381,
+    "strain_relative_to_actual_zero_percent": 13.928387282649712
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal_strain_abs": 20,
+    "axial_length": 5.410261800257812,
+    "strain_relative_to_actual_zero_percent": 19.924618191645482
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.760527042312486,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.7187643366838374,
+    "strain_relative_to_actual_zero_percent": -1.1105545887250767
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal_strain_abs": 10,
+    "axial_length": 3.380694857355519,
+    "strain_relative_to_actual_zero_percent": -10.100504016676194
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.2304417476976366,
+    "strain_relative_to_actual_zero_percent": -14.096037301433173
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal_strain_abs": 20,
+    "axial_length": 3.0050620982749594,
+    "strain_relative_to_actual_zero_percent": -20.089336827982596
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal_strain_abs": 0,
+    "axial_length": 3.760527072312136,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal_strain_abs": 1,
+    "axial_length": 3.7938908965772358,
+    "strain_relative_to_actual_zero_percent": 0.8872113834985873
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.131960376039098,
+    "strain_relative_to_actual_zero_percent": 9.877160743283486
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal_strain_abs": 14,
+    "axial_length": 4.2822134858272,
+    "strain_relative_to_actual_zero_percent": 13.872693999628849
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal_strain_abs": 20,
+    "axial_length": 4.507593135535839,
+    "strain_relative_to_actual_zero_percent": 19.865993485970957
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.485478899370148,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.406784647404671,
+    "strain_relative_to_actual_zero_percent": -1.7544225205591069
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.006167868145138,
+    "strain_relative_to_actual_zero_percent": -10.685838501933764
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal_strain_abs": 14,
+    "axial_length": 3.8281159585239815,
+    "strain_relative_to_actual_zero_percent": -14.655356888168026
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal_strain_abs": 20,
+    "axial_length": 3.5610381091632806,
+    "strain_relative_to_actual_zero_percent": -20.609634131523336
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal_strain_abs": 0,
+    "axial_length": 4.486024470617435,
+    "strain_relative_to_actual_zero_percent": 0.0
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal_strain_abs": 1,
+    "axial_length": 4.495832555397741,
+    "strain_relative_to_actual_zero_percent": 0.21863645293391798
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal_strain_abs": 10,
+    "axial_length": 4.896447539054767,
+    "strain_relative_to_actual_zero_percent": 9.148926206834606
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal_strain_abs": 14,
+    "axial_length": 5.074498741722253,
+    "strain_relative_to_actual_zero_percent": 13.117946078074393
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal_strain_abs": 20,
+    "axial_length": 5.341575619139618,
+    "strain_relative_to_actual_zero_percent": 19.07147752148639
+  }
+]

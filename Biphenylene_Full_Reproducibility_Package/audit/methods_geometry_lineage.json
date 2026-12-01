@@ -1,0 +1,1764 @@
+[
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/compression",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/armchair/strain",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/compression",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "nanotubes/zigzag/strain",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/compression",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/armchair/strain",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 1,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/compression",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 0,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 1,
+    "matches": []
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 2,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 3,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 4,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 5,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 6,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 7,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 8,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 9,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 10,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 11,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 12,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 13,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 14,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 15,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 16,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 17,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 18,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 19,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "ribbons/zigzag/strain",
+    "nominal": 20,
+    "matches": [
+      "pbe_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 0,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 1,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 2,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 3,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 4,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 5,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 6,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 7,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 8,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 9,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 10,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 11,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 12,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 13,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 14,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 15,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 16,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 17,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 18,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 19,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-x",
+    "nominal": 20,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 0,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 1,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 2,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 3,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 4,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 5,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 6,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 7,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 8,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 9,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 10,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 11,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 12,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 13,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 14,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 15,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 16,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 17,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 18,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 19,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "compress/Compress-y",
+    "nominal": 20,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 0,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 1,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 2,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 3,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 4,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 5,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 6,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 7,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 8,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 9,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 10,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 11,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 12,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 13,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 14,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 15,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 16,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 17,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 18,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 19,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-x",
+    "nominal": 20,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 0,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 1,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 2,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 3,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 4,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 5,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 6,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 7,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 8,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 9,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 10,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 11,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 12,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 13,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 14,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 15,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 16,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 17,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 18,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 19,
+    "matches": [
+      "HSE06_light"
+    ]
+  },
+  {
+    "series": "strain/Strain-y",
+    "nominal": 20,
+    "matches": [
+      "HSE06_light"
+    ]
+  }
+]

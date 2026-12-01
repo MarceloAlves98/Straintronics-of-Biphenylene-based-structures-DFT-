@@ -1,0 +1,10 @@
+{
+  "cache_only_regeneration_exact_csv_hashes": true,
+  "csv_sha256": {
+    "electronic_thermo_results.csv": "73c6597d69bbb76058bbcc4236d32b0d67ef996680d7a27e56b3dbc28a009e77",
+    "electronic_thermo_quadrature_validation.csv": "7f9daabc52c66c362be22cee162101ebbc7cd4e953a719446afa8804dceed15e",
+    "electronic_thermo_k_sensitivity.csv": "0fb6a358f3c46b8f2b970b28fa36ba8f60d2e7abd55a209dbcdd0a228f95ef4c"
+  },
+  "cache_sha256": "4e7d76b79f3efcc1d39b163dcfa170efe05396f0e909b081a7306e94e2770d5a",
+  "note": "No source repository access by cache-only invocation; compact band cache and existing Mulliken all-state cache supply all energies."
+}

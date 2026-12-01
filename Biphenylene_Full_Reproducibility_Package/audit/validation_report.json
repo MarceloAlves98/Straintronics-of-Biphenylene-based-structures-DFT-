@@ -1,0 +1,401 @@
+{
+  "source_commit": "9506c3207c1b332fb8adab2bf18742e1a0e05216",
+  "pdfs": {
+    "author_notes.pdf": {
+      "pages": 5,
+      "bytes": 225085,
+      "sha256": "58a04152a9d1b1047393f5dad467d56220ae0658da69354b82bb57e11709539e"
+    },
+    "figures/bond_electronic_response.pdf": {
+      "pages": 1,
+      "bytes": 40055,
+      "sha256": "d1fdc8062531dd61b2cccd184925090c51890ff531e2a05a9f042ec60f27ac1c"
+    },
+    "figures/deformation_energy_sweeps.pdf": {
+      "pages": 1,
+      "bytes": 31962,
+      "sha256": "ec68f15b64b65ed2e51d5ad7306a1eaa3b5c41195444ec2b0716d25c323d71a8"
+    },
+    "figures/electronic_thermo_k_sensitivity.pdf": {
+      "pages": 1,
+      "bytes": 22588,
+      "sha256": "a42fc89aaba5c45cb773f27e558b164af1515298b0dca77d605956a981dd159a"
+    },
+    "figures/electronic_thermo_maps.pdf": {
+      "pages": 1,
+      "bytes": 55498,
+      "sha256": "63d509646f67a52fbfcc92e0993e2c451ece1393c2b099d13ecd08e271caa1d7"
+    },
+    "figures/energy_asymmetry.pdf": {
+      "pages": 1,
+      "bytes": 52109,
+      "sha256": "74ff0af2fa02aa54552bece0bc3c3023d3a252f9024d9860dc0492f263603778"
+    },
+    "figures/energy_gap_tradeoff.pdf": {
+      "pages": 1,
+      "bytes": 27760,
+      "sha256": "1e7d532a21799e8e583983bc2f3c085cd99fd0b67a14b5dee9239ae51c6eb852"
+    },
+    "figures/frontier_character.pdf": {
+      "pages": 1,
+      "bytes": 34725,
+      "sha256": "6da726a73ea14fc55ba0972fec52b793509ccd51939013ffa7c8a2438449d2ce"
+    },
+    "figures/full_signed_sweep.pdf": {
+      "pages": 1,
+      "bytes": 33302,
+      "sha256": "41b2e80aba88563c1cf058c30d289ef2d0ba0cccec0960f7c49e956ddaf8eff9"
+    },
+    "figures/gap_windows.pdf": {
+      "pages": 1,
+      "bytes": 30066,
+      "sha256": "96b3f648bd4e75991c02010aecdc0a1de2c0e1b9d99481d42ee061c6e3c0968f"
+    },
+    "figures/geometry_coordination.pdf": {
+      "pages": 1,
+      "bytes": 38461,
+      "sha256": "1d717097ba1a44094f00b4ac56beb2568e15dbb388eb00efc816c1b124532755"
+    },
+    "figures/geometry_shape.pdf": {
+      "pages": 1,
+      "bytes": 29264,
+      "sha256": "761f0f88227c73f69691fef73e67f9daf3e89f6112f96252ebe9834e46f243c8"
+    },
+    "figures/k_convergence.pdf": {
+      "pages": 1,
+      "bytes": 32849,
+      "sha256": "7bd420386224461dc85bf518f871b5c703d6d73cc25803edc1e63ec0b759e6fa"
+    },
+    "figures/mulliken_character_sweeps.pdf": {
+      "pages": 1,
+      "bytes": 44509,
+      "sha256": "d0d2e3a4015b5edfe36a3f9e9799f319860c3ae74374e6fcbce7b657934971bb"
+    },
+    "figures/sampling_check.pdf": {
+      "pages": 1,
+      "bytes": 25684,
+      "sha256": "f0b6714b8126d5b4bd68250f12c1999dffe1d30cb588d11955fd48229aaf5a9d"
+    },
+    "figures/selected_bands.pdf": {
+      "pages": 1,
+      "bytes": 38450,
+      "sha256": "7ff71082bf5b5410e4b9313581e70b7bc8c08fbd5e5bfac4a778b77279054897"
+    },
+    "figures/structures.pdf": {
+      "pages": 1,
+      "bytes": 60726,
+      "sha256": "93ca3ddfe5ce882ef96e9632a790ca9b5cfb5375fbf745cf5aab2e6fba64741e"
+    },
+    "figures/thermodynamic_response.pdf": {
+      "pages": 1,
+      "bytes": 39971,
+      "sha256": "96a4a978dd12e3dba52ebb5634909d0458a5f9d43cfb73d10e61de40a5a41b82"
+    },
+    "figures/tube_excess_energy.pdf": {
+      "pages": 1,
+      "bytes": 19157,
+      "sha256": "f25d2256826a836a686719a56042319ec6c3bd4cd9440b69482f4325215c5fc1"
+    },
+    "figures/workflow.pdf": {
+      "pages": 1,
+      "bytes": 23676,
+      "sha256": "700b264a6d9dbf1b1fbc0446fcf9b3ed652992d4e19eeb2245a46e13013439fa"
+    },
+    "figures/zero_bands.pdf": {
+      "pages": 1,
+      "bytes": 42256,
+      "sha256": "4a61cf7748e13857e17968569f3a59067fe711ed97ede8710a18a394d4e5e72d"
+    },
+    "main.pdf": {
+      "pages": 20,
+      "bytes": 682432,
+      "sha256": "3795e938b3de0f7c4c9f3a60593d59db8c7c511fb0879a983253bcd9286137bc"
+    },
+    "supplementary.pdf": {
+      "pages": 33,
+      "bytes": 909616,
+      "sha256": "5dd1d15363a5cc9422ecd03481d645b3e9f4fd9b72efdff5426a54f7f792e22c"
+    }
+  },
+  "images_checked": [
+    {
+      "name": "bond_electronic_response.png",
+      "pixels": [
+        2158,
+        2047
+      ]
+    },
+    {
+      "name": "deformation_energy_sweeps.png",
+      "pixels": [
+        2160,
+        1410
+      ]
+    },
+    {
+      "name": "electronic_thermo_k_sensitivity.png",
+      "pixels": [
+        2160,
+        1440
+      ]
+    },
+    {
+      "name": "electronic_thermo_maps.png",
+      "pixels": [
+        2160,
+        2160
+      ]
+    },
+    {
+      "name": "energy_asymmetry.png",
+      "pixels": [
+        2160,
+        1350
+      ]
+    },
+    {
+      "name": "energy_gap_tradeoff.png",
+      "pixels": [
+        2160,
+        1320
+      ]
+    },
+    {
+      "name": "frontier_character.png",
+      "pixels": [
+        2160,
+        1800
+      ]
+    },
+    {
+      "name": "full_signed_sweep.png",
+      "pixels": [
+        1927,
+        1413
+      ]
+    },
+    {
+      "name": "gap_windows.png",
+      "pixels": [
+        1912,
+        1400
+      ]
+    },
+    {
+      "name": "geometry_coordination.png",
+      "pixels": [
+        2160,
+        1470
+      ]
+    },
+    {
+      "name": "geometry_shape.png",
+      "pixels": [
+        2160,
+        1410
+      ]
+    },
+    {
+      "name": "k_convergence.png",
+      "pixels": [
+        2160,
+        1200
+      ]
+    },
+    {
+      "name": "mulliken_character_sweeps.png",
+      "pixels": [
+        2160,
+        2190
+      ]
+    },
+    {
+      "name": "sampling_check.png",
+      "pixels": [
+        1909,
+        768
+      ]
+    },
+    {
+      "name": "selected_bands.png",
+      "pixels": [
+        1945,
+        1449
+      ]
+    },
+    {
+      "name": "structures.png",
+      "pixels": [
+        2160,
+        1350
+      ]
+    },
+    {
+      "name": "thermodynamic_response.png",
+      "pixels": [
+        2160,
+        1800
+      ]
+    },
+    {
+      "name": "tube_excess_energy.png",
+      "pixels": [
+        2160,
+        840
+      ]
+    },
+    {
+      "name": "workflow.png",
+      "pixels": [
+        2160,
+        1410
+      ]
+    },
+    {
+      "name": "zero_bands.png",
+      "pixels": [
+        2019,
+        1416
+      ]
+    }
+  ],
+  "frontier_arrays": 22,
+  "canonical_rows": 252,
+  "bib_entries": 41,
+  "cited_references": 41,
+  "checks": [
+    "Numeric values and band indices independently cross-checked",
+    "All canonical electronic outputs normal and converged",
+    "Executed band metadata checked for all canonical outputs",
+    "All PDF pages renderable and all figure PNGs complete",
+    "PDF layouts reviewed; label/legend collisions corrected",
+    "No unresolved citations, references or overfull boxes in final LaTeX logs"
+  ],
+  "authorship_reference_update": {
+    "date": "2026-10-16",
+    "all_seven_requested_papers_cited": true,
+    "author_order": [
+      "Marcelo Alves Ferreira",
+      "Christiano Woellner",
+      "Celso Ricardo Caldeira R\u00eago"
+    ],
+    "corresponding_email": "celso.rego@kit.edu",
+    "layout_review": "All 14 main pages rendered and reviewed; revised supplement title page reviewed; final build logs have no unresolved references or overfull boxes."
+  },
+  "declaration_formatting_update": {
+    "date": "2026-10-16",
+    "funding_text_supplied_by_author": true,
+    "no_competing_interests_declaration_inserted": true,
+    "body_and_captions_fully_justified": true,
+    "all_28_document_pages_rendered_and_visually_reviewed": true,
+    "new_geometry_analyses": "Completed in geometry_analysis_update; supersedes the earlier suggestions-only draft."
+  },
+  "geometry_analysis_update": {
+    "date": "2026-10-16",
+    "all_252_final_input_geometries_analyzed": true,
+    "reference_cc_cutoff_A": 1.8,
+    "diagnostic_contact_threshold_A": 1.85,
+    "all_ecn_iterations_converged": true,
+    "provisional_reference_series_excluded_from_correlations": "zigzag-ribbon tension, all 21 states",
+    "new_main_display_items": [
+      "Figure 6: paired signed gaps, bond diversity and ring-angle changes",
+      "Table 2: zero, maximum and nominal 14% states"
+    ],
+    "new_supplementary_display_items": [
+      "Figure S3: site ECN and weighted bond lengths",
+      "Figure S4: shape and compression gaps",
+      "Table S4: direction-resolved bond strain",
+      "Table S5: descriptive rank correlations"
+    ],
+    "main_figures": 6,
+    "main_tables": 2,
+    "main_display_items": 8,
+    "supplementary_figures": 4,
+    "no_new_DFT": true,
+    "validation_files": [
+      "data/bond_validation.json",
+      "data/bond_independent_validation.json",
+      "data/shape_geometry.json"
+    ],
+    "visual_review": "All manuscript, supplement and notes pages inspected; new figure pages inspected at readable resolution; orphan supplementary text page removed; final logs have no unresolved references or overfull boxes."
+  },
+  "electronic_analysis_update": {
+    "date": "2026-10-16",
+    "canonical_band_competition_runs": 252,
+    "mulliken_sources": 171,
+    "mulliken_1D_24point_meshes": 168,
+    "mulliken_sheet_24x24_meshes": 3,
+    "PBE_mesh_tests": 72,
+    "HSE_energy_records": 252,
+    "no_new_DFT": true,
+    "main_figures": 6,
+    "main_tables": 2,
+    "main_display_items": 8,
+    "supplementary_figures": 8,
+    "supplementary_tables": 13,
+    "new_requested_DOIs_verified_and_cited": 7,
+    "GENIUS_framework_primary_DOI": "10.1038/s43246-026-01167-0",
+    "extended_GENIUS_usage_basis": "Author attestation; implementation commit/configuration/run mapping requested in internal notes",
+    "validation_records": [
+      "data/mulliken_validation.json",
+      "data/mulliken_standalone_validation.json",
+      "data/deformation_energy_validation.json",
+      "data/k_convergence_summary.json",
+      "audit/band_competition_findings.md"
+    ],
+    "layout_review": "All 20 manuscript pages, 23 supplement pages and 4 author-note pages rendered and visually inspected; key new figure pages checked at readable resolution. No clipping or label collisions; final logs have no unresolved references, citations or overfull boxes."
+  },
+  "history_note": "Earlier named update blocks describe historical revisions; current files are indexed in pdfs and thermodynamic_and_narrative_update.",
+  "thermodynamic_and_narrative_update": {
+    "date": "2026-10-16",
+    "no_new_DFT": true,
+    "no_vibrational_input": true,
+    "energy_gap_principal_states": 45,
+    "tube_excess_stage_endpoints": 6,
+    "asymmetry_source_states": 150,
+    "asymmetry_matched_rows": 705,
+    "electronic_thermal_geometries": 168,
+    "temperature_grid_K": [
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800
+    ],
+    "electronic_thermal_rows": 10752,
+    "main_figures": 6,
+    "main_tables": 2,
+    "main_display_items": 8,
+    "supplementary_figures": 14,
+    "supplementary_tables": 17,
+    "main_body_approx_words_excluding_methods_captions_abstract_references": 4250,
+    "abstract_approx_words": 191,
+    "narrative": "Observed gap windows \u2192 paired bond redistribution \u2192 competing band extrema and site character \u2192 static energetic context \u2192 gap-target cost and frozen-spectrum thermal consequences. Repeated limitations consolidated; title and conclusion aligned.",
+    "thermal_independent_validation": "Stable fixed-N charge neutrality, global T=0 filling, spin/half-zone normalization, raw-band quadrature and thermodynamic identities independently verified. Exact cache reproduction confirmed.",
+    "main_entropy_map_flagged_cells": 7,
+    "main_entropy_map_cells": 480,
+    "scope": "Electronic thermal corrections from frozen spectra; static reference and deformation energies. No lattice thermodynamics or finite-temperature phase stability.",
+    "validation_files": [
+      "data/energy_gap_metadata.json",
+      "data/tube_excess_validation.json",
+      "data/energy_asymmetry_summary.json",
+      "data/electronic_thermo_validation.json",
+      "data/electronic_thermo_independent_validation.json",
+      "data/electronic_thermo_standalone_validation.json"
+    ],
+    "visual_review": "All20main,33supplementary,5author-note pages rendered and inspected, with new figures and tables inspected at full-page resolution; final logs have no unresolved references/citations or overfull boxes.",
+    "clean_package_build": true,
+    "clean_build_result": "All three PDFs built from an extracted ZIP without source repository access; final logs contain no unresolved citations/references or overfull boxes."
+  }
+}

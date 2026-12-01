@@ -1,0 +1,835 @@
+{
+  "10.1103/PhysRev.137.A1441": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          16
+        ]
+      ],
+      "date-time": "2026-10-16T06:38:31Z",
+      "timestamp": 1792132711681,
+      "version": "4.4.0"
+    },
+    "reference-count": 3,
+    "publisher": "American Physical Society (APS)",
+    "issue": "5A",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              1965,
+              3,
+              1
+            ]
+          ],
+          "date-time": "1965-03-01T00:00:00Z",
+          "timestamp": -152668800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://link.aps.org/licenses/aps-default-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "DOI": "10.1103/physrev.137.a1441",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          7,
+          27
+        ]
+      ],
+      "date-time": "2002-07-27T00:11:20Z",
+      "timestamp": 1027728680000
+    },
+    "page": "A1441-A1443",
+    "source": "Crossref",
+    "is-referenced-by-count": 2555,
+    "title": "Thermal Properties of the Inhomogeneous Electron Gas",
+    "prefix": "10.1103",
+    "volume": "137",
+    "author": [
+      {
+        "given": "N. David",
+        "family": "Mermin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "16",
+    "published-online": {
+      "date-parts": [
+        [
+          1965,
+          3,
+          1
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "PhysRev.137.A1441Cc1R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "B864",
+        "DOI": "10.1103/PhysRev.136.B864",
+        "volume": "136",
+        "author": "P. Hohenberg",
+        "year": "1964",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "PhysRev.137.A1441Cc3R1",
+        "volume-title": "Elementary Principles in Statistical Mechanics",
+        "author": "J. Willard Gibbs",
+        "year": "1960"
+      },
+      {
+        "key": "PhysRev.137.A1441Cc3R3",
+        "volume-title": "Mathematical Foundations of Quantum Mechanics",
+        "author": "J. von Neumann",
+        "year": "1955"
+      }
+    ],
+    "container-title": "Physical Review",
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://link.aps.org/article/10.1103/PhysRev.137.A1441",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRev.137.A1441/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2017,
+          6,
+          15
+        ]
+      ],
+      "date-time": "2017-06-15T05:34:29Z",
+      "timestamp": 1497504869000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/PhysRev.137.A1441"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1965,
+          3,
+          1
+        ]
+      ]
+    },
+    "references-count": 3,
+    "journal-issue": {
+      "issue": "5A",
+      "published-print": {
+        "date-parts": [
+          [
+            1965,
+            3
+          ]
+        ]
+      }
+    },
+    "URL": "http://dx.doi.org/10.1103/PhysRev.137.A1441",
+    "relation": {},
+    "ISSN": [
+      "0031-899X"
+    ],
+    "subject": [],
+    "container-title-short": "Phys. Rev.",
+    "published": {
+      "date-parts": [
+        [
+          1965,
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  "10.1103/PhysRevB.52.8813": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          16
+        ]
+      ],
+      "date-time": "2026-10-16T05:34:01Z",
+      "timestamp": 1792128841175,
+      "version": "4.4.0"
+    },
+    "reference-count": 49,
+    "publisher": "American Physical Society (APS)",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              1995,
+              9,
+              15
+            ]
+          ],
+          "date-time": "1995-09-15T00:00:00Z",
+          "timestamp": 811123200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://link.aps.org/licenses/aps-default-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "DOI": "10.1103/physrevb.52.8813",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          7,
+          26
+        ]
+      ],
+      "date-time": "2002-07-26T23:38:23Z",
+      "timestamp": 1027726703000
+    },
+    "page": "8813-8828",
+    "source": "Crossref",
+    "is-referenced-by-count": 123,
+    "title": "First-principles theory of short-range order, electronic excitations, and spin polarization in Ni-V and Pd-V alloys",
+    "prefix": "10.1103",
+    "volume": "52",
+    "author": [
+      {
+        "given": "C.",
+        "family": "Wolverton",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alex",
+        "family": "Zunger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "16",
+    "published-online": {
+      "date-parts": [
+        [
+          1995,
+          9,
+          15
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "PhysRevB.52.8813Cc1R1",
+        "volume-title": "The Theory of Order Disorder in Alloys",
+        "author": "M. A. Krivoglaz",
+        "year": "1964"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc1R2",
+        "doi-asserted-by": "crossref",
+        "first-page": "418",
+        "DOI": "10.1103/PhysRev.142.418",
+        "volume": "142",
+        "author": "P. C. Clapp",
+        "year": "1966",
+        "journal-title": "Phys. Rev."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc2R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1450",
+        "DOI": "10.1103/PhysRevB.50.1450",
+        "volume": "50",
+        "author": "J. B. Staunton",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc2R2",
+        "doi-asserted-by": "crossref",
+        "first-page": "1473",
+        "DOI": "10.1103/PhysRevB.50.1450",
+        "volume": "50",
+        "author": "J. B. Staunton",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc2R3",
+        "first-page": "6876",
+        "volume": "51",
+        "year": "1995",
+        "journal-title": "C. Wolverton and A. Zunger, Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc4R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "2245",
+        "DOI": "10.1103/PhysRevLett.58.2245",
+        "volume": "58",
+        "author": "Z. W. Lu",
+        "year": "1987",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc4R2",
+        "first-page": "6876",
+        "volume": "51",
+        "year": "1995",
+        "journal-title": "C. Wolverton and A. Zunger, Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc5R1",
+        "volume-title": "Statics and Dynamics of Alloy Phase Transformations, Vol. 319 of NATO Advanced Study Institute, Series B: Physics",
+        "author": "W. Schweika",
+        "year": "1994"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc6R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "223",
+        "DOI": "10.1016/0304-3991(93)90028-V",
+        "volume": "52",
+        "author": "L. Reinhard",
+        "year": "1993",
+        "journal-title": "Ultramicroscopy"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc8R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "553",
+        "DOI": "10.1016/0001-6160(75)90096-6",
+        "volume": "23",
+        "author": "D. de Fontaine",
+        "year": "1975",
+        "journal-title": "Acta. Metall."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc9R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "766",
+        "DOI": "10.1103/PhysRevLett.66.766",
+        "volume": "66",
+        "author": "F. J. Pinski",
+        "year": "1991",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc10R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1961",
+        "DOI": "10.1103/PhysRevLett.68.1961",
+        "volume": "68",
+        "author": "Z. W. Lu",
+        "year": "1992",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc11R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1961",
+        "DOI": "10.1103/PhysRevLett.68.1961",
+        "volume": "68",
+        "author": "Z. W. Lu",
+        "year": "1992",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc12R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1605",
+        "DOI": "10.1103/PhysRevLett.71.1605",
+        "volume": "71",
+        "author": "P. P. Singh",
+        "year": "1993",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc13R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1929",
+        "DOI": "10.1016/0001-6160(83)90138-4",
+        "volume": "31",
+        "author": "T. B. Wu",
+        "year": "1983",
+        "journal-title": "Acta Metall."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc14R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "6626",
+        "DOI": "10.1103/PhysRevB.50.6626",
+        "volume": "50",
+        "author": "Z. W. Lu",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc15R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "883",
+        "DOI": "10.1107/S0567739476001769",
+        "volume": "32",
+        "author": "K. Ohshima",
+        "year": "1976",
+        "journal-title": "Acta Crystallogr. Sec. A"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc16R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "374",
+        "DOI": "10.1103/PhysRevLett.50.374",
+        "volume": "50",
+        "author": "B. L. Gyorrfy",
+        "year": "1983",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc16R2",
+        "volume-title": "Alloy Phase Stability, Vol. E163 of NATO Advanced Study Institute, Series B: Physics",
+        "author": "B. L. Gyorffy",
+        "year": "1989"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc16R3",
+        "volume-title": "Statics and Dynamics of Alloy Phase Transformations, Vol. 319 of NATO Advanced Study Institute, Series B: Physics",
+        "author": "G. M. Stocks",
+        "year": "1994"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc17R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "6642",
+        "DOI": "10.1103/PhysRevB.50.6642",
+        "volume": "50",
+        "author": "Z. W. Lu",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc18R1",
+        "volume-title": "Binary Alloy Phase Diagrams",
+        "author": "T. B. Massalski",
+        "year": "1986"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc19R1",
+        "volume-title": "Statics and Dynamics of Alloy Phase Transformations, Vol. 319 of NATO Advanced Study Institute, Series B: Physics",
+        "author": "A. Zunger",
+        "year": "1994"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc20R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1145",
+        "DOI": "10.1051/jp1:1992202",
+        "volume": "2",
+        "author": "R. Caudron",
+        "year": "1992",
+        "journal-title": "J. Phys. (France) I"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc21R1",
+        "volume-title": "Alloy Phase Stability, Vol. E163 of NATO Advanced Study Institute, Series B: Physics",
+        "author": "W. Schweika",
+        "year": "1989"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc22R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "12980",
+        "DOI": "10.1103/PhysRevB.50.12980",
+        "volume": "50",
+        "author": "M. Barrachin",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc23R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "9240",
+        "DOI": "10.1103/PhysRevB.37.9240",
+        "volume": "37",
+        "author": "W. Schweika",
+        "year": "1988",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc24R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "393",
+        "DOI": "10.1016/0001-6160(87)90246-X",
+        "volume": "35",
+        "author": "V. Gerold",
+        "year": "1987",
+        "journal-title": "Acta Metall."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc25R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "822",
+        "DOI": "10.1016/0921-4526(92)90480-G",
+        "volume": "180",
+        "author": "R. Caudron",
+        "year": "1992",
+        "journal-title": "Physica B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc26R1",
+        "volume-title": "Alloy Phase Stability and Design",
+        "author": "F. Solal",
+        "year": "1991"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc27R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1016/0921-4526(89)90591-7",
+        "volume": "156",
+        "author": "F. Solal",
+        "year": "1989",
+        "journal-title": "Physica B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc28R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "16058",
+        "DOI": "10.1103/PhysRevB.49.16058",
+        "volume": "49",
+        "author": "C. Wolverton",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc29R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "10548",
+        "DOI": "10.1103/PhysRevB.50.10548",
+        "volume": "50",
+        "author": "C. Wolverton",
+        "year": "1994",
+        "journal-title": "Phys Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc30R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1473",
+        "DOI": "10.1103/PhysRevB.50.1473",
+        "volume": "50",
+        "author": "D. D. Johnson",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc32R1",
+        "volume-title": "Phase Diagrams of Binary Vanadium Alloys",
+        "author": "J. F. Smith",
+        "year": "1987"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc33R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "2245",
+        "DOI": "10.1103/PhysRevLett.58.2245",
+        "volume": "58",
+        "author": "F. Solal",
+        "year": "1987",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc34R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "6940",
+        "DOI": "10.1103/PhysRevB.35.6940",
+        "volume": "35",
+        "author": "J. H. Xu",
+        "year": "1987",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc34R2",
+        "doi-asserted-by": "crossref",
+        "first-page": "5767",
+        "DOI": "10.1103/PhysRevB.39.5767",
+        "volume": "39",
+        "author": "S. Pei",
+        "year": "1989",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc34R3",
+        "doi-asserted-by": "crossref",
+        "first-page": "10863",
+        "DOI": "10.1103/PhysRevB.45.10863",
+        "volume": "45",
+        "author": "W. Lin",
+        "year": "1992",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc36R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "5221",
+        "DOI": "10.1103/PhysRevB.46.5221",
+        "volume": "46",
+        "author": "O. Eriksson",
+        "year": "1992",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc36R2",
+        "first-page": "979",
+        "volume": "53",
+        "author": "G. Grimvall",
+        "year": "1985",
+        "journal-title": "Phys. Rev. B 47, 15 ,338 (1993). (c) P. Turek, R. Kuentzler, A. Bieger, and R. Jesser, Solid State Commun."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc37R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "14686",
+        "DOI": "10.1103/PhysRevB.50.14686",
+        "volume": "50",
+        "author": "D. M. C. Nicholson",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc40R1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-1-4757-2312-0",
+        "volume-title": "Planewaves, Pseudopotentials, and the LAPW Method",
+        "author": "D. J. Singh",
+        "year": "1994"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc41R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "566",
+        "DOI": "10.1103/PhysRevLett.45.566",
+        "volume": "45",
+        "author": "D. M. Ceperley",
+        "year": "1980",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc42R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "5048",
+        "DOI": "10.1103/PhysRevB.23.5048",
+        "volume": "23",
+        "author": "J. P. Perdew",
+        "year": "1981",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc43R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "3168",
+        "DOI": "10.1103/PhysRevB.39.3168",
+        "volume": "39",
+        "author": "S. Froyen",
+        "year": "1989",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc44R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "5188",
+        "DOI": "10.1103/PhysRevB.13.5188",
+        "volume": "13",
+        "author": "H. J. Monkhorst",
+        "year": "1976",
+        "journal-title": "Phys. Rev. B"
+      },
+      {
+        "key": "PhysRevB.52.8813Cc46R1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1320",
+        "DOI": "10.1103/PhysRevLett.75.1320",
+        "volume": "75",
+        "author": "Z. W. Lu",
+        "year": "1995",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "PhysRevB.52.8813Cc46R2",
+        "doi-asserted-by": "crossref",
+        "first-page": "9603",
+        "DOI": "10.1103/PhysRevB.50.9603",
+        "volume": "50",
+        "author": "J. Kudrnovský",
+        "year": "1994",
+        "journal-title": "Phys. Rev. B"
+      }
+    ],
+    "container-title": "Physical Review B",
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://link.aps.org/article/10.1103/PhysRevB.52.8813",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevB.52.8813/fulltext",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          10
+        ]
+      ],
+      "date-time": "2017-12-10T02:41:36Z",
+      "timestamp": 1512873696000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.aps.org/doi/10.1103/PhysRevB.52.8813"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1995,
+          9,
+          15
+        ]
+      ]
+    },
+    "references-count": 49,
+    "journal-issue": {
+      "issue": "12",
+      "published-print": {
+        "date-parts": [
+          [
+            1995,
+            9
+          ]
+        ]
+      }
+    },
+    "URL": "http://dx.doi.org/10.1103/PhysRevB.52.8813",
+    "relation": {},
+    "ISSN": [
+      "0163-1829",
+      "1095-3795"
+    ],
+    "subject": [],
+    "container-title-short": "Phys. Rev. B",
+    "published": {
+      "date-parts": [
+        [
+          1995,
+          9,
+          15
+        ]
+      ]
+    }
+  },
+  "_verification": {
+    "verified_date": "2026-10-16",
+    "Mermin1965": {
+      "publisher_url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.137.A1441",
+      "web_refs": [
+        "turn92search2",
+        "turn93view0"
+      ],
+      "role": "Finite-temperature density-functional formal background; not a validation of frozen spectra."
+    },
+    "Wolverton1995": {
+      "publisher_url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.52.8813",
+      "institutional_fulltext": "https://www.colorado.edu/faculty/zunger-matter-by-design/sites/default/files/attached-files/259.pdf",
+      "web_refs": [
+        "turn97view0",
+        "turn99view1",
+        "turn100view0"
+      ],
+      "verified_location": "Section IV B, printed page8821/PDF page9; Eq11 entropy, Eq12 fixed-DOS excitation energy; visually inspected screenshot",
+      "role": "Direct primary reference for fixed-DOS electronic thermal correction, distinguished from self-consistent calculation and Sommerfeld approximation."
+    },
+    "implementation_crosscheck": {
+      "url": "https://phonopy.github.io/phonopy/electronic-thermal-properties.html",
+      "web_refs": [
+        "turn93view2",
+        "turn94view0"
+      ],
+      "note": "No implication that Phonopy was used for the present analysis."
+    },
+    "journal_guidance": {
+      "url": "https://www.nature.com/srep/author-instructions/submission-guidelines",
+      "web_ref": "turn95view0",
+      "main_display_items_max": 8,
+      "main_text_recommended_words_max": 4500,
+      "ideal_typeset_pages_max": 11,
+      "abstract_words_max": 200,
+      "figure_legend_words_max": 350
+    },
+    "main_figure_plan": "Keep six figures and two tables after former zero-state band figure moved to SI; new combined deformation-cost/ribbon-entropy figure; full thermal sweeps and integration masks in SI."
+  }
+}

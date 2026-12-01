@@ -1,0 +1,13 @@
+series,n_states,nC,nH,basis,k_grid,scf_input_hash_count,species_input_hash_count,smearing_widths_eV,smearing_0p01_nominal_points,reference_provisional,min_delta_energy_eV_per_C,max_delta_energy_eV_per_C,max_abs_relative_smoothing_shift_meV_per_C,max_abs_last_scf_energy_change_eV
+nanotubes/armchair/compression,21,48,0,inter,1 1 24,1,1,0.05,,False,-0.00135223243963,1.21529701498,0.081685393828,5.284e-05
+nanotubes/armchair/strain,21,48,0,inter,1 1 24,1,1,0.05,,False,0,0.653572437344,0.0919918770705,5.284e-05
+nanotubes/zigzag/compression,21,48,0,inter,1 1 24,1,1,0.01;0.05,12;13;20,False,-0.00100460736455,0.789105324898,0.103971904082,3.224e-05
+nanotubes/zigzag/strain,21,48,0,inter,1 1 24,1,1,0.01;0.05,18;19;20,False,0,0.593511336115,0.103971904082,7.5e-05
+ribbons/armchair/compression,21,48,2,inter,1 24 1,1,1,0.05,,False,-0.0002540287187,1.21735781952,0.0570189813516,4.136e-05
+ribbons/armchair/strain,21,48,2,inter,1 24 1,1,1,0.01;0.05,9;10;11;12;13,False,0,0.656781720958,0.0580709937216,5.776e-05
+ribbons/zigzag/compression,21,48,4,inter,1 24 1,1,1,0.01;0.05,20,False,0,0.912828227612,0.0496742519924,2.476e-05
+ribbons/zigzag/strain,21,48,4,inter,1 24 1,1,1,0.05,,True,0,0.56151426444,0.0930891521117,1.771e-05
+sheet/x/compression,21,6,0,tight,24 24 1,1,1,0.05,,False,0,1.28323092986,0.0468294947495,5.44e-07
+sheet/x/strain,21,6,0,tight,24 24 1,1,1,0.05,,False,0,0.619631056857,0.061332605128,6.532e-07
+sheet/y/compression,21,6,0,tight,24 24 1,1,1,0.05,,False,0,0.965471880743,0.0472051018126,2.455e-07
+sheet/y/strain,21,6,0,tight,24 24 1,1,1,0.05,,False,0,0.5743467453,0.0581820982006,3.825e-07

@@ -1,0 +1,33 @@
+{
+  "available_runs": 171,
+  "all_source_validated": true,
+  "all_atom_sums_within_print_rounding": true,
+  "any_negative_atomic_totals": true,
+  "any_negative_l_components": true,
+  "max_state_sum_error": 0.00016000000000016001,
+  "max_aims_eigenvalue_error_eV": 0.0,
+  "max_band_endpoint_eigenvalue_error_eV": 9.820000000271278e-06,
+  "definitions": {
+    "population": "Signed normalized eigenstate Mulliken contribution, not occupation-weighted charge or probability.",
+    "cache": "All SCF energies/occupations, six base states n-2..n+3 atom/l populations expanded to contain their complete1meV clusters at eachk.",
+    "state_selection": "Fixed electron-count n=N_e/2 and n+1, never occupation threshold.",
+    "cluster": "Contiguous sorted-energy states linked by adjacent differences <=tolerance; unweighted average of complete state populations. Tolerances0.1 and1meV. Near-degenerate averages are character summaries, not exact degeneracy assertions.",
+    "orbital_scope": "Angular momentum l only; l0=s and l1=totalp. No px/py/pz, pi/sigma, bonds or transport inferred.",
+    "geometry": "Unweighted distribution of ECN and C-C lengths within fixed zero-state disjoint ring-incidence/degree classes; signed group populations reported separately.",
+    "k_scope": "Original SCF grids (24 full-zone points in1D), not dense150/200-point band paths.",
+    "provenance": "aims runtime UUID and final printed eigenvalue table plus matching dense-band endpoints checked; only first SCFk eigenvalues are printed independently in aims.out.",
+    "negative_weights": "Retained without clipping, absolute-value conversion, normalization changes, or IPR."
+  },
+  "base_state_k_records": 34560,
+  "selected_role_records": 3060,
+  "cached_state_count_min": 6,
+  "cached_state_count_max": 10,
+  "max_complete_1meV_cluster_size": 4,
+  "all_base_1meV_clusters_complete": true,
+  "runs_with_negative_atomic_totals": 6,
+  "base_state_k_records_with_negative_atomic_totals": 29,
+  "base_state_k_records_with_negative_l_components": 15518,
+  "max_group_partition_sum_error": 5.551115123125783e-16,
+  "kweight_sum_min": 0.9999993599999997,
+  "kweight_sum_max": 1.00000008
+}

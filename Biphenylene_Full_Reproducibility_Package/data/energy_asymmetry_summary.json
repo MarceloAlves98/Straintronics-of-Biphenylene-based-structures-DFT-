@@ -1,0 +1,19 @@
+{
+  "definition": "Common compression-branch zero: epsilon=L/L0c-1; u=(E_uncorrected-E0c)/N_C; A(a)=u(+a)-u(-a); even=(u(+a)+u(-a))/2; odd=A/2.",
+  "scope": "Five eligible model/direction pairs, nominal 0-14% source points; zigzag ribbon excluded because tensile reference is provisional.",
+  "common_support_min_actual_pct": 7.977511984336161e-07,
+  "common_support_max_actual_pct": 13.872694908049654,
+  "n_source_states": 150,
+  "n_matched_rows": 705,
+  "n_fit_configurations": 40,
+  "n_skipped_saturated_fits": 5,
+  "no_extrapolation": true,
+  "maximum_even_odd_identity_residual_eV_per_C": 5.551115123125783e-17,
+  "zero_reference_sensitivity_max_abs_meV_per_C": 0.001431949575836359,
+  "n_source_states_sigma_0p01_eV": 7,
+  "corrected_energy_column_A_max_shift_meV_per_C": 0.09699931244351845,
+  "free_energy_column_A_max_shift_meV_per_C": 0.19399862338820384,
+  "energy_convention_note": "Alternative printed energy columns are diagnostics only, not an uncertainty bound or validation of Gaussian-width convergence. Actual bracket widths are retained per matched point.",
+  "uncertainty_note": "Point-omission envelopes remove one interior sample from either branch independently and combine extrema of those interpolants. Endpoints remain fixed. They probe finite-grid sensitivity, not statistical confidence or rigorous physical error bounds.",
+  "fit_note": "Fits use only nonzero archived states with dimensionless common strain. E(0)=0 fixes the intercept; a1 is free. Duplicate zero rows are not observations. The <=2% cubic has zero residual degrees of freedom and is skipped. Coefficients are descriptive, not elastic constants."
+}

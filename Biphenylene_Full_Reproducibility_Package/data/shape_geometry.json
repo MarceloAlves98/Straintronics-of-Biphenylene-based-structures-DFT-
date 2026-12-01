@@ -1,0 +1,182 @@
+{
+  "analysis": "Coordinate-only geometry shape diagnostics; no new electronic-structure calculations.",
+  "source_table": "canonical_band_runs.csv",
+  "source_table_sha256": "c91f1dfdf45b27b17c7d0be94b32495f71f6c2f537fe583d5f894316f509f728",
+  "coordinate_cache": "bond_geometry.npz",
+  "geometry_convergence_audit": "methods_log_audit.json",
+  "definitions": {
+    "atom_selection": "Carbon atoms only for all shape metrics; H count retained for audit.",
+    "fractional_wrapping": "All fractional coordinates reduced modulo one. Each nonperiodic direction is unwrapped by cutting at its largest empty fractional interval. The largest gap exceeds the next-largest internal gap by at least threefold in every case, validating the vacuum-cluster convention even when ribbon width slightly exceeds half the transverse cell. Empty-gap angstrom values use spacing normal to the constant-fractional-coordinate planes (fractional gap divided by the norm of the corresponding reciprocal column of inverse lattice), valid for oblique cells. Periodic image shifts do not affect the principal metrics.",
+    "periodic_plane": "Sheet normal is cross(a,b). Ribbon best-fit plane is constrained to contain the exact periodic lattice vector; the normal is the least-variance transverse carbon PCA direction. This avoids allowing a finite fragment to tilt away from a plane compatible with the infinite periodic structure.",
+    "carbon_out_of_plane": "RMS, maximum absolute and peak-to-peak signed distances from the centroidal periodic-compatible plane in angstrom.",
+    "bestfit_3image_plane": "Supplementary unconstrained SVD plane to 3x3 sheet images or 3 axial ribbon images. Exact lattice shifts including shear are used. This is a finite-window diagnostic and is not the primary periodic plane metric.",
+    "carbon_transverse_width_A": "Range of C positions along the major transverse PCA direction of a ribbon; excludes H and does not include vacuum.",
+    "tube_axis": "Exact recorded third lattice vector, including shear. Carbon coordinates are projected perpendicular to it. Centroid is the arithmetic mean projected C position.",
+    "tube_mean_radius_A": "Mean distance of projected C positions from their cross-section centroid, not a fitted cylinder radius.",
+    "tube_radius_std_A": "Population standard deviation of those radii; relative std divides by mean radius.",
+    "tube_pca_semiaxes": "a=sqrt(2 lambda_max), b=sqrt(2 lambda_min), with lambda the eigenvalues of the population covariance of the transverse C coordinates. These are equivalent second-moment ellipse semiaxes, not a least-squares contour fit.",
+    "tube_pca_ovality": "Dimensionless 2(a-b)/(a+b), range [0,2]. Can be multiplied by 100 to report %. Depends on atom angular distribution as well as shape; finite baseline value is not proof of a deformed elliptical contour.",
+    "tube_pca_spans": "Actual carbon-coordinate ranges along the two transverse PCA eigenvectors.",
+    "wrapped_carbon_axial_span_A": "Range after reducing projected axial coordinate modulo its lattice period; boundary-convention dependent and not used as physical tube/ribbon length.",
+    "convergence": "All 252 final electronic SCF runs converge. Geometric precursor convergence is a separate flag imported from methods_log_audit.json. Zigzag-ribbon tensile states with nominal labels 0,1,3,4 are provisional because precursor geometry optimization did not meet its force target; nominal1 also has unmatched predecessor provenance. Their shape descriptors describe the archived coordinates but are not evidence for converged structural changes. All 21 states on that tensile branch have reference_geometry_provisional=True because their actual strain is normalized to its unverified zero geometry; the absolute shape descriptors do not depend on this reference.",
+    "scope": "These descriptors cannot establish stress, elastic moduli, phonon stability, reversibility or thermodynamic accessibility."
+  },
+  "validation": {
+    "analytic_tests": [
+      "plane residual = 0",
+      "circle radius = 3 A; ovality = 0",
+      "ellipse PCA axes = 4,2 A; ovality = 2/3",
+      "oblique-axis ring radius invariant under individual lattice-image shifts"
+    ],
+    "analytic_tests_passed": true,
+    "canonical_structures": 252,
+    "all_source_species_counts_match": true,
+    "all_geometry_sources_resolved": true,
+    "geometries_loaded_from_cache": 252,
+    "individual_lattice_shift_and_atom_order_tests": 252,
+    "max_shape_rewrap_abs_error": 1.4787793334710982e-06,
+    "max_length_metric_rewrap_error_A": 1.6569856597925536e-11,
+    "max_plane_angle_rewrap_error_deg": 1.4787793334710982e-06,
+    "all_vacuum_unwrapping_gaps_threefold_larger_than_internal_gaps": true,
+    "minimum_vacuum_to_internal_gap_ratio": 25.5558411265415
+  },
+  "group_summary": {
+    "nanotubes/armchair/compression": {
+      "count": 21,
+      "shape_metric": "tube_pca_ovality",
+      "minimum": 8.361996440821897e-05,
+      "maximum": 0.0007708842883594332,
+      "maximum_nominal_pct": [
+        1.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "nanotubes/armchair/strain": {
+      "count": 21,
+      "shape_metric": "tube_pca_ovality",
+      "minimum": 4.4404409112166796e-05,
+      "maximum": 0.0007771985774222208,
+      "maximum_nominal_pct": [
+        2.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "nanotubes/zigzag/compression": {
+      "count": 21,
+      "shape_metric": "tube_pca_ovality",
+      "minimum": 1.781140240798795e-05,
+      "maximum": 0.36473045392641684,
+      "maximum_nominal_pct": [
+        20.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "nanotubes/zigzag/strain": {
+      "count": 21,
+      "shape_metric": "tube_pca_ovality",
+      "minimum": 2.696880239394131e-06,
+      "maximum": 4.119258369381668e-05,
+      "maximum_nominal_pct": [
+        6.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "ribbons/armchair/compression": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 7.105427357601002e-15,
+      "maximum": 8.17926066592268e-06,
+      "maximum_nominal_pct": [
+        8.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "ribbons/armchair/strain": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 7.105427357601002e-15,
+      "maximum": 4.070460384007212e-05,
+      "maximum_nominal_pct": [
+        19.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "ribbons/zigzag/compression": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 0.001838930799183173,
+      "maximum": 1.4565289660447207,
+      "maximum_nominal_pct": [
+        20.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "ribbons/zigzag/strain": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 0.001858614703970214,
+      "maximum": 0.19418300253324838,
+      "maximum_nominal_pct": [
+        3.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": [
+        0.0,
+        1.0,
+        3.0,
+        4.0
+      ]
+    },
+    "sheet/x/compression": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 2.6618682866317705e-16,
+      "maximum": 1.1387956617754562e-06,
+      "maximum_nominal_pct": [
+        20.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "sheet/x/strain": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 2.2273767473759323e-16,
+      "maximum": 4.26863796437918e-15,
+      "maximum_nominal_pct": [
+        18.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "sheet/y/compression": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 3.3507480582049685e-16,
+      "maximum": 2.599981547290204e-15,
+      "maximum_nominal_pct": [
+        20.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    },
+    "sheet/y/strain": {
+      "count": 21,
+      "shape_metric": "carbon_out_of_plane_rms_A",
+      "minimum": 5.589772136680386e-16,
+      "maximum": 1.5963461944929096e-05,
+      "maximum_nominal_pct": [
+        19.0
+      ],
+      "scf_unconverged_magnitude_pct": [],
+      "precursor_geometry_provisional_magnitude_pct": []
+    }
+  }
+}

@@ -1,0 +1,135 @@
+\clearpage
+\section*{Reference-state band dispersions}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/zero_bands.pdf}
+\caption{\textbf{Electronic structures of the zero-label models.} HSE06 bands for (a) the sheet, (b,c) the armchair and zigzag nanotubes, and (d,e) the armchair and zigzag ribbons. The sheet follows $\Gamma$--$X$--$S$--$Y$--$\Gamma$; $Z$ denotes the axial zone boundary for the one-dimensional models. Teal and orange identify bands $n=N_e/2$ and $n+1$; neighboring bands are gray. Energies are referenced to the recorded Fermi level. Negative $\Delta_{\mathcal K}$ indicates band overlap. The converged compression-series zero geometry is used for the zigzag ribbon.}\label{fig:zero}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+\section*{Discrete energy--gap tradeoffs}
+We join the signed band separations, actual strains, deformation energies and geometry flags by canonical calculation path. The principal comparison contains 45 archived states: nominal magnitudes 0--14\% for sheet $x$ tension, armchair-ribbon tension and zigzag-ribbon compression. All belong to the verified reference branches and lack the recorded large-shape/contact-distance flags in this interval; these screening conditions are not a stability certificate. For a target $g$, the minimum is taken over calculated states with $\Delta_{\mathcal K}\geq g$. Missing targets are reported as unattained, rather than extrapolated. The whole-cell energy numerator includes hydrogen in ribbons and is divided by the carbon count.
+
+Table~\ref{tab:energy_gap_targets} gives both branch-specific and pooled minima. The pooled comparison describes costs relative to three different reference structures; it does not rank their absolute thermodynamic stability. Figure~\ref{fig:energy_gap} also identifies the discrete cost--gap frontier: no other principal state has an equal or lower cost and an equal or larger separation, with at least one strict improvement. This mathematical frontier includes millielectronvolt-scale positive separations whose physical opening still requires finer electronic sampling. Complete 0--20\% diagnostic tables retain all 252 states and their provisional-reference, contact and shape flags; they are not used to enlarge the principal optimization window.
+
+\begin{table}[ht]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{\textbf{Least archived deformation costs for target sampled separations.} The common window is nominal 0--14\%, with no interpolation of gaps or energy thresholds. Actual strain comes from the final band-input lattice. The pooled 0.05 and 0.10~eV minima are compressed zigzag-ribbon states; the pooled 0.20~eV minimum is a stretched armchair-ribbon state.}\label{tab:energy_gap_targets}
+\input{data/energy_gap_threshold_table}
+\end{table}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=0.92\linewidth]{figures/energy_gap_tradeoff.pdf}
+\caption{\textbf{Discrete cost--gap comparison for the three principal branches.} Stars mark the largest sampled separations in the nominal 0--14\% window; black circles identify states not dominated by another principal state in deformation cost and positive sampled gap. Horizontal dashed lines denote the specified targets. Lines connect archived states and do not define uncomputed optima. Zero gap on this plot includes both band overlap and unresolved touching.}\label{fig:energy_gap}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+\section*{Matched-level excess energies of the relaxed nanotubes}
+We compare the six-carbon sheet with each 48-carbon tube at the completed PBE-\texttt{light} and HSE06-\texttt{light} zero-label relaxation endpoints. Within each level, the executed carbon species definitions are identical; all calculations use one spin channel, scalar atomic ZORA and a final numerical Gaussian width of 0.05~eV. The sheet mesh is $12\times12\times1$ and the tube meshes are $1\times1\times12$. All six logs report SCF and geometry convergence, with maximum final force component no larger than 0.002945~eV\,\AA$^{-1}$. Each final printed fractional geometry and lattice matches its restart exactly at archived precision. The cache preserves exact energy strings, source line numbers, source hashes, calculation identifiers and stage-final geometries.
+
+The excess $e_{\mathrm{excess}}=(E_{\mathrm{tube}}-8E_{\mathrm{sheet}})/48$ uses the final uncorrected total energy throughout. Carbon-normalized excesses and geometric descriptors are summarized in Table~\ref{tab:tube_excess} and Fig.~\ref{fig:tube_excess}. Tube radius is the mean perpendicular carbon distance from the centroidal axis parallel to the final periodic vector. Bond diversity is the coefficient of variation of unique periodic carbon pairs below 1.80~\AA; the same graph is obtained with cutoffs from 1.60 to 2.00~\AA. Every carbon has three carbon neighbors. Geometric descriptors refer to the energy calculation's own relaxed endpoint. In particular, the HSE06-\texttt{light} tube structures are different from the PBE-\texttt{light} structures used for the production band calculations.
+
+Replacing the primary uncorrected energy by the printed corrected or electronic-free convention changes the excess by at most 0.06691 or 0.13381~meV/C, respectively. These changes test the reported numerical energy convention, not basis or mesh convergence. The excess includes all allowed structural relaxation, including the axial period, and cannot be identified with an isolated curvature energy, rolling barrier or bending rigidity. Different tube radii and orientations remain confounded. No finite-temperature sheet--tube equilibrium is inferred.
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Static tube excess energies and stage-specific geometry.} $R$ and $\sigma_R$ are the mean and population standard deviation of carbon radii; $D$ is the C--C bond-length coefficient of variation. Each tube is compared with the sheet at the same functional and carbon species settings.}\label{tab:tube_excess}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+Level & Tube & $e_{\rm excess}$ (meV/C) & $R$ (\AA) & $\sigma_R$ (\AA) & $D$ (\%)\\\midrule
+PBE-light & Armchair & 47.8357 & 5.78391 & 0.01184 & 1.62991\\
+PBE-light & Zigzag & 65.8556 & 4.81831 & 0.04141 & 1.68849\\
+HSE06-light & Armchair & 51.4642 & 5.74055 & 0.01334 & 1.67182\\
+HSE06-light & Zigzag & 71.0635 & 4.78275 & 0.04027 & 1.75521\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/tube_excess_energy.pdf}
+\caption{\textbf{Static tube excess energies relative to the separately relaxed sheet.} Each comparison uses a common functional and identical \texttt{light} carbon species settings. Radius and bond-length coefficient of variation (CV) are calculated from the corresponding energy calculation's own relaxed geometry. The excess includes all allowed structural relaxation; these two tube models do not separate curvature from chirality effects.}\label{fig:tube_excess}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+\section*{Tension--compression energy asymmetry}
+For the five eligible model/direction pairs, both loading signs are mapped onto the compression zero-state period and energy, $\varepsilon=L/L_{0,\mathrm c}-1$ and $u=(E-E_{0,\mathrm c})/N_{\mathrm C}$. The sheet and tube zero structures and energies match exactly between loading signs. The armchair-ribbon zero periods differ by only $3.0\times10^{-8}$~\AA, its zero-coordinate RMS difference after translation is $3.20\times10^{-7}$~\AA, and its tensile-minus-compressive zero-energy difference is 0.001436~meV/C. The zigzag ribbon is excluded because its tensile zero structure lacks verified force convergence.
+
+Piecewise-linear interpolation compares the two curves at equal $|\varepsilon|$ within their shared support, using only nominal 0--14\% source states and never extrapolating. The common upper limit for all five pairs is 13.87269\% actual strain. The infinitesimal lower cutoff, $7.98\times10^{-7}\%$, arises solely from the armchair-ribbon zero-period rounding. We report
+\begin{equation}
+A(a)=u(+a)-u(-a),\quad
+u_{\rm even}(a)=\frac{u(+a)+u(-a)}2,\quad
+u_{\rm odd}(a)=\frac{A(a)}2.
+\end{equation}
+The even/odd decomposition is an exact identity for the interpolated curves, not an assumption of harmonic elasticity. Using separate branch-zero references instead changes $A$ by at most 0.001432~meV/C over the comparison grid. The sensitivity envelopes in Fig.~\ref{fig:energy_asymmetry} omit one interior archived point at a time from either branch, preserve the endpoints, and collect the extrema of the resulting interpolants. They describe finite-grid sensitivity, not statistical confidence intervals or rigorous bounds on the continuous energy curves.
+
+Small-strain fits use $u(\varepsilon)=a_1\varepsilon+a_2\varepsilon^2+a_3\varepsilon^3$ and, as a sensitivity comparison, omit the cubic term. The zero intercept is fixed by the reference, but $a_1$ remains free. Fits include only original nonzero states within actual magnitudes of 3, 4 and 5\%; a cubic fit within 2\% is omitted because it has no residual degrees of freedom. Separate free-linear quadratic fits are retained as diagnostics. The fit coefficients and residuals are supplied in the machine-readable tables. They describe the production single-point energies on their recorded geometry routes and must not be interpreted as relaxed HSE06 elastic constants or as phonon anharmonicity parameters.
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Energy asymmetry at matched actual strain magnitudes.} $A>0$ means that tension costs more than compression. All entries are in meV per carbon and use a common zero-period and zero-energy reference within each model.}\label{tab:energy_asymmetry}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model/direction & $a=3\%$ & $a=5\%$ & $a=10\%$ & $a=13\%$\\\midrule
+Sheet $x$ & $-10.144$ & $-24.974$ & $-104.649$ & $-200.541$\\
+Sheet $y$ & $+2.728$ & $+2.753$ & $-27.624$ & $-80.194$\\
+Armchair tube & $+14.954$ & $+7.757$ & $-38.996$ & $-116.896$\\
+Zigzag tube & $+14.800$ & $+20.136$ & $+14.785$ & $-18.347$\\
+Armchair ribbon & $+10.109$ & $+2.830$ & $-44.478$ & $-121.014$\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/energy_asymmetry.pdf}
+\caption{\textbf{Loading-sign asymmetry of the constrained deformation energies.} (a) Common sampled interval. (b) Small-strain detail. Curves compare matched actual strain magnitudes by piecewise-linear interpolation; shading is the interior-point-omission sensitivity envelope. This comparison does not measure a loading--unloading loop, establish hysteresis or identify a phonon instability.}\label{fig:energy_asymmetry}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+\section*{Electronic thermodynamics from the archived one-dimensional spectra}
+The 168 one-dimensional spectra span four models, both loading signs and nominal magnitudes 0--20\%. For each calculation, the complete executed $\Gamma$--$Z$ segment covers half of the one-dimensional Brillouin zone. Time-reversal symmetry supplies the other half; the normalized integration measure sums to one and spin degeneracy contributes a separate factor of two. The original SCF eigenvalues satisfy the corresponding $E(k)=E(-k)$ check at printed precision. We interpolate each energy-ordered band linearly between stored wavevectors. This specifies a continuous frozen-spectrum approximation, not additional DFT samples or adiabatic eigenvector tracking.
+
+At each temperature, the chemical potential conserves the total electron count. The zero-temperature chemical potential and band-energy reference are found by globally filling the interpolated spectrum by energy, including metallic overlap. The procedure does not assume that every state of band $n$ is occupied. For numerical stability, charge neutrality is evaluated as conduction-electron population minus valence-hole population relative to the fixed-index filled reference, and the thermal energy difference is integrated directly as excitation and hole contributions. This avoids subtraction of large nearly equal all-electron totals at low temperature.
+
+Using the moments
+\begin{equation}
+M_j=2\sum_{\nu k}w_k(E_{\nu k}-\mu)^j f_{\nu k}(1-f_{\nu k}),
+\end{equation}
+the fixed-electron-number heat capacity is
+\begin{equation}
+\frac{C_{\mathrm{el}}}{k_{\mathrm B}}=
+\frac{M_2-M_1^2/M_0}{(k_{\mathrm B}T)^2}.
+\end{equation}
+The subtraction accounts for the temperature-dependent chemical potential. Entropy and the thermal band free-energy correction follow the main-text equations. These corrections describe reoccupation of a fixed electronic spectrum; the eigenvalue sum is not substituted for the static DFT total energy.
+
+The temperature grid is 50--800~K in 50~K steps. Integration uses energy subdivisions no wider than $4k_{\mathrm B}T$, 16-point Gauss--Legendre quadrature, and intervals split at the zero-temperature chemical potential. Thermal windows extend at least $32k_{\mathrm B}T$ around the chemical potential and beyond both edges of a gapped spectrum. A compact cache retains complete band dispersions that enter a 3~eV neighborhood of the zero-temperature chemical potential, with original band indices and counts of deeper filled states. The maximum omitted-charge bound at 800~K is below $1.8\times10^{-16}$ electrons per cell. Source paths and hashes connect the cache to the full archived band files.
+
+Eight-versus-sixteen-point quadrature tests at 50, 300, 600 and 800~K give maximum changes below $1.4\times10^{-11}\,k_{\mathrm B}$ per cell for entropy, $2.7\times10^{-10}\,k_{\mathrm B}$ per cell for heat capacity, and $4.1\times10^{-15}$~eV per cell for the thermal band free energy. Electron-count residuals remain below $6.8\times10^{-13}$ electrons per cell. Independent integration of metallic and gapped raw-band examples also verifies $C_{\mathrm{el}}=dU_{\mathrm{band}}/dT=T\,dS_{\mathrm{el}}/dT$ and $d\delta F_{\mathrm{el}}/dT=-S_{\mathrm{el}}$. These checks validate the specified numerical integration, not the physical completeness of the stored dispersions.
+
+
+\FloatBarrier
+
+\clearpage
+\section*{Thermal trends and sensitivity to stored reciprocal-space resolution}
+Figures~\ref{fig:electronic_thermo_maps} and \ref{fig:electronic_thermo_sensitivity} show the thermal estimates and their sampling sensitivity. We decimate the stored paths by retaining every second or fourth point, always preserving both endpoints, and repeat the entire fixed-count calculation and zero-temperature reference for each interpolant. Separately, the original 24-point SCF spectra are reoccupied using their printed weights normalized to sum to one. Their discrete zero-temperature filling permits partial occupation of the last energy level when required. This coarse discrete spectrum can poorly resolve the low-temperature electronic response; it is a diagnostic comparison rather than the principal integration scheme.
+
+For each observable, the descriptive sensitivity screen accepts a difference no greater than the larger of 5\% of the full-path magnitude or an absolute floor: $10^{-5}\,k_{\mathrm B}$ per carbon for entropy and heat capacity, and $10^{-4}$~meV per carbon for the thermal band free energy. These tolerances are stated analysis choices, not error bars. Across the 480 principal ribbon strain--temperature combinations, seven entropy values fail the every-second-point screen: armchair nominal $+7\%$ at 100~K; zigzag nominal $-9\%$ at 50~K, $-10\%$ and $-11\%$ at 50 and 100~K, and $-12\%$ at 50~K. Main Fig.~6 marks these cells. Coarser quarter-path comparisons reveal further sensitivity, and passing either test cannot exclude unresolved extrema between the original points. The provisional zigzag-ribbon tensile branch remains flagged in the full data and is not included in the principal maps.
+
+At 300 and 600~K, the six selected zero, peak-gap and nominal-14\% ribbon states pass all three every-second-point screens. Their entropies also pass the every-fourth-point screen; the compressed zigzag ribbon at nominal $14\%$ fails the every-fourth-point heat-capacity and free-energy screens at 300~K. The original SCF mesh fails the heat-capacity screen for all six selected states at 300~K. These differences show why the original sampling evidence must accompany small thermal quantities.
+
+Gap opening strongly suppresses the armchair-ribbon entropy, but a scalar gap is not a complete thermal descriptor. For the zigzag ribbon at 600~K, the entropy is slightly smaller at nominal $8\%$ compression ($0.00600\,k_{\mathrm B}$/C) than at its nominal-$7\%$ maximum-gap geometry ($0.00625\,k_{\mathrm B}$/C). This ordering is retained in both decimated-path comparisons and the discrete SCF comparison. Thermal occupations sample states around both band edges, so their phase-space distribution also matters. No temperature-dependent band renormalization is included.
+
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Selected fixed-spectrum electronic thermal quantities.} Entropy and heat capacity are in $k_{\mathrm B}$ per carbon, and $\delta F_{\mathrm{el}}$ is in meV per carbon. Nominal strain labels identify archived geometries; actual strains are supplied in the data. All entries pass the stated sensitivity screen for retaining every second path point. These are electronic contributions only.}\label{tab:electronic_thermo}
+\input{data/electronic_thermo_selected_table}
+\end{table}
+\FloatBarrier
+
+\begin{figure}[p]
+\centering\includegraphics[width=\linewidth]{figures/electronic_thermo_maps.pdf}
+\caption{\textbf{Frozen-spectrum electronic thermodynamics across the principal ribbon branches.} Columns show armchair-ribbon tension and zigzag-ribbon compression over nominal magnitudes 0--14\%. Rows show electronic entropy, fixed-count electronic heat capacity, and thermal band free-energy correction, each normalized per carbon. White dotted lines identify the principal sampled zero-temperature gap maxima. Gray cells identify values that fail the corresponding sensitivity screen for retaining every second path point. The spectra and geometries remain fixed; no vibrational contribution or finite-temperature structural stability is calculated.}\label{fig:electronic_thermo_maps}
+\end{figure}
+\FloatBarrier
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/electronic_thermo_k_sensitivity.pdf}
+\caption{\textbf{Electronic entropy is sensitive to reciprocal-space resolution.} The zero, principal maximum-gap and nominal-14\% states of the armchair tensile (top) and zigzag compressive (bottom) ribbon branches are compared. The complete stored path, every-second-point and every-fourth-point interpolants each use a continuous piecewise-linear spectrum. The original 24-point SCF comparison uses discrete weights. Every curve conserves electron number and has its own consistently filled zero-temperature reference. Agreement of decimated interpolants is an internal sensitivity check, not proof of convergence beyond the stored eigenvalues.}\label{fig:electronic_thermo_sensitivity}
+\end{figure}
+\FloatBarrier

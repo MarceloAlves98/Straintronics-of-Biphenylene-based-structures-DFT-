@@ -1,0 +1,54 @@
+{
+  "n_runs": 72,
+  "all_normal_termination": true,
+  "all_scf_blocks_converged": true,
+  "all_final_scf_converged": true,
+  "all_requested_relaxations_converged": true,
+  "all_initial_geometry_identical_within_series": true,
+  "any_full_scf_eigenvalue_grid_available": false,
+  "smearing_exceptions": [
+    {
+      "model": "sheet",
+      "n": 2,
+      "width_eV": 0.01
+    },
+    {
+      "model": "sheet",
+      "n": 4,
+      "width_eV": 0.01
+    }
+  ],
+  "max_energy_midpoint_residual_eV": 5.820766091346741e-11,
+  "models": {
+    "sheet": {
+      "nC": 6,
+      "nH": 0,
+      "distinct_initial_geometry_hashes": 1,
+      "distinct_final_geometry_hashes": 1,
+      "distinct_executed_settings_excluding_kgrid": 1,
+      "final_period_min_A": 3.735198950000088,
+      "final_period_max_A": 3.735198950000088,
+      "max_abs_uncorrected_meV_C_for_n_ge_24": 0.08513115668999187
+    },
+    "zigzag_ribbon": {
+      "nC": 48,
+      "nH": 4,
+      "distinct_initial_geometry_hashes": 1,
+      "distinct_final_geometry_hashes": 1,
+      "distinct_executed_settings_excluding_kgrid": 1,
+      "final_period_min_A": 4.485448379102333,
+      "final_period_max_A": 4.485448379102333,
+      "max_abs_uncorrected_meV_C_for_n_ge_24": 0.037370297832239885
+    },
+    "armchair_ribbon": {
+      "nC": 48,
+      "nH": 2,
+      "distinct_initial_geometry_hashes": 1,
+      "distinct_final_geometry_hashes": 24,
+      "distinct_executed_settings_excluding_kgrid": 1,
+      "final_period_min_A": 3.7115131482259294,
+      "final_period_max_A": 3.769585420163321,
+      "max_abs_uncorrected_meV_C_for_n_ge_24": 0.11656995836043886
+    }
+  }
+}

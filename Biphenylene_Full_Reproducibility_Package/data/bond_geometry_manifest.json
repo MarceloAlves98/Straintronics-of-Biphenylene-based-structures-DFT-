@@ -1,0 +1,2270 @@
+[
+  {
+    "key": "g000",
+    "source": "AIMS-run/compress/Compress-x/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d106d36ace62e2c87dac1aa1a7522efa036375fd1734de5bcfe82a2543583ff3",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g001",
+    "source": "AIMS-run/compress/Compress-x/1.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "7bd7bbc68d9f50174320b0d39e4bad6324f428b2977033ea5de98231271bbc4a",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g002",
+    "source": "AIMS-run/compress/Compress-x/10.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d26fef6998d453b416dbf879b60cc8352fd312d10a9006690563c4a26490ac2f",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g003",
+    "source": "AIMS-run/compress/Compress-x/11.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "44d90db3c3f4beda393ddec83fadc6715f7cf4966aa42588a4be9058aae4c493",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g004",
+    "source": "AIMS-run/compress/Compress-x/12.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "bac9c59f4906442a665e70e4f72c0a9fe62678d229cf6fb530c180a3a7eba41e",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g005",
+    "source": "AIMS-run/compress/Compress-x/13.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a281ec7e982e365738df3ba22fdb5477880c7567d1ee34027611d3a04f78db3d",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g006",
+    "source": "AIMS-run/compress/Compress-x/14.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "895a6fdc86e18b88e003d32ecddf0fa1f3b538bf6a044a10ad2a13151f003609",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g007",
+    "source": "AIMS-run/compress/Compress-x/15.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "779bb57720ae215bebb385ebb0dc993f7db0327bfff011ced9f57fb925d99e5d",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g008",
+    "source": "AIMS-run/compress/Compress-x/16.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "916674cac57494a91e253ec094f3fc412caf74280ced004d49bbf9bd76d1ebc1",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g009",
+    "source": "AIMS-run/compress/Compress-x/17.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "abc5f3b6fcb2ab39f6e48332d3e35db0ac4e05c0e7fe53abfb69648f5d44a260",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g010",
+    "source": "AIMS-run/compress/Compress-x/18.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "3e72b14dbb7e867c1e0a3e0cfcce4ad1fbc63033144a2da54c109e836ac2bc36",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g011",
+    "source": "AIMS-run/compress/Compress-x/19.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "fc329bbc8dd598ec5af06a6c1936537aaa771dd83723122593a8f201ae68745a",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g012",
+    "source": "AIMS-run/compress/Compress-x/2.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "fda856f8e51934c433f7697db3e93dafed72a301071ebbb034c7fbbfa8e3def3",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g013",
+    "source": "AIMS-run/compress/Compress-x/20.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "3057eb02220ee7121130af7835c27b3e7e503851e75e75f5a439865341271268",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g014",
+    "source": "AIMS-run/compress/Compress-x/3.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "0bcf6f099f142d58a00c653f410fb8eff8d4c6f3ea3bb4260290e85ea924649e",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g015",
+    "source": "AIMS-run/compress/Compress-x/4.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "9acfc4a5ba31b3aba4ce5eb831e37043b7ffb1b98f2350cacc8f0464ee2a91ff",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g016",
+    "source": "AIMS-run/compress/Compress-x/5.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "fa8637b7969f41b6a27208c225bda508e1eacdb0bf2193438ca8c9f29ad67c59",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g017",
+    "source": "AIMS-run/compress/Compress-x/6.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "47cf1e5303dc4cc3fab4aa583b0ef418922db0b1a30dbd58b824bd862f44cf85",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g018",
+    "source": "AIMS-run/compress/Compress-x/7.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "761c761a2dc68aaad9b3a10f8ec8e5bf22a66269c4d799e54cf5fde334a3de86",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g019",
+    "source": "AIMS-run/compress/Compress-x/8.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "529669162c6fa56e9a38c9e4dfa2389c1a516668b39a67e45965e90a80b086dd",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g020",
+    "source": "AIMS-run/compress/Compress-x/9.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "2f2396f916a9a51a05eef1ad333d1b65379781ffd7e3a3fcd7fc34c73befeab7",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g021",
+    "source": "AIMS-run/compress/Compress-y/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d106d36ace62e2c87dac1aa1a7522efa036375fd1734de5bcfe82a2543583ff3",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g022",
+    "source": "AIMS-run/compress/Compress-y/1.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a96ea838f2c91e43fbc61b6aab1c72aa84f655ac460db9fb0998347358bf6906",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g023",
+    "source": "AIMS-run/compress/Compress-y/10.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "6f900b0879dd90d57bd6bc4dee5391e8133415299e20ff9f17bb69ab8718ecf0",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g024",
+    "source": "AIMS-run/compress/Compress-y/11.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "bca521c8378001f99ebe6b6bf783462df59d73e05ff712d43f93001b8f7fb3db",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g025",
+    "source": "AIMS-run/compress/Compress-y/12.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "369093e87c278a89d6d80e0a814b17d799fdb51e2c2ac59e712fbb78ba7104ad",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g026",
+    "source": "AIMS-run/compress/Compress-y/13.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "e64997e42fddfb6cfae63c987059542087f66c540e3a4bad78b943ac3ca4139d",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g027",
+    "source": "AIMS-run/compress/Compress-y/14.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ecf208e6188590a3932d3c8772915e8db586f5f064c5cde985317e37a83134bc",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g028",
+    "source": "AIMS-run/compress/Compress-y/15.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d8adcb6e94c4c0b1e30da44a0816464ff95e9d8dd79d80d60b7f10bd23c9f9de",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g029",
+    "source": "AIMS-run/compress/Compress-y/16.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "76b787d5d974f438a93478be7738913007a3a70c2529807ede727cc8fe98de05",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g030",
+    "source": "AIMS-run/compress/Compress-y/17.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "3d04802ea69bdb59b4735f0d37041a2c2cc920b02a89a440f5ca193c4fc5d53e",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g031",
+    "source": "AIMS-run/compress/Compress-y/18.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a2a0f79d9ad97950b0334945dfbeda2cea42b3ef6f189aa8592db58427eae661",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g032",
+    "source": "AIMS-run/compress/Compress-y/19.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "338672a494f2c97497bec5d43a6999cb97743924bd1f33b210b79d8c7446a1a5",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g033",
+    "source": "AIMS-run/compress/Compress-y/2.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "edbd6516ecfa18232f3b1884cea293e4b0986a6b2d1034bd48bb89d215335f97",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g034",
+    "source": "AIMS-run/compress/Compress-y/20.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "5afedb4b23753909aae5ecfcd9aa64f6a1768795760c87260385877a48aefe2e",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g035",
+    "source": "AIMS-run/compress/Compress-y/3.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "746672de289568edaf58d3d20ecd24ab3db43c403823dc431f5e2dedf8f35833",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g036",
+    "source": "AIMS-run/compress/Compress-y/4.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d6faa6ef8e2d72fb4601af0e83ecf43c1c44baef1f87c4ef7a5d9cebaa289727",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g037",
+    "source": "AIMS-run/compress/Compress-y/5.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "73d6138ce26b19b07591aa01028e45f466c5818992a457b9a60cfe6eb602c7ba",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g038",
+    "source": "AIMS-run/compress/Compress-y/6.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ed455efe6f28917e58c87cda9168e9c116a00d855b932e839e6a8729c9864e0c",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g039",
+    "source": "AIMS-run/compress/Compress-y/7.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "397358fcb9a618da6fa9a5a5d20b50299e6c61eef9f045bc12c209eae5bbae92",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g040",
+    "source": "AIMS-run/compress/Compress-y/8.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "4310aba4775e1024db5fbc836e4a1b5521777c34f41a3ead376f125bd63710a5",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g041",
+    "source": "AIMS-run/compress/Compress-y/9.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "70989281868375b744ce3b1c245133fcc70b99da435ae6cb47602913ab6abc9b",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g042",
+    "source": "AIMS-run/nanotubes/armchair/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1245fbe15cdb9ae6e6e05f57ae4c7cdc2acfc8e4bc9c0dfb57ce0bec731c6942",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g043",
+    "source": "AIMS-run/nanotubes/armchair/compression/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4d2c49ba04d2a0e0d1c26af1463dd47177ff9291681b7bc774efebc5e69bf27c",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g044",
+    "source": "AIMS-run/nanotubes/armchair/compression/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a911c31ec984da19747b5105fa1fa6bd2694a7c60990c5a84ca7dd5bd8cb9891",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g045",
+    "source": "AIMS-run/nanotubes/armchair/compression/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e0e82bc26a3d89b8464ffc407f7e98a7eb7234c3a6233023dc1030432a749fe2",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g046",
+    "source": "AIMS-run/nanotubes/armchair/compression/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "3f4a25c0dc1a0587973b20a17362a303272f2cdb09139f956298d70cd3b547c4",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g047",
+    "source": "AIMS-run/nanotubes/armchair/compression/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a545e53286755c1044aa8e86d5fb541c666d2f2267ac85e58950b63d0021c96c",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g048",
+    "source": "AIMS-run/nanotubes/armchair/compression/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "47bef286816344cea91a70e5272d7dadadea01b932e7d372ffc161f5250692c1",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g049",
+    "source": "AIMS-run/nanotubes/armchair/compression/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e574a407ed6caf6dd7ae28f55a1512b8cccb3171e4569835a3fdf2753f04d600",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g050",
+    "source": "AIMS-run/nanotubes/armchair/compression/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8541dea49874a73f10b8d45566826ed45c6b98a4e2c2fff524c203afd2c77334",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g051",
+    "source": "AIMS-run/nanotubes/armchair/compression/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "38ffd3961c4d43498814f94254c9b4292edff84a6e88d2538cf3c3d365dab124",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g052",
+    "source": "AIMS-run/nanotubes/armchair/compression/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ed6dadf27bc7b93a3d33211ae27eb91d9cf67558896052cb6f4549f62a62a254",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g053",
+    "source": "AIMS-run/nanotubes/armchair/compression/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e07cb6ce0b09a09d4636392d3a373368ff91072a888ca6d4eb8a5354ac15b76e",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g054",
+    "source": "AIMS-run/nanotubes/armchair/compression/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2f4606666bc75808d06ef720384ee62860dacb1f4bbfc2c869fb95c87a4c2590",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g055",
+    "source": "AIMS-run/nanotubes/armchair/compression/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b61278bcf8f6b561599b871a5d0f6d9d0ec77f50ce827f0379b076ed3ff8e25b",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g056",
+    "source": "AIMS-run/nanotubes/armchair/compression/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8e0db798f03414680c3086ae4159855902e14198b2c269143c4295badeea9429",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g057",
+    "source": "AIMS-run/nanotubes/armchair/compression/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2a88275c7ed1c12ec6b4a45591f34b392ca4a18d00993ea9529abd134ee7f055",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g058",
+    "source": "AIMS-run/nanotubes/armchair/compression/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1f7004eebcdc0f7338a5ae313367fd736b30d76c1b0fb55c0f8fad8b66e4fca8",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g059",
+    "source": "AIMS-run/nanotubes/armchair/compression/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f8717473862668e0e442b24caca4caa4006b357be28bace9ba16cb5912467832",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g060",
+    "source": "AIMS-run/nanotubes/armchair/compression/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "79e5ea34b8710075a03aaa6a38f076a3a0b31019ca1fcc2d2b440fd41a45b495",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g061",
+    "source": "AIMS-run/nanotubes/armchair/compression/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "851f7f34e6559eff04e10e84e9855884ad040ce7e20ac94a3e4a1af01f1f5b4a",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g062",
+    "source": "AIMS-run/nanotubes/armchair/compression/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "af8f19805ed02985b191d9cdcaa64082958df127f5276870bea602d9ef25c205",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g063",
+    "source": "AIMS-run/nanotubes/armchair/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1245fbe15cdb9ae6e6e05f57ae4c7cdc2acfc8e4bc9c0dfb57ce0bec731c6942",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g064",
+    "source": "AIMS-run/nanotubes/armchair/strain/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "d8699bc0f9e79a540e6a2d0ab97f507169c38cf197c03be131395cc9d1184825",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g065",
+    "source": "AIMS-run/nanotubes/armchair/strain/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5b2c8c862a90123d700a914bc06dda6a108ebb116ef9331b1ce8322d385da76b",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g066",
+    "source": "AIMS-run/nanotubes/armchair/strain/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c8a89a6439d1abe2e2d8aeea626bb8d3922459cbf55cad023d771ebebdc353df",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g067",
+    "source": "AIMS-run/nanotubes/armchair/strain/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "61298fe9636a9fe1025ace09f22daaeae4a91fdec014945a73f66129702dd9c9",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g068",
+    "source": "AIMS-run/nanotubes/armchair/strain/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "95a89ffdd79e64d21965335b26581190ca6e80eea64d52b3865dc1980b40134c",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g069",
+    "source": "AIMS-run/nanotubes/armchair/strain/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "d11fd1ea33a08459e53b5c94069f626c49a7d42f5fc0f75288ccf76a1c987101",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g070",
+    "source": "AIMS-run/nanotubes/armchair/strain/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f78510258cfdf2f8dd5d96ab2762915faffb1f9a31f56a69a3567d95f2e15ad4",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g071",
+    "source": "AIMS-run/nanotubes/armchair/strain/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "033ebbcbe4bafacb7558e6ce29793119fc4e1f82ff76a893309e3a317ad9fdb6",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g072",
+    "source": "AIMS-run/nanotubes/armchair/strain/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "710ddc16b40f132fee3a6db391ccb858d3da0e65f9c6f63bb091473863a28193",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g073",
+    "source": "AIMS-run/nanotubes/armchair/strain/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "680055fa8a42c406f4866aad794a9f9a37175f3b42466413b25d8b54d1694966",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g074",
+    "source": "AIMS-run/nanotubes/armchair/strain/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f25e36a010036a7060e3edf897e8c8d387bb3f11012c603ee5e78e98f07a23ff",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g075",
+    "source": "AIMS-run/nanotubes/armchair/strain/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9be3f3958dddc26a28077165ffdd870dcb65255b0668a796b31420d231a46b7c",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g076",
+    "source": "AIMS-run/nanotubes/armchair/strain/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ac71f10fda19848a5445ab7ba189df03469f1b309e985e4a619b94424f18fc2e",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g077",
+    "source": "AIMS-run/nanotubes/armchair/strain/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "21dc347a1e4204d1bfbd9ddf8a987f1837828902b5549765b9b9487037e4118a",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g078",
+    "source": "AIMS-run/nanotubes/armchair/strain/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b1e0713f6a6f94ccd5b609e95aacad90754db901cb9b6d5121f0713c6e815026",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g079",
+    "source": "AIMS-run/nanotubes/armchair/strain/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5226c10f7d5c99e20288b46fb0d52ac8fa9d0c8d36eebc32bf6e24110106ce36",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g080",
+    "source": "AIMS-run/nanotubes/armchair/strain/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4185c2098c425f9cf05cbbdfdc09ec69e8f633ba5d4a2e36219fbba03bcda19e",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g081",
+    "source": "AIMS-run/nanotubes/armchair/strain/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "fe75687236ad58c3de4dabfeb90c2a0e8dc95e4ba4c68e899abc940b3e3c770c",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g082",
+    "source": "AIMS-run/nanotubes/armchair/strain/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e3c24aa54102ea78937dede92de5ea81fde0c02b2769393a26ceae10aca77933",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g083",
+    "source": "AIMS-run/nanotubes/armchair/strain/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4bb4c219a765c70326e7a231395f65e5633f456e36faac8478ee1fb8cf1f497d",
+    "system": "nanotubes",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g084",
+    "source": "AIMS-run/nanotubes/zigzag/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a08732d7943140ab1a1354a9571abaed223153ab8dc8433ac1932fc0f06dc318",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g085",
+    "source": "AIMS-run/nanotubes/zigzag/compression/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "d59a06334384b7ce1e9c3dcb46c3ff7bb8734c85915ba000341bb0ed05826660",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g086",
+    "source": "AIMS-run/nanotubes/zigzag/compression/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1642b41376ca6cc96f8dcbeb875793d115b33af42c55df1468c38186895e817a",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g087",
+    "source": "AIMS-run/nanotubes/zigzag/compression/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "566d7986d99f061e20486ee41cb44427ac03a4cc609b7c52436fac07182e63ce",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g088",
+    "source": "AIMS-run/nanotubes/zigzag/compression/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2714017441eaf2112487b1439d4cb23d4019f9fc8b50025db3c9a4dd1b69e9bd",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g089",
+    "source": "AIMS-run/nanotubes/zigzag/compression/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2ab938317ccb169123202e0c171f931f8814f54a3a3d2861de650e2056085642",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g090",
+    "source": "AIMS-run/nanotubes/zigzag/compression/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c06a998f027f54d910869efe490971aaf20a20e04d9f58845e29944b1c00ade2",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g091",
+    "source": "AIMS-run/nanotubes/zigzag/compression/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ed536f9c4d31391ca487c6e72c73e0dcbca064678f3d52333614b21d70af8c25",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g092",
+    "source": "AIMS-run/nanotubes/zigzag/compression/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6f25a7540676f473de4ffd63dc1bca0b4cf75f7a09efada03f08dfc3da021ac8",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g093",
+    "source": "AIMS-run/nanotubes/zigzag/compression/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6e08b5cb473037921880893ff709c37f941aea39a47ebf90eafcb31215924296",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g094",
+    "source": "AIMS-run/nanotubes/zigzag/compression/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5ee157178ef73679495b6bd1fdda8b44a5a8cb61335a64530f351c5d406a68b6",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g095",
+    "source": "AIMS-run/nanotubes/zigzag/compression/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9feeffdedb4972c5b2c988888726ab863f30746879b87273ea78ca22c7cb1fd1",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g096",
+    "source": "AIMS-run/nanotubes/zigzag/compression/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e103859d1fa6d0fced6eba9e168f3a63b8b16b15d1741740ed83b275eade220e",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g097",
+    "source": "AIMS-run/nanotubes/zigzag/compression/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4612ea04ca9c2af6c993be7e482196502448b5200073799c14c290c016cb8917",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g098",
+    "source": "AIMS-run/nanotubes/zigzag/compression/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4633b7e8cf78477d09c577a63df8f89062246d65fd5524195f8a57430dc6f12c",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g099",
+    "source": "AIMS-run/nanotubes/zigzag/compression/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e7dd7e82873a2e6a0cb5abb6159e971ec8a1fd5497c74d1e1616dcfa35f5ff35",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g100",
+    "source": "AIMS-run/nanotubes/zigzag/compression/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b2d001585f5ce52dd3b93d8c7fb94e2aa904ed88ac9ee61206ee3afaf2549f04",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g101",
+    "source": "AIMS-run/nanotubes/zigzag/compression/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c6c0008c32dbda07d7488a5a2a58e009272f89cd636440d44f3a57a7e17953c8",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g102",
+    "source": "AIMS-run/nanotubes/zigzag/compression/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b3db03106daa0fa4ba64483b64d96f10d92d249516c63cc69191037b9b976eab",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g103",
+    "source": "AIMS-run/nanotubes/zigzag/compression/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "0c180e8ad6962353956df54cdba2f7e67d59800ee6af0ad3b39586c476bb7861",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g104",
+    "source": "AIMS-run/nanotubes/zigzag/compression/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "3e50ed67a63de2b0505035f842fd4d55d2b7a8746027e795d6f7ea5eba900a62",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g105",
+    "source": "AIMS-run/nanotubes/zigzag/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a08732d7943140ab1a1354a9571abaed223153ab8dc8433ac1932fc0f06dc318",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g106",
+    "source": "AIMS-run/nanotubes/zigzag/strain/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "cf4f168aea167e33ab6e7b401c597e04bbaa77fb6e15251e18a488e03a44268a",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g107",
+    "source": "AIMS-run/nanotubes/zigzag/strain/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "03b1d54d0f4224b591569b6b9c56b533c81ac131eec2939c8b107f8a7c65f89c",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g108",
+    "source": "AIMS-run/nanotubes/zigzag/strain/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ec6b50d6398bce691e1a935505240aa78177c799e62d4465ad60227bf7c2747b",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g109",
+    "source": "AIMS-run/nanotubes/zigzag/strain/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1c593280f10a0f89e7c9f72094a4d179f1f60b4d435424a182fff8012cef866e",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g110",
+    "source": "AIMS-run/nanotubes/zigzag/strain/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "cd6986aa3b2d9accae802b81b54c49da18b54c4b7d2f0a05bb4b1ad730cc28a5",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g111",
+    "source": "AIMS-run/nanotubes/zigzag/strain/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e459c35c89788cab9151abbed7e07311dbe9764998c8cf96a5c66ea03f80599a",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g112",
+    "source": "AIMS-run/nanotubes/zigzag/strain/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "de5b6679cb93f1a5208de128a6f29a7ee491c40c6ad8b2e4234d3528ec27a41e",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g113",
+    "source": "AIMS-run/nanotubes/zigzag/strain/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5cebe247ac5bcc34c205ed859db3cde689334644e24d58d16803582ea469f241",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g114",
+    "source": "AIMS-run/nanotubes/zigzag/strain/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "64887161892f97d7990a9d483d2c030db9229693aed879ec19fa2aca30416dac",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g115",
+    "source": "AIMS-run/nanotubes/zigzag/strain/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "10bea711f5aa6e96ac3e0d17b9874090b0f6e6c12782f04fb68567f20e3ecb88",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g116",
+    "source": "AIMS-run/nanotubes/zigzag/strain/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b1c30570a1f7dc537b53cbae798e980ef40c836e1c84079dc541e0975e43d81d",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g117",
+    "source": "AIMS-run/nanotubes/zigzag/strain/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "b631e04545b57dc2be5aec56fd4bf69dd10e78b8caf5c13bc3ff69a72fd2f76a",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g118",
+    "source": "AIMS-run/nanotubes/zigzag/strain/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ca70a517e8d716f6ddc333ab15a05d8ed7e07f211f81f2c045cbe755d9dd2dfd",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g119",
+    "source": "AIMS-run/nanotubes/zigzag/strain/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "966bc7c6fb15c1785827dcdf765f007db71bc73f443c0e53f7763f9fe63d3e12",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g120",
+    "source": "AIMS-run/nanotubes/zigzag/strain/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "534c1d25361f103772f0250184736b24db340889fb4e2b8c50f442a9bcca11fc",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g121",
+    "source": "AIMS-run/nanotubes/zigzag/strain/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8610d780fa36371a8e74f8729d1afebd40013bf40fd9acba811a114efbeabce3",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g122",
+    "source": "AIMS-run/nanotubes/zigzag/strain/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "fc042c336ae7354469b165f93dc48ef7fa3a1142c13aa492307cf4c8b049bbeb",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g123",
+    "source": "AIMS-run/nanotubes/zigzag/strain/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "344eb1ca9c34b966926231ca527a7714dbf846aae611770dbe7d937f8d705df5",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g124",
+    "source": "AIMS-run/nanotubes/zigzag/strain/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "98a060bd3cc1856e0ed9c0f0c6fea38b9a465e371f0e729470e79d8f8e3bc6ff",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g125",
+    "source": "AIMS-run/nanotubes/zigzag/strain/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "bbb3df3c9751b245e7d9e1819ea67151dc7764526b46877427cfcf4b50edf08e",
+    "system": "nanotubes",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g126",
+    "source": "AIMS-run/ribbons/armchair/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "57a9a689aa8b2638d4feb77b1ba1de581bdecb4fe457eb3a3f61f12f43bb74ff",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g127",
+    "source": "AIMS-run/ribbons/armchair/compression/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8e8e5b07cf3b5b737e4221db76e7698d61b256d18ef177f182ee5fe8fd80d34f",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g128",
+    "source": "AIMS-run/ribbons/armchair/compression/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4cb23e60e28673246735a2100e7e9b763039f117b3cbe7f7d78743645fb7751f",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g129",
+    "source": "AIMS-run/ribbons/armchair/compression/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5556a4cab902d819d4b1103bec5cb0569fe7895fb424e58d37b4cbb00f6236d3",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g130",
+    "source": "AIMS-run/ribbons/armchair/compression/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8772f1c10c799de700b0eb3c71eb9f9dff917112ee69afe97d6ad0061c5fa363",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g131",
+    "source": "AIMS-run/ribbons/armchair/compression/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "058678bc7eafb718c5f5bd86f9e187e938b003dd68c24d9e022cfb886fad382b",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g132",
+    "source": "AIMS-run/ribbons/armchair/compression/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6e24f26d504bf01373865bcd9579a2bf1d65b3eedcd85c78eb8373d0eb9b3cce",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g133",
+    "source": "AIMS-run/ribbons/armchair/compression/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "33685b91b238a7b94d1a79e7565c551a366383a1430ee196a8c53643a442aa69",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g134",
+    "source": "AIMS-run/ribbons/armchair/compression/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2bbfe5ba8f13a03900428b17dbe84e16f64fe548f6314ed395b8384db3393ff5",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g135",
+    "source": "AIMS-run/ribbons/armchair/compression/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "d9e1daf229ea83920188589867bcd269f6438b5b7778220f41de6c9d7bfca5c4",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g136",
+    "source": "AIMS-run/ribbons/armchair/compression/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "3d2d34cda7a9bef1a1a9ff5d745477126dbf66ddfebd09f9a8c5e5ce54652a36",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g137",
+    "source": "AIMS-run/ribbons/armchair/compression/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c527f63c10109d5bfe61aa55f96edf92641686721ea2a5d599c2ec7c0907a96d",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g138",
+    "source": "AIMS-run/ribbons/armchair/compression/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "3f1dc2467fc6c6b6f5e675c22d6d99aacf6b95f526fd392f640f45fdc59f7464",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g139",
+    "source": "AIMS-run/ribbons/armchair/compression/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7e4704b309188daf5445f0c9747770c079dc0f2f4b4538a5fb8782620641cf2c",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g140",
+    "source": "AIMS-run/ribbons/armchair/compression/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8e56a30397cf47f31e5e00df75d252b32b9e5030f44ce086dd8abae9763f258d",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g141",
+    "source": "AIMS-run/ribbons/armchair/compression/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7540c5ef15e3bdb9ff788f238a79228a44942db22acf475235f440001d9ba2f5",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g142",
+    "source": "AIMS-run/ribbons/armchair/compression/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "8362704f8ca1a50446b819d5f0754de1729a0d95a89d565ea7b6679ec9e80eaf",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g143",
+    "source": "AIMS-run/ribbons/armchair/compression/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "29d6b040b5830ebbca283efc63c65a0711ca5e7506ca8e763d80b8445ba90947",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g144",
+    "source": "AIMS-run/ribbons/armchair/compression/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c1dbc3c855cccea00f8eeab6eeea76eb7d60b93af0476eea22647fdcaa23017d",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g145",
+    "source": "AIMS-run/ribbons/armchair/compression/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "793fafb516ed5e365297bac211840217f6405b6d1381a32e750a2b04c278aaae",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g146",
+    "source": "AIMS-run/ribbons/armchair/compression/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "21d889f65d1aa5239e03e4c431b2f76f6e6d19d7ae0a954530e128ef566ade25",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g147",
+    "source": "AIMS-run/ribbons/armchair/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c7a9b63a6c9946e1e4f68b8cd69a4a05630385a0dd556f1e721c7b2df3a74b1f",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g148",
+    "source": "AIMS-run/ribbons/armchair/strain/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4742311da80d923331dfabc0fbd8acb851f7be29249bcc0121f1a8acebdef67e",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g149",
+    "source": "AIMS-run/ribbons/armchair/strain/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "83b0b03103aa82676e0abfbdcad3c747c55f9703227c9af0208ffe642852ad89",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g150",
+    "source": "AIMS-run/ribbons/armchair/strain/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "0e4b07044182a307761b1e9ee1b33e716ae7ed760605b1de6374aa6c0bcbfbda",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g151",
+    "source": "AIMS-run/ribbons/armchair/strain/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "fcb8e2fb550564862323ecd8669106cc84d502c16f98eb3a7e55da2d8c1d4a67",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g152",
+    "source": "AIMS-run/ribbons/armchair/strain/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a2ed830fec567b4748f7bda8b6046d385384fd5855e75a685759d334b21fe80b",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g153",
+    "source": "AIMS-run/ribbons/armchair/strain/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7d8981d186421cab6c924b0e03c22006c1bab028a1b20e7b91be0a65551a61f9",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g154",
+    "source": "AIMS-run/ribbons/armchair/strain/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5b17ee687034653f06dc5e8e83c21906432aff1892f78662a6c1d6aba6be7fb1",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g155",
+    "source": "AIMS-run/ribbons/armchair/strain/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "725ef24e89cc67ab8511bd3cfda5984a75bcb3ed6b7d16ab3640529a1448e8fa",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g156",
+    "source": "AIMS-run/ribbons/armchair/strain/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "44cfb8e2443590e8e60a52d02790132b44a60456c22dd285e6c7adbb5f46634e",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g157",
+    "source": "AIMS-run/ribbons/armchair/strain/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7275c4263b95ed8c574fe520ac82f4c184aca0f2933b52c183a305a5ac300121",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g158",
+    "source": "AIMS-run/ribbons/armchair/strain/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4d97131f2f5dc7649c6d8c95ca7145fff8c0e1ae89178dff116ff9e46de93c7c",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g159",
+    "source": "AIMS-run/ribbons/armchair/strain/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9f30dec98a26ba2f70e16386fed666aaf90b39d8abffc1a84e2edb8532b44e1b",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g160",
+    "source": "AIMS-run/ribbons/armchair/strain/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1991489686565d247ddf203b9b6eb83e320635d74ecab2215da324819e633f76",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g161",
+    "source": "AIMS-run/ribbons/armchair/strain/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6eb9eff2ddffbf6b08fb0983df953d41c607baa4bea6700255efa418db520689",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g162",
+    "source": "AIMS-run/ribbons/armchair/strain/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "935011fa1155f50c3d5d9f06556e4a2992a0d4f17673a55bbf39f454599cd6b6",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g163",
+    "source": "AIMS-run/ribbons/armchair/strain/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9602edf84832c1d36b92f54d3b99f67ca7af614bd9588472ac0aa5d11c0c23a5",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g164",
+    "source": "AIMS-run/ribbons/armchair/strain/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "878083b1320019be15f4de5386ce44c18c2e1df49a4dd9a64a96489f49c30a8a",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g165",
+    "source": "AIMS-run/ribbons/armchair/strain/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9c5be6471ea5ceeac9aa492465ec832200ec82ced6d004dc0ecda23ecef7d5a2",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g166",
+    "source": "AIMS-run/ribbons/armchair/strain/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ad31d7c244eda55af3194b18710fb6fdc4897a45eabae5ef88aeef3fa5da91e0",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g167",
+    "source": "AIMS-run/ribbons/armchair/strain/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "37d33762cb8bb28d681abca4d3c0b5c45bf4e429fde297c884be4b69eead21f2",
+    "system": "ribbons",
+    "orientation": "armchair",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g168",
+    "source": "AIMS-run/ribbons/zigzag/compression/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e6a2365e62c54f92866c956bf3938b60a411ed778e3915c4f98987b2ce71011d",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g169",
+    "source": "AIMS-run/ribbons/zigzag/compression/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a6d50145f88a200fe3fb933f0d5dc242a6182863ce48c13121a86c7cf38581bc",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g170",
+    "source": "AIMS-run/ribbons/zigzag/compression/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "326b0b5719a843f685ce8be0884cd84c64bd6aae7b4c8ef40ace1442019f667b",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g171",
+    "source": "AIMS-run/ribbons/zigzag/compression/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "25ba544f550659e5891197375c57db56e9c91263bfd5f0240222293046964a81",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g172",
+    "source": "AIMS-run/ribbons/zigzag/compression/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "3e5187d9f77f19bbdec2ffc96b6b3bbcb287ca3ef1e2f46744d4f00d5429c8ca",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g173",
+    "source": "AIMS-run/ribbons/zigzag/compression/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6bd88bbab6530066493200e8696daa70c7e36cbb026ac3c29c4cbd0eb42d44a9",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g174",
+    "source": "AIMS-run/ribbons/zigzag/compression/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2138dd2b92e3dfe3e4343d7a3db525431e07ccc7f287d6dd8cfad02d16c99108",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g175",
+    "source": "AIMS-run/ribbons/zigzag/compression/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "97a717579bc9593833bee3838d40708d8bc56ce2776833bfd894d74665c9e84b",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g176",
+    "source": "AIMS-run/ribbons/zigzag/compression/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "faa1cf20078012b38475916cebb530b6b2f682efac7c11095a447bba0fe85e14",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g177",
+    "source": "AIMS-run/ribbons/zigzag/compression/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "d6dc0cb32868906563fa66117dc46c0b1d8d1a20ed621359f29d7dcf0548c43a",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g178",
+    "source": "AIMS-run/ribbons/zigzag/compression/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a4d336a0caf785830866787c3ff13b74a3c36bd3bba80de7b66df4e6bdc91c82",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g179",
+    "source": "AIMS-run/ribbons/zigzag/compression/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "6e068efe787cfd03bf65986997b688859d1cfe1701d523dc4936de1257f3b693",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g180",
+    "source": "AIMS-run/ribbons/zigzag/compression/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "257da6f93effc4a892d2800541e0ab93acce41f56b6ad9c9f0155089588365c1",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g181",
+    "source": "AIMS-run/ribbons/zigzag/compression/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "ac264bb310f5afc3a5c4d6f68cdc2a65aa4a729ba9b9701d7b4158441b45e2a6",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g182",
+    "source": "AIMS-run/ribbons/zigzag/compression/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7f767217cc74529e2b9ada371d35485363d5a43f835e72fd0e8e1d4cdbdbd6cb",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g183",
+    "source": "AIMS-run/ribbons/zigzag/compression/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "e51c41ee123a2c1a9127b3c482a9d6d0910f4ca95088eba3deba7c9b409b8c81",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g184",
+    "source": "AIMS-run/ribbons/zigzag/compression/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f22fbc960d28000ed4ae6ccc7143f5ae093e699b19538d38c015a5a3931dd9d0",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g185",
+    "source": "AIMS-run/ribbons/zigzag/compression/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "687eef455e6dbc9743659645212fe60777f1da1dcfbfee44dfba59dd22a46d37",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g186",
+    "source": "AIMS-run/ribbons/zigzag/compression/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1c5fa968a9d955c42aedf04a77fa4d468af18626679a8375bf78db838479dae5",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g187",
+    "source": "AIMS-run/ribbons/zigzag/compression/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f405007656b64dbd880c4ebd7afb2d599f7e87d52cb8ec05d570d1ac215a1d56",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g188",
+    "source": "AIMS-run/ribbons/zigzag/compression/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "db7bad47c9939bdf26163f7f57b78d38067a86a7dca2cde079329d7e2f416331",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "compression",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g189",
+    "source": "AIMS-run/ribbons/zigzag/strain/0.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "a4e124d3c1662595ed86417a6982ffe6903ae41b27f6e31e4884d2473a66ba43",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g190",
+    "source": "AIMS-run/ribbons/zigzag/strain/1.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9da544340bb1286807bd1fa84a45266243b7d0de364777af9796811bd0de6cb9",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g191",
+    "source": "AIMS-run/ribbons/zigzag/strain/10.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "7ff98f1a160eb8e72d3c0b8b0a34b22e0b3a0875da90520fc43b617aafdf9da0",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g192",
+    "source": "AIMS-run/ribbons/zigzag/strain/11.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "dd569d0355c4173f438179d6a164f28462977efa7ae6bf00229d7e75c1ffd867",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g193",
+    "source": "AIMS-run/ribbons/zigzag/strain/12.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "2e2ce15d2358fbe1a5a5fc506998ef6075bbcacd29372c93d9d6f093e1f46a45",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g194",
+    "source": "AIMS-run/ribbons/zigzag/strain/13.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "0813b803c8b96b5b9179675aee2f5d3a271b367c00fb529bf870ac24a5b2f2c1",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g195",
+    "source": "AIMS-run/ribbons/zigzag/strain/14.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "89c693d78e861394e7033426cda237efbc17c5c7f18a873dcbf6799ee9c59afa",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g196",
+    "source": "AIMS-run/ribbons/zigzag/strain/15.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "5ed37f478ab4922ea27e5d21204c7597ca77b7887ccf36d64ae38a0da8943ca3",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g197",
+    "source": "AIMS-run/ribbons/zigzag/strain/16.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "da0a513e5ab52f3c013ddc13ed2cc65419fabb0b39b93c5c0c40fdef14b5084a",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g198",
+    "source": "AIMS-run/ribbons/zigzag/strain/17.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "1f5b2f37ee771fe90d90c148653a065ea5a59ee28dba333ce223fe2daa404fe5",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g199",
+    "source": "AIMS-run/ribbons/zigzag/strain/18.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "eba2518248296fe6422f97240ab237dd6ede3a471c3a58f04cb706b63d94307e",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g200",
+    "source": "AIMS-run/ribbons/zigzag/strain/19.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "abbd31e826b14d8b977489af26c81227806dc4db2810ccfcfd6e8c8683aba421",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g201",
+    "source": "AIMS-run/ribbons/zigzag/strain/2.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "18859c0645e110a69b1efebddc5045e34b5f773bf53e1fa6b9a4a67ffce1b7b8",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g202",
+    "source": "AIMS-run/ribbons/zigzag/strain/20.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "4b5127a323178c67ba0bba2a9048e77ffb2d5cd7a7dea375fbc1e5c03c02493b",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g203",
+    "source": "AIMS-run/ribbons/zigzag/strain/3.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "f9eda7470912652ab36125717dba5fa50bb6b8334906c968cfad8c71c4dcd642",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g204",
+    "source": "AIMS-run/ribbons/zigzag/strain/4.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "bc56fa4f9516e7a301b65a07de0ce82fdc3f6f062ab107e2b452fab6fc5777d7",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g205",
+    "source": "AIMS-run/ribbons/zigzag/strain/5.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "269e4a48cc052fd01c04dc7f7bf19e7b2d0ddd1fcfcb88c746169997e4681953",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g206",
+    "source": "AIMS-run/ribbons/zigzag/strain/6.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "c835ed84251ff1627f41b78f342e039a334695db67c3c728d6693ec51509e9ba",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g207",
+    "source": "AIMS-run/ribbons/zigzag/strain/7.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "896e81a30b0e26df0a7762a34980c0a92c035bb4e9bdd8bb04b45a7f9b20a82c",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g208",
+    "source": "AIMS-run/ribbons/zigzag/strain/8.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "9b31033394dd8a9d7de1edfd0f53fd7585a5f43c16f64cdde99d7057bc14fbb1",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g209",
+    "source": "AIMS-run/ribbons/zigzag/strain/9.0%/input_files_HSE06_inter/input_files/geometry.in",
+    "sha256": "855062fb1737eaddb32f0f15798abe88dbc90df93b2a14420ac9dee313fb2a6a",
+    "system": "ribbons",
+    "orientation": "zigzag",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g210",
+    "source": "AIMS-run/strain/Strain-x/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d106d36ace62e2c87dac1aa1a7522efa036375fd1734de5bcfe82a2543583ff3",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g211",
+    "source": "AIMS-run/strain/Strain-x/1.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d58b2dbc8034a19c29dcca7a6a4f018c7d2add57c08618278aca3e753188da9f",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g212",
+    "source": "AIMS-run/strain/Strain-x/10.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ff9fc71f54c1e6fd75dd85df12f809f92752180d42e276ac660139def65ae823",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g213",
+    "source": "AIMS-run/strain/Strain-x/11.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "56aeac5ea443984c3c3fcb1a4f25cacd00d6b00a16da81a26752467c0f2c14b2",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g214",
+    "source": "AIMS-run/strain/Strain-x/12.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "28effba9833f5d8c9e0aa062d3a0b30088673adf818ea73aa890113493cd386e",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g215",
+    "source": "AIMS-run/strain/Strain-x/13.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "44a45574af851eaba51a84129b0b2673698104ba6984875b0ce8bfedd1dfbfef",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g216",
+    "source": "AIMS-run/strain/Strain-x/14.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "959380b5b6053a3a3c2d9c003a8870c1bc9b300a27f8e2f1833234b95b3bf561",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g217",
+    "source": "AIMS-run/strain/Strain-x/15.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "227ff011e76850648e091315d3d42d29bc68ae2c62af09aa40ba77723b21a409",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g218",
+    "source": "AIMS-run/strain/Strain-x/16.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "cef3c6e4be45112d2a0346362bfc0c3f8b7d424014254f701c18c7cf8c0d641a",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g219",
+    "source": "AIMS-run/strain/Strain-x/17.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "af0e54781503ccf01e86b5dd1082ccc737bdb077328c28d33a06eda0993c733c",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g220",
+    "source": "AIMS-run/strain/Strain-x/18.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "42bcb1a5ea49c06932f683ca32f744ed2b413ecfcb8c45190d5f4bde30a8c783",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g221",
+    "source": "AIMS-run/strain/Strain-x/19.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "0522dedf66f15326cd9ae94d64a0253b25028111b9a4ad0a3cc9584d5270a75b",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g222",
+    "source": "AIMS-run/strain/Strain-x/2.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a91b22845786bc2cffdb66281e166050f2d65a1c6459ff4098e8e07f32e73085",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g223",
+    "source": "AIMS-run/strain/Strain-x/20.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "9a1eb181b5f87464870897c6e0e6d67960553c2ec222eaffc93548e5f09a4b26",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g224",
+    "source": "AIMS-run/strain/Strain-x/3.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ff6d4c8da01edab266256912c1d95a4c371ced82249df8654140d3ff9e09b749",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g225",
+    "source": "AIMS-run/strain/Strain-x/4.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "52e29100ca51e1e0d62f0592788d0c4a3438a0581c158017ba8d692f5beefb1f",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g226",
+    "source": "AIMS-run/strain/Strain-x/5.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "945f541efd29de5783b779eaef0b288eda1b9ac3aa9f696a54720c8a681b64c7",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g227",
+    "source": "AIMS-run/strain/Strain-x/6.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "6dc795bbdba68f25085f92750af814708164a2e679d2ae4217f00c55f749519a",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g228",
+    "source": "AIMS-run/strain/Strain-x/7.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "3a0a3ffd38ec7e935662bef9a7684cb1c4487d8bbbbdfcfc7b1cee98652d9142",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g229",
+    "source": "AIMS-run/strain/Strain-x/8.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "022a89c2d53011b4567a768579855e50a3b6b96cb48a4d3bcf0aadbc528d3320",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g230",
+    "source": "AIMS-run/strain/Strain-x/9.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "cc500da9e9ecd67b6fa9df563e087d538facd3f415780fb9bea38f4a7e46cf64",
+    "system": "sheet",
+    "orientation": "x",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  },
+  {
+    "key": "g231",
+    "source": "AIMS-run/strain/Strain-y/0.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d106d36ace62e2c87dac1aa1a7522efa036375fd1734de5bcfe82a2543583ff3",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 0.0
+  },
+  {
+    "key": "g232",
+    "source": "AIMS-run/strain/Strain-y/1.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "840db40d35ca5664d734ec90622d7969dd7afbab45d0b9c7d6715fdb89e71c79",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 1.0
+  },
+  {
+    "key": "g233",
+    "source": "AIMS-run/strain/Strain-y/10.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "7f1c8321a84c5819f55a13dd5b6feaf8d1101bd057e3689a28b87a430246a5c1",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 10.0
+  },
+  {
+    "key": "g234",
+    "source": "AIMS-run/strain/Strain-y/11.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "747bcc9641ed53e86fb243a2e32b1f87ab32a2fc5eeb5d19b946a9affe6034ce",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 11.0
+  },
+  {
+    "key": "g235",
+    "source": "AIMS-run/strain/Strain-y/12.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "b9c1aad27f064551549da24c421651ddab2af535e9138085a7d04c47c3117221",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 12.0
+  },
+  {
+    "key": "g236",
+    "source": "AIMS-run/strain/Strain-y/13.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "482554bd0c363ddd9dfd657c721b4a343ece8c610470c6d262fe31dec81a6171",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 13.0
+  },
+  {
+    "key": "g237",
+    "source": "AIMS-run/strain/Strain-y/14.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d2e8e942ae977752a207615710be728d7e788e4c2500ad2f62ab58c3cd52e53b",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 14.0
+  },
+  {
+    "key": "g238",
+    "source": "AIMS-run/strain/Strain-y/15.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "66a562f95b7d0a8f03b9e6292a643e0b92305c5b2f8be39b9007d58e96c7de51",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 15.0
+  },
+  {
+    "key": "g239",
+    "source": "AIMS-run/strain/Strain-y/16.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ad82a516e0e0107b5a22dbde53432ad5f155cf09a9860248a61df06f79332c62",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 16.0
+  },
+  {
+    "key": "g240",
+    "source": "AIMS-run/strain/Strain-y/17.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a346d208e1a28ec439b29264ef1270386c341c0e63363ad8bb62d02b0a85ecee",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 17.0
+  },
+  {
+    "key": "g241",
+    "source": "AIMS-run/strain/Strain-y/18.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "ce1a6cc9064b3c0970444b6163d565e31890ca22938ff85aee28cdc6a68db5bf",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 18.0
+  },
+  {
+    "key": "g242",
+    "source": "AIMS-run/strain/Strain-y/19.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "6858480134aa900907830b24b78c1ea19996137595ec699911c1df1e7e49faf0",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 19.0
+  },
+  {
+    "key": "g243",
+    "source": "AIMS-run/strain/Strain-y/2.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "a78f364eb943d0ebe2821112be4a40ef9cf907370c4eb0a6796c64b4f1b7b18e",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 2.0
+  },
+  {
+    "key": "g244",
+    "source": "AIMS-run/strain/Strain-y/20.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "1d9fcc40ec4cdf7b36397d39e5d4d56c560498723fa2d4462a7953f3d096c0c5",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 20.0
+  },
+  {
+    "key": "g245",
+    "source": "AIMS-run/strain/Strain-y/3.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "8af549929e79f6f364c7619429369a78617205105f2b235cca9bf8c4ecb428cf",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 3.0
+  },
+  {
+    "key": "g246",
+    "source": "AIMS-run/strain/Strain-y/4.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "e70064919c63828e015b3268c6abbc9efb5c5e28073c47a1d5f88e49b371e1bd",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 4.0
+  },
+  {
+    "key": "g247",
+    "source": "AIMS-run/strain/Strain-y/5.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "d5f8eccea632e402b71cfc3333307b8d81a21665f5214906e3bfc2d48626fc01",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 5.0
+  },
+  {
+    "key": "g248",
+    "source": "AIMS-run/strain/Strain-y/6.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "59cefd78c8392dc939317b4b9be6d724ecd334c31e8f2f37937f9718f5d22e3c",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 6.0
+  },
+  {
+    "key": "g249",
+    "source": "AIMS-run/strain/Strain-y/7.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "bde3ec7679a5b8f2a2e1918284ba7c7d3d29df26dae007a86bc60c8c506bd778",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 7.0
+  },
+  {
+    "key": "g250",
+    "source": "AIMS-run/strain/Strain-y/8.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "df6031faf45dea5d1cd44cf417c7f021088b6cddbb5160dc57b35a456baf2182",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 8.0
+  },
+  {
+    "key": "g251",
+    "source": "AIMS-run/strain/Strain-y/9.0%/input_files_HSE06_tight/input_files/geometry.in",
+    "sha256": "b7cbfd295321e628866b44cfdfd9b12b2f67466bcc7b4c6e1449cd6332861787",
+    "system": "sheet",
+    "orientation": "y",
+    "mode": "strain",
+    "magnitude_pct": 9.0
+  }
+]

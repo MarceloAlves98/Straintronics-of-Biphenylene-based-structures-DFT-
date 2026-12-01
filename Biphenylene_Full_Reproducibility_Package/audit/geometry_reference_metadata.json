@@ -1,0 +1,1043 @@
+{
+  "10.1524/zkri.1979.150.14.23": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          7
+        ]
+      ],
+      "date-time": "2026-10-07T02:05:34Z",
+      "timestamp": 1791338734597,
+      "version": "4.3.1"
+    },
+    "reference-count": 0,
+    "publisher": "Walter de Gruyter GmbH",
+    "issue": "1-4",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1979,
+          12,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1524/zkri.1979.150.14.23",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2014,
+          1,
+          14
+        ]
+      ],
+      "date-time": "2014-01-14T15:31:05Z",
+      "timestamp": 1389713465000
+    },
+    "page": "23-52",
+    "source": "Crossref",
+    "is-referenced-by-count": 113,
+    "title": "Effective coordination numbers (ECoN) and mean fictive ionic radii (MEFIR)",
+    "prefix": "10.1524",
+    "volume": "150",
+    "author": [
+      {
+        "given": "Rudolf",
+        "family": "Hoppe",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "374",
+    "published-online": {
+      "date-parts": [
+        [
+          2015,
+          9,
+          18
+        ]
+      ]
+    },
+    "container-title": "Zeitschrift für Kristallographie - Crystalline Materials",
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.degruyter.com/document/doi/10.1524/zkri.1979.150.14.23/xml",
+        "content-type": "application/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.degruyter.com/document/doi/10.1524/zkri.1979.150.14.23/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          21
+        ]
+      ],
+      "date-time": "2021-06-21T21:34:52Z",
+      "timestamp": 1624311292000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.degruyter.com/document/doi/10.1524/zkri.1979.150.14.23/html"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1979,
+          12,
+          1
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "1-4",
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            18
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1979,
+            12,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1524/zkri.1979.150.14.23"
+    ],
+    "URL": "http://dx.doi.org/10.1524/zkri.1979.150.14.23",
+    "relation": {},
+    "ISSN": [
+      "2196-7105",
+      "2194-4946"
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          1979,
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  "10.1524/zkri.1979.150.1-4.23": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ],
+      "date-time": "2026-09-30T12:08:29Z",
+      "timestamp": 1790770109664,
+      "version": "4.1.0"
+    },
+    "reference-count": 32,
+    "publisher": "Walter de Gruyter GmbH",
+    "issue": "1-4",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          1979,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1524/zkri.1979.150.1-4.23",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2010,
+          8,
+          25
+        ]
+      ],
+      "date-time": "2010-08-25T09:57:01Z",
+      "timestamp": 1282730221000
+    },
+    "page": "23-52",
+    "source": "Crossref",
+    "is-referenced-by-count": 588,
+    "title": "Effective coordination numbers (ECoN) and mean Active fictive ionic radii (MEFIR)<sup>[1,2]</sup>*",
+    "prefix": "10.1524",
+    "volume": "150",
+    "author": [
+      {
+        "given": "Rudolf",
+        "family": "Hoppe",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "374",
+    "reference": [
+      {
+        "key": "p_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19764200105"
+      },
+      {
+        "key": "p_2",
+        "first-page": "16",
+        "volume": "422",
+        "author": "Fink D.",
+        "year": "1976",
+        "journal-title": "Inselstruktur. Z. Anorg. Allg. Chem."
+      },
+      {
+        "key": "p_3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF01507528"
+      },
+      {
+        "key": "p_4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00629253"
+      },
+      {
+        "key": "p_6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0025-5408(76)90123-9"
+      },
+      {
+        "key": "p_7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19723930103"
+      },
+      {
+        "key": "p_8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1524/zkri.1971.133.133.127"
+      },
+      {
+        "key": "p_9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1107/S0567739473000689"
+      },
+      {
+        "key": "p_11",
+        "first-page": "1957",
+        "volume": "32",
+        "year": "1976",
+        "journal-title": "Calculating Cation-Oxygen Bond Valences. Acta Crystallogr."
+      },
+      {
+        "key": "p_13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/anie.197000251"
+      },
+      {
+        "key": "p_14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19150920126"
+      },
+      {
+        "key": "p_15",
+        "first-page": "452",
+        "volume": "22",
+        "author": "Hoppe R.",
+        "year": "1967",
+        "journal-title": "Spec. Publ."
+      },
+      {
+        "key": "p_17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19784400108"
+      },
+      {
+        "key": "p_19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19703780306"
+      },
+      {
+        "key": "p_20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1107/S0567739476001551"
+      },
+      {
+        "key": "p_22",
+        "first-page": "3206",
+        "volume": "55",
+        "author": "Abrahams S. C",
+        "year": "1971",
+        "journal-title": "Crystal Structure. J. Chem. Phys."
+      },
+      {
+        "key": "p_25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1107/S0365110X61000747"
+      },
+      {
+        "key": "p_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "1499",
+        "DOI": "10.1107/S0567740870004399",
+        "volume": "26",
+        "author": "Obertreffer J. A.",
+        "year": "1970",
+        "journal-title": "Acta Crystallogr."
+      },
+      {
+        "key": "p_30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF00636824"
+      },
+      {
+        "key": "p_31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1524/zkri.1977.146.1-3.43"
+      },
+      {
+        "key": "p_32",
+        "first-page": "267",
+        "volume": "85",
+        "author": "Fert A.",
+        "year": "1962",
+        "journal-title": "Bull. Soc. Franc. Mineral. Crystallogr."
+      },
+      {
+        "key": "p_35",
+        "doi-asserted-by": "crossref",
+        "first-page": "2144",
+        "DOI": "10.1107/S0567740869005267",
+        "volume": "25",
+        "author": "O'Connor B. H.",
+        "year": "1969",
+        "journal-title": "Acta Crystallogr."
+      },
+      {
+        "key": "p_37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0022-3697(62)90143-9"
+      },
+      {
+        "key": "p_38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19683630306"
+      },
+      {
+        "key": "p_39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19713860205"
+      },
+      {
+        "key": "p_40",
+        "doi-asserted-by": "crossref",
+        "first-page": "1058",
+        "DOI": "10.1107/S0567740870003618",
+        "volume": "26",
+        "author": "Lind M. D.",
+        "year": "1970",
+        "journal-title": "Acta Crystallogr."
+      },
+      {
+        "key": "p_41",
+        "doi-asserted-by": "crossref",
+        "first-page": "157",
+        "DOI": "10.1524/zkri.1932.82.1.157",
+        "volume": "82",
+        "author": "Nieuwenkamp W.",
+        "year": "1932",
+        "journal-title": "Z. Kristallogr."
+      },
+      {
+        "key": "p_45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/zaac.19562830120"
+      },
+      {
+        "key": "p_47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/anie.196600951"
+      },
+      {
+        "key": "p_49",
+        "first-page": "438",
+        "volume": "6",
+        "year": "1970",
+        "journal-title": "Crystal Chemistry. Adv. Fluorine Chem."
+      },
+      {
+        "key": "p_51",
+        "first-page": "36",
+        "volume": "8",
+        "year": "1973",
+        "journal-title": "Solid State Chemistry. Izyjestaj Jugoslav. Centr. Krist."
+      },
+      {
+        "key": "p_57",
+        "first-page": "575",
+        "volume": "75",
+        "year": "1956",
+        "journal-title": "Fluoriden. Reel. Trav. Chim. Pays-Bas"
+      }
+    ],
+    "container-title": "Zeitschrift für Kristallographie",
+    "original-title": [],
+    "language": "en",
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          8
+        ]
+      ],
+      "date-time": "2025-04-08T09:42:29Z",
+      "timestamp": 1744105349000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://www.degruyterbrill.com/doi/10.1524/zkri.1979.150.1-4.23"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          1979,
+          1
+        ]
+      ]
+    },
+    "references-count": 32,
+    "journal-issue": {
+      "issue": "1-4",
+      "published-print": {
+        "date-parts": [
+          [
+            1979,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1524/zkri.1979.150.1-4.23"
+    ],
+    "URL": "http://dx.doi.org/10.1524/zkri.1979.150.1-4.23",
+    "relation": {},
+    "ISSN": [
+      "0044-2968"
+    ],
+    "subject": [],
+    "container-title-short": "Zeitschrift für Kristallographie",
+    "published": {
+      "date-parts": [
+        [
+          1979,
+          1
+        ]
+      ]
+    }
+  },
+  "10.1107/S2052520615019472": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          7
+        ]
+      ],
+      "date-time": "2026-10-07T17:33:53Z",
+      "timestamp": 1791394433577,
+      "version": "4.3.3"
+    },
+    "reference-count": 30,
+    "publisher": "International Union of Crystallography (IUCr)",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              23
+            ]
+          ],
+          "date-time": "2016-01-23T00:00:00Z",
+          "timestamp": 1453507200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://journals.iucr.org/services/copyrightpolicy.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              23
+            ]
+          ],
+          "date-time": "2016-01-23T00:00:00Z",
+          "timestamp": 1453507200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "http://journals.iucr.org/services/copyrightpolicy.html#TDM"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "iucr.org",
+        "wiley.com",
+        "iucrj.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2016,
+          2,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:p>A new route to apply the charge distribution (CHARDI) method to structures based on heteroligand coordination polyhedra is presented. The previous algorithm used scale factors computed in an iterative way based on the assumption (which turned out to be not always correct) that a real over–under bonding effect affects mainly the anionic charges of each single anion, without grossly modifying the total charge of each type of anion. The new, more general approach is not based on any<jats:italic>a priori</jats:italic>assumption but treats separately the homoligand sub-polyhedra and attributes to each type of atom a fraction of the charge of the atom coordinated to it, computed in a self-consistent iterative way. The distinction between the bonding and non-bonding contact is also redefined in terms of the mean fictive ionic radii (MEFIR), without the need of an empirical parameter, used in the previous algorithm. CHARDI equations are generalized in terms of the new approach and a series of examples is presented.</jats:p>",
+    "DOI": "10.1107/s2052520615019472",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2016,
+          1,
+          23
+        ]
+      ],
+      "date-time": "2016-01-23T09:57:20Z",
+      "timestamp": 1453543040000
+    },
+    "page": "51-66",
+    "update-policy": "https://doi.org/10.1107/cm_01",
+    "source": "Crossref",
+    "is-referenced-by-count": 52,
+    "title": "Charge distribution as a tool to investigate structural details. IV. A new route to heteroligand polyhedra",
+    "prefix": "10.1107",
+    "volume": "72",
+    "author": [
+      {
+        "given": "Massimo",
+        "family": "Nespolo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "329",
+    "published-online": {
+      "date-parts": [
+        [
+          2016,
+          1,
+          23
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "dk5039_bb1",
+        "doi-asserted-by": "crossref",
+        "first-page": "473",
+        "DOI": "10.1515/zkri-2014-1735",
+        "volume": "229",
+        "author": "Beck",
+        "year": "2014",
+        "journal-title": "Z. Kristallogr."
+      },
+      {
+        "key": "dk5039_bb2",
+        "doi-asserted-by": "crossref",
+        "first-page": "697",
+        "DOI": "10.1107/S2052520614011470",
+        "volume": "70",
+        "author": "Bosi",
+        "year": "2014",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb3",
+        "doi-asserted-by": "crossref",
+        "first-page": "864",
+        "DOI": "10.1107/S2052520614017855",
+        "volume": "70",
+        "author": "Bosi",
+        "year": "2014",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb4",
+        "doi-asserted-by": "crossref",
+        "first-page": "1062",
+        "DOI": "10.1107/S010827019001201X",
+        "volume": "47",
+        "author": "Brennan",
+        "year": "1991",
+        "journal-title": "Acta Cryst. C"
+      },
+      {
+        "key": "dk5039_bb5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1305",
+        "DOI": "10.1107/S0567740877005998",
+        "volume": "33",
+        "author": "Brown",
+        "year": "1977",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb6",
+        "doi-asserted-by": "crossref",
+        "first-page": "359",
+        "DOI": "10.1039/CS9780700359",
+        "volume": "7",
+        "author": "Brown",
+        "year": "1978",
+        "journal-title": "Chem. Soc. Rev."
+      },
+      {
+        "key": "dk5039_bb7",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1524/zkri.1986.176.1-2.75",
+        "volume": "176",
+        "author": "Effenberger",
+        "year": "1986",
+        "journal-title": "Z. Kristallogr."
+      },
+      {
+        "key": "dk5039_bb8",
+        "doi-asserted-by": "crossref",
+        "first-page": "34",
+        "DOI": "10.1107/S2052520614027048",
+        "volume": "71",
+        "author": "Eon",
+        "year": "2015",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb9",
+        "doi-asserted-by": "crossref",
+        "first-page": "1063",
+        "DOI": "10.1021/ic50206a056",
+        "volume": "19",
+        "author": "Foust",
+        "year": "1980",
+        "journal-title": "Inorg. Chem."
+      },
+      {
+        "key": "dk5039_bb10",
+        "doi-asserted-by": "crossref",
+        "first-page": "562",
+        "DOI": "10.1107/S2052520615016297",
+        "volume": "71",
+        "author": "Gagné",
+        "year": "2015",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb11",
+        "doi-asserted-by": "crossref",
+        "first-page": "2466",
+        "DOI": "10.1016/j.jssc.2006.04.010",
+        "volume": "179",
+        "author": "Guesmi",
+        "year": "2006",
+        "journal-title": "J. Solid State Chem."
+      },
+      {
+        "key": "dk5039_bb12",
+        "doi-asserted-by": "crossref",
+        "first-page": "25",
+        "DOI": "10.1002/anie.197000251",
+        "volume": "9",
+        "author": "Hoppe",
+        "year": "1970",
+        "journal-title": "Angew. Chem. Int. Ed. Engl."
+      },
+      {
+        "key": "dk5039_bb13",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1524/zkri.1979.150.1-4.23",
+        "volume": "150",
+        "author": "Hoppe",
+        "year": "1979",
+        "journal-title": "Z. Kristallogr."
+      },
+      {
+        "key": "dk5039_bb14",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1016/0022-5088(89)90411-6",
+        "volume": "156",
+        "author": "Hoppe",
+        "year": "1989",
+        "journal-title": "J. Less-Common Met."
+      },
+      {
+        "key": "dk5039_bb15",
+        "unstructured": "IUPAC (1997). Compendium of Chemical Terminology, 2nd ed. Compiled by A. D. McNaught & A. Wilkinson. Oxford: Blackwell Scientific Publications."
+      },
+      {
+        "key": "dk5039_bb16",
+        "first-page": "1039",
+        "volume": "36",
+        "author": "Maisonneuve",
+        "year": "1998",
+        "journal-title": "Can. Mineral."
+      },
+      {
+        "key": "dk5039_bb17",
+        "doi-asserted-by": "crossref",
+        "first-page": "146",
+        "DOI": "10.1016/j.tsf.2005.08.316",
+        "volume": "496",
+        "author": "Marquardt",
+        "year": "2006",
+        "journal-title": "Thin Solid Films"
+      },
+      {
+        "key": "dk5039_bb18",
+        "doi-asserted-by": "crossref",
+        "first-page": "1277",
+        "DOI": "10.2138/am-1996-9-1026",
+        "volume": "81",
+        "author": "Merlino",
+        "year": "1996",
+        "journal-title": "Am. Mineral."
+      },
+      {
+        "key": "dk5039_bb19",
+        "doi-asserted-by": "crossref",
+        "first-page": "626",
+        "DOI": "10.1107/S0108768100005401",
+        "volume": "56",
+        "author": "Mohri",
+        "year": "2000",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb20",
+        "doi-asserted-by": "crossref",
+        "first-page": "1272",
+        "DOI": "10.1107/S0021889811038970",
+        "volume": "44",
+        "author": "Momma",
+        "year": "2011",
+        "journal-title": "J. Appl. Cryst."
+      },
+      {
+        "key": "dk5039_bb21",
+        "doi-asserted-by": "crossref",
+        "first-page": "652",
+        "DOI": "10.1107/S0108768101009879",
+        "volume": "57",
+        "author": "Nespolo",
+        "year": "2001",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb22",
+        "doi-asserted-by": "crossref",
+        "first-page": "902",
+        "DOI": "10.1107/S0108768199008708",
+        "volume": "55",
+        "author": "Nespolo",
+        "year": "1999",
+        "journal-title": "Acta Cryst. B"
+      },
+      {
+        "key": "dk5039_bb23",
+        "doi-asserted-by": "crossref",
+        "first-page": "1010",
+        "DOI": "10.1021/ja01379a006",
+        "volume": "51",
+        "author": "Pauling",
+        "year": "1929",
+        "journal-title": "J. Am. Chem. Soc."
+      },
+      {
+        "key": "dk5039_bb24",
+        "unstructured": "Pauling, L. (1960). The Nature of the Chemical Bond, 3rd ed. Oxford University Press."
+      },
+      {
+        "key": "dk5039_bb25",
+        "doi-asserted-by": "crossref",
+        "first-page": "83",
+        "DOI": "10.1016/0022-4596(91)90378-U",
+        "volume": "95",
+        "author": "Peascoe",
+        "year": "1991",
+        "journal-title": "J. Solid State Chem."
+      },
+      {
+        "key": "dk5039_bb26",
+        "doi-asserted-by": "crossref",
+        "first-page": "6937",
+        "DOI": "10.1021/jp980906f",
+        "volume": "102",
+        "author": "Pendás",
+        "year": "1998",
+        "journal-title": "J. Phys. Chem. B"
+      },
+      {
+        "key": "dk5039_bb27",
+        "doi-asserted-by": "crossref",
+        "first-page": "73",
+        "DOI": "10.1127/0935-1221/2011/0023-2078",
+        "volume": "23",
+        "author": "Pignatelli",
+        "year": "2011",
+        "journal-title": "Eur. J. Mineral."
+      },
+      {
+        "key": "dk5039_bb28",
+        "doi-asserted-by": "crossref",
+        "first-page": "14",
+        "DOI": "10.1016/j.jallcom.2015.04.055",
+        "volume": "641",
+        "author": "Tmar Trabelsi",
+        "year": "2015",
+        "journal-title": "J. Alloys Compd."
+      },
+      {
+        "key": "dk5039_bb29",
+        "doi-asserted-by": "crossref",
+        "first-page": "1346",
+        "DOI": "10.1016/j.materresbull.2007.06.055",
+        "volume": "43",
+        "author": "Toumi",
+        "year": "2008",
+        "journal-title": "Mater. Res. Bull."
+      },
+      {
+        "key": "dk5039_bb30",
+        "doi-asserted-by": "crossref",
+        "first-page": "428",
+        "DOI": "10.1006/jssc.2000.9018",
+        "volume": "156",
+        "author": "Van Tendeloo",
+        "year": "2001",
+        "journal-title": "J. Solid State Chem."
+      }
+    ],
+    "container-title": "Acta Crystallographica Section B Structural Science, Crystal Engineering and Materials",
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://journals.iucr.org/b/issues/2016/01/00/dk5039/dk5039.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "http://journals.iucr.org/b/issues/2016/01/00/dk5039/dk5039.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          13
+        ]
+      ],
+      "date-time": "2025-01-13T10:33:46Z",
+      "timestamp": 1736764426000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://journals.iucr.org/paper?S2052520615019472"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          1,
+          23
+        ]
+      ]
+    },
+    "references-count": 30,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2016,
+            2
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2052520615019472"
+    ],
+    "URL": "http://dx.doi.org/10.1107/S2052520615019472",
+    "relation": {},
+    "ISSN": [
+      "2052-5206"
+    ],
+    "subject": [],
+    "container-title-short": "Acta Crystallogr B Struct Sci Cryst Eng Mater",
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          1,
+          23
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Acta Crystallographica Section B: Structural Science, Crystal Engineering and Materials",
+        "name": "journal",
+        "label": "Publication",
+        "explanation": {
+          "URL": "http://journals.iucr.org/b"
+        }
+      },
+      {
+        "value": "research papers",
+        "name": "content_type",
+        "label": "Content type",
+        "explanation": {
+          "URL": "http://journals.iucr.org/b/services/notesforauthors.html"
+        }
+      },
+      {
+        "value": "Yes",
+        "order": 0,
+        "name": "peer_reviewed",
+        "label": "Peer reviewed",
+        "group": {
+          "name": "peer_review",
+          "label": "Peer review"
+        }
+      },
+      {
+        "value": "Single blind",
+        "order": 1,
+        "name": "review_process",
+        "label": "Review process",
+        "group": {
+          "name": "peer_review",
+          "label": "Peer review"
+        }
+      },
+      {
+        "value": "25 August 2015",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication history"
+        }
+      },
+      {
+        "value": "14 October 2015",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication history"
+        }
+      },
+      {
+        "value": "23 January 2016",
+        "order": 2,
+        "name": "published_online",
+        "label": "Published online",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication history"
+        }
+      },
+      {
+        "value": "© 2016 International Union of Crystallography",
+        "order": 0,
+        "name": "copyright",
+        "label": "Copyright",
+        "explanation": {
+          "URL": "http://journals.iucr.org/services/copyrightpolicy.html"
+        },
+        "group": {
+          "name": "copyright_and_licensing",
+          "label": "Copyright and licencing"
+        }
+      }
+    ]
+  }
+}

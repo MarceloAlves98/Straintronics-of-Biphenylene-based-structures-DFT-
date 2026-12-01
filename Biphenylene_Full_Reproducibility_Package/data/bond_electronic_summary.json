@@ -1,0 +1,250 @@
+{
+  "selected_states": [
+    {
+      "system": "sheet",
+      "orientation": "x",
+      "mode": "strain",
+      "magnitude_pct": 0.0,
+      "actual_strain_pct": 0.0,
+      "signed_path_gap_eV": -1.30998,
+      "cc_mean_A": 1.4230026124962027,
+      "cc_CV_pct": 1.723896281613606,
+      "all_ecn_mean": 2.973612401146498
+    },
+    {
+      "system": "sheet",
+      "orientation": "x",
+      "mode": "strain",
+      "magnitude_pct": 9.0,
+      "actual_strain_pct": 8.996417582989125,
+      "signed_path_gap_eV": 0.14315,
+      "cc_mean_A": 1.471230861418619,
+      "cc_CV_pct": 5.372855617048021,
+      "all_ecn_mean": 2.7480836182705506
+    },
+    {
+      "system": "sheet",
+      "orientation": "x",
+      "mode": "strain",
+      "magnitude_pct": 14.0,
+      "actual_strain_pct": 13.996253045612406,
+      "signed_path_gap_eV": -0.14954,
+      "cc_mean_A": 1.5040651940676273,
+      "cc_CV_pct": 7.549343384689448,
+      "all_ecn_mean": 2.5392283900903494
+    },
+    {
+      "system": "ribbons",
+      "orientation": "armchair",
+      "mode": "strain",
+      "magnitude_pct": 0.0,
+      "actual_strain_pct": 0.0,
+      "signed_path_gap_eV": -1.2451,
+      "cc_mean_A": 1.4336948495531805,
+      "cc_CV_pct": 1.7495701295058932,
+      "all_ecn_mean": 2.9334156028930622
+    },
+    {
+      "system": "ribbons",
+      "orientation": "armchair",
+      "mode": "strain",
+      "magnitude_pct": 10.0,
+      "actual_strain_pct": 9.877160743283486,
+      "signed_path_gap_eV": 0.38626,
+      "cc_mean_A": 1.4879957678625482,
+      "cc_CV_pct": 5.589658921761038,
+      "all_ecn_mean": 2.6924673274551387
+    },
+    {
+      "system": "ribbons",
+      "orientation": "armchair",
+      "mode": "strain",
+      "magnitude_pct": 14.0,
+      "actual_strain_pct": 13.872693999628847,
+      "signed_path_gap_eV": 0.2206199999999999,
+      "cc_mean_A": 1.514821951425945,
+      "cc_CV_pct": 7.48203683798938,
+      "all_ecn_mean": 2.511965111105156
+    },
+    {
+      "system": "ribbons",
+      "orientation": "zigzag",
+      "mode": "compression",
+      "magnitude_pct": 0.0,
+      "actual_strain_pct": 0.0,
+      "signed_path_gap_eV": -0.49973,
+      "cc_mean_A": 1.433566055251256,
+      "cc_CV_pct": 2.1753855742356256,
+      "all_ecn_mean": 2.8758954725937325
+    },
+    {
+      "system": "ribbons",
+      "orientation": "zigzag",
+      "mode": "compression",
+      "magnitude_pct": 7.0,
+      "actual_strain_pct": -7.708699767516681,
+      "signed_path_gap_eV": 0.11541,
+      "cc_mean_A": 1.4075203106739764,
+      "cc_CV_pct": 3.691304939647032,
+      "all_ecn_mean": 2.808980514722589
+    },
+    {
+      "system": "ribbons",
+      "orientation": "zigzag",
+      "mode": "compression",
+      "magnitude_pct": 14.0,
+      "actual_strain_pct": -14.655356888168026,
+      "signed_path_gap_eV": -0.09209,
+      "cc_mean_A": 1.38789366792055,
+      "cc_CV_pct": 4.484458648597743,
+      "all_ecn_mean": 2.759660046629635
+    }
+  ],
+  "correlations": [
+    {
+      "system": "nanotubes",
+      "orientation": "armchair",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -0.9892857142857142,
+      "rho_ECN_gap": 0.9892857142857142,
+      "rho_angles_gap": -0.9892857142857142,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "nanotubes",
+      "orientation": "armchair",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": 0.15714285714285714,
+      "rho_ECN_gap": -0.15714285714285714,
+      "rho_angles_gap": 0.1607142857142857,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "nanotubes",
+      "orientation": "zigzag",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": 0.34642857142857136,
+      "rho_ECN_gap": -0.34642857142857136,
+      "rho_angles_gap": 0.34642857142857136,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "nanotubes",
+      "orientation": "zigzag",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -0.9964285714285712,
+      "rho_ECN_gap": 0.9964285714285712,
+      "rho_angles_gap": -0.9892857142857142,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "ribbons",
+      "orientation": "armchair",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -1.0,
+      "rho_ECN_gap": 1.0,
+      "rho_angles_gap": -1.0,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "ribbons",
+      "orientation": "armchair",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": 0.8964285714285712,
+      "rho_ECN_gap": -0.8964285714285712,
+      "rho_angles_gap": 0.8964285714285712,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "ribbons",
+      "orientation": "zigzag",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": 0.5285714285714286,
+      "rho_ECN_gap": -0.5285714285714286,
+      "rho_angles_gap": 0.5285714285714286,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "ribbons",
+      "orientation": "zigzag",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": true,
+      "rho_D_gap": null,
+      "rho_ECN_gap": null,
+      "rho_angles_gap": null,
+      "interpretation": "excluded: provisional zero reference"
+    },
+    {
+      "system": "sheet",
+      "orientation": "x",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -1.0,
+      "rho_ECN_gap": 1.0,
+      "rho_angles_gap": -1.0,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "sheet",
+      "orientation": "x",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": 0.7035714285714285,
+      "rho_ECN_gap": -0.7035714285714285,
+      "rho_angles_gap": 0.7035714285714285,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "sheet",
+      "orientation": "y",
+      "mode": "compression",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -0.33571428571428563,
+      "rho_ECN_gap": 0.33571428571428563,
+      "rho_angles_gap": -0.33571428571428563,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    },
+    {
+      "system": "sheet",
+      "orientation": "y",
+      "mode": "strain",
+      "n_states": 15,
+      "nominal_interval": "0-14%",
+      "reference_geometry_provisional": false,
+      "rho_D_gap": -1.0,
+      "rho_ECN_gap": 1.0,
+      "rho_angles_gap": -1.0,
+      "interpretation": "descriptive ranks only; shared strain driver"
+    }
+  ],
+  "scope": "All correlations descriptive. No orbital mechanism inferred."
+}

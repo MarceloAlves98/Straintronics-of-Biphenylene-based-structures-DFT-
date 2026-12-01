@@ -1,0 +1,31 @@
+{
+  "n_relaxations": 6,
+  "n_comparisons": 4,
+  "all_geometry_converged": true,
+  "all_scf_converged": true,
+  "all_normal_termination": true,
+  "common_species_sha256": [
+    "5a63a8a627ddd58342c23f6f3ff0514e9a2fec5241122c6cffb2a48d6e7616dd"
+  ],
+  "actual_gaussian_widths_eV": [
+    0.05
+  ],
+  "spin_channels": [
+    1
+  ],
+  "max_log_restart_cell_difference_A": 0.0,
+  "max_log_restart_fractional_difference": 0.0,
+  "max_printed_cartesian_fractional_difference_A": 2.7394557733373404e-07,
+  "maximum_final_force_component_eV_A": 0.00294485,
+  "max_compact_vs_final_summary_energy_difference_eV": 4.001776687800884e-10,
+  "formula": "(E_tube - 8 * E_sheet) / 48, at matched functional and light species settings",
+  "radius_definition": "Mean carbon distance to centroidal axis parallel to the actual stage-final tube lattice vector; vacuum directions unwrapped before projection",
+  "bond_CV_definition": "100 * population standard deviation / mean of undirected C-C distances below 1.80 A with periodic images counted once; 9 sheet or 72 tube edges, degree 3",
+  "geometry_source": "Each stage's final printed fractional geometry equals its geometry.in.next_step exactly at archived precision; not the final production spectral geometry",
+  "caveats": [
+    "This is a static same-composition excess energy relative to the separately relaxed sheet; it includes all structural relaxation and is not a pure curvature contribution.",
+    "Two tube orientations/radii do not establish a universal chirality preference or bending-rigidity scaling.",
+    "Common species settings do not establish basis, k-point or vacuum convergence; sheet and tube dimensionality require different k grids.",
+    "Corrected and electronic-free energies are smoothing-convention diagnostics, not validated physical zero-/finite-temperature free energies."
+  ]
+}

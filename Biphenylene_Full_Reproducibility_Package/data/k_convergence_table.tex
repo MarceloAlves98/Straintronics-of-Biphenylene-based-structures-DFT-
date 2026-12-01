@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering\small
+\caption{\textbf{Archived PBE mesh tests relative to the finest available mesh.} Differences are signed energies per carbon relative to $n=48$ within each series; $n$ specifies $n\times n\times1$ for the sheet and $1\times n\times1$ for ribbons. $E$ is the uncorrected total energy, $F$ the electronic free energy and $E_{\mathrm{corr}}$ the code\textquotesingle s metal-only zero-broadening estimate. All listed states finish with Gaussian width 0.05~eV and light species defaults. Sheet and zigzag-ribbon geometries are fixed; the armchair ribbon is independently relaxed at every mesh, so its differences include geometry changes. These reference-state PBE checks do not establish strained HSE06 gap or orbital-basis convergence.}\label{tab:k_convergence}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model & $n$ & $\delta E$ & $\delta E_{\mathrm{corr}}$ & $\delta F$\\
+ & & (meV/C) & (meV/C) & (meV/C)\\\midrule
+Sheet & 12 & -0.14658 & -0.15208 & -0.15757\\
+Sheet & 24 & -0.08172 & -0.07648 & -0.07123\\
+Sheet & 48 & 0.00000 & 0.00000 & 0.00000\\
+Zigzag ribbon & 12 & +0.18327 & +0.15353 & +0.12380\\
+Zigzag ribbon & 24 & -0.00262 & -0.00445 & -0.00627\\
+Zigzag ribbon & 48 & 0.00000 & 0.00000 & 0.00000\\
+Armchair ribbon & 12 & -0.21914 & -0.20862 & -0.19810\\
+Armchair ribbon & 24 & -0.09264 & -0.08595 & -0.07925\\
+Armchair ribbon & 48 & 0.00000 & 0.00000 & 0.00000\\
+\bottomrule\end{tabular}
+\end{table}

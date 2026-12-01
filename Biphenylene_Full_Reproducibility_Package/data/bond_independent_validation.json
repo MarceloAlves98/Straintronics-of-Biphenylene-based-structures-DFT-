@@ -1,0 +1,114 @@
+[
+  {
+    "path": "AIMS-run/strain/Strain-x/0.0%/input_files_HSE06_tight/input_files",
+    "metrics": {
+      "path": "AIMS-run/strain/Strain-x/0.0%/input_files_HSE06_tight/input_files",
+      "cc_mean_A": 1.4230026124962027,
+      "cc_std_A": 0.02453108912408651,
+      "cc_min_A": 1.3956568134249796,
+      "cc_max_A": 1.4479687401355663,
+      "cc_CV_pct": 1.723896281613606,
+      "bond_strain_mean_pct": 0.0,
+      "all_ecn_mean": 2.973612401146525,
+      "all_ecn_std": 0.0014277443969926643
+    },
+    "max_scalar_error": 3.302436449303947e-14,
+    "max_ring_error": 4.440892098500626e-16
+  },
+  {
+    "path": "AIMS-run/strain/Strain-x/9.0%/input_files_HSE06_tight/input_files",
+    "metrics": {
+      "path": "AIMS-run/strain/Strain-x/9.0%/input_files_HSE06_tight/input_files",
+      "cc_mean_A": 1.4712308614186191,
+      "cc_std_A": 0.07904710997747426,
+      "cc_min_A": 1.3962453849300325,
+      "cc_max_A": 1.6143178461034866,
+      "cc_CV_pct": 5.37285561704802,
+      "bond_strain_mean_pct": 3.3795344620353087,
+      "all_ecn_mean": 2.7480836182708184,
+      "all_ecn_std": 0.17506558904035144
+    },
+    "max_scalar_error": 2.6778579353958776e-13,
+    "max_ring_error": 6.217248937900877e-15
+  },
+  {
+    "path": "AIMS-run/nanotubes/armchair/strain/8.0%/input_files_HSE06_inter/input_files",
+    "metrics": {
+      "path": "AIMS-run/nanotubes/armchair/strain/8.0%/input_files_HSE06_inter/input_files",
+      "cc_mean_A": 1.476306639944356,
+      "cc_std_A": 0.06861332339045044,
+      "cc_min_A": 1.4119082154832452,
+      "cc_max_A": 1.6007320219508843,
+      "cc_CV_pct": 4.647633596841139,
+      "bond_strain_mean_pct": 2.865188833982013,
+      "all_ecn_mean": 2.8089223598839816,
+      "all_ecn_std": 0.13296280725935397
+    },
+    "max_scalar_error": 1.3855583347321954e-13,
+    "max_ring_error": 2.842170943040401e-14
+  },
+  {
+    "path": "AIMS-run/nanotubes/zigzag/compression/20.0%/input_files_HSE06_inter/input_files",
+    "metrics": {
+      "path": "AIMS-run/nanotubes/zigzag/compression/20.0%/input_files_HSE06_inter/input_files",
+      "cc_mean_A": 1.431457037785888,
+      "cc_std_A": 0.08402074917077665,
+      "cc_min_A": 1.3449639582718302,
+      "cc_max_A": 1.676169654590932,
+      "cc_CV_pct": 5.869596289158359,
+      "bond_strain_mean_pct": -0.30614379743804526,
+      "all_ecn_mean": 2.7496010623662905,
+      "all_ecn_std": 0.2783207413406841
+    },
+    "max_scalar_error": 6.54531984167761e-13,
+    "max_ring_error": 1.4210854715202004e-14
+  },
+  {
+    "path": "AIMS-run/ribbons/armchair/strain/10.0%/input_files_HSE06_inter/input_files",
+    "metrics": {
+      "path": "AIMS-run/ribbons/armchair/strain/10.0%/input_files_HSE06_inter/input_files",
+      "cc_mean_A": 1.4879957678625482,
+      "cc_std_A": 0.08317388819375557,
+      "cc_min_A": 1.4076400357618117,
+      "cc_max_A": 1.6424906933660586,
+      "cc_CV_pct": 5.589658921761036,
+      "bond_strain_mean_pct": 3.7870790369680694,
+      "all_ecn_mean": 2.6924673274556863,
+      "all_ecn_std": 0.2304400060967429
+    },
+    "max_scalar_error": 5.475619957451272e-13,
+    "max_ring_error": 1.7763568394002505e-15
+  },
+  {
+    "path": "AIMS-run/ribbons/zigzag/compression/7.0%/input_files_HSE06_inter/input_files",
+    "metrics": {
+      "path": "AIMS-run/ribbons/zigzag/compression/7.0%/input_files_HSE06_inter/input_files",
+      "cc_mean_A": 1.4075203106739764,
+      "cc_std_A": 0.05195586675444374,
+      "cc_min_A": 1.350002765376195,
+      "cc_max_A": 1.5124166928604155,
+      "cc_CV_pct": 3.6913049396470314,
+      "bond_strain_mean_pct": -1.8298204122514872,
+      "all_ecn_mean": 2.808980514722722,
+      "all_ecn_std": 0.2664517869875696
+    },
+    "max_scalar_error": 1.3233858453531866e-13,
+    "max_ring_error": 1.4210854715202004e-14
+  },
+  {
+    "path": "AIMS-run/ribbons/zigzag/compression/20.0%/input_files_HSE06_inter/input_files",
+    "metrics": {
+      "path": "AIMS-run/ribbons/zigzag/compression/20.0%/input_files_HSE06_inter/input_files",
+      "cc_mean_A": 1.425810185078187,
+      "cc_std_A": 0.04842974597316132,
+      "cc_min_A": 1.327812661989397,
+      "cc_max_A": 1.496678951907295,
+      "cc_CV_pct": 3.39664749768256,
+      "bond_strain_mean_pct": -0.5134036420197333,
+      "all_ecn_mean": 2.8161259342290363,
+      "all_ecn_std": 0.30376417009590906
+    },
+    "max_scalar_error": 1.1324274851176597e-13,
+    "max_ring_error": 3.552713678800501e-15
+  }
+]

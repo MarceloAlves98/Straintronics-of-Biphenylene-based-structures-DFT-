@@ -1,0 +1,631 @@
+{
+  "verified": "2026-10-16",
+  "user_attestation": "Part of the calculations and analyses used the Extended Graph-Agentic GENIUS framework. This study-specific usage statement comes from the author, not from the seven literature sources.",
+  "references": [
+    {
+      "doi": "10.1038/s41524-026-02241-4",
+      "bibtex_key": "Palheta2026Transformer",
+      "title": "Teaching a transformer to think like a chemist: predicting nanocluster stability",
+      "authors": [
+        {
+          "given": "João Marcos T.",
+          "family": "Palheta"
+        },
+        {
+          "given": "Octavio Rodrigues",
+          "family": "Filho"
+        },
+        {
+          "given": "Mohammad",
+          "family": "Soleymanibrojeni"
+        },
+        {
+          "given": "Alexandre Cavalheiro",
+          "family": "Dias"
+        },
+        {
+          "given": "Diego",
+          "family": "Guedes-Sobrinho"
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Wenzel"
+        },
+        {
+          "given": "Roland",
+          "family": "Aydin"
+        },
+        {
+          "given": "Celso R. C.",
+          "family": "Rêgo"
+        },
+        {
+          "given": "Maurício Jeomar",
+          "family": "Piotrowski"
+        }
+      ],
+      "journal": "npj Computational Materials",
+      "volume": "12",
+      "issue": "1",
+      "pages_or_article_number": "264",
+      "citation_year": 2026,
+      "publisher_url": "https://www.nature.com/articles/s41524-026-02241-4",
+      "role": "DFT plus interpretable transformer application; not a GENIUS architecture paper.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              24
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              24
+            ]
+          ]
+        },
+        "published-print": null
+      }
+    },
+    {
+      "doi": "10.1038/s43246-026-01167-0",
+      "bibtex_key": "Soleymanibrojeni2026GENIUS",
+      "title": "GENIUS: an agentic AI framework for autonomous design and execution of simulation protocols",
+      "authors": [
+        {
+          "given": "Mohammad",
+          "family": "Soleymanibrojeni"
+        },
+        {
+          "given": "Roland",
+          "family": "Aydin"
+        },
+        {
+          "given": "Diego",
+          "family": "Guedes-Sobrinho"
+        },
+        {
+          "given": "Alexandre C.",
+          "family": "Dias"
+        },
+        {
+          "given": "Maurício J.",
+          "family": "Piotrowski"
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Wenzel"
+        },
+        {
+          "given": "Celso Ricardo Caldeira",
+          "family": "Rêgo"
+        }
+      ],
+      "journal": "Communications Materials",
+      "volume": "7",
+      "issue": "1",
+      "pages_or_article_number": "115",
+      "citation_year": 2026,
+      "publisher_url": "https://www.nature.com/articles/s43246-026-01167-0",
+      "role": "Direct GENIUS framework source; published implementation and early-execution benchmark concern Quantum ESPRESSO pw.x.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              29
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              29
+            ]
+          ]
+        },
+        "published-print": null
+      }
+    },
+    {
+      "doi": "10.1038/s41598-026-50998-x",
+      "bibtex_key": "Monteiro2026Sulfur",
+      "title": "Interpretable, physics-informed learning reveals sulfur adsorption and poisoning mechanisms in 13-atom icosahedra nanoclusters",
+      "authors": [
+        {
+          "given": "Raiane Ferreira",
+          "family": "Monteiro"
+        },
+        {
+          "given": "João Marcos T.",
+          "family": "Palheta"
+        },
+        {
+          "given": "Tulio Gnoatto",
+          "family": "Grison"
+        },
+        {
+          "given": "Octávio Rodrigues",
+          "family": "Filho"
+        },
+        {
+          "given": "Renato Luis Tame",
+          "family": "Parreira"
+        },
+        {
+          "given": "Diego",
+          "family": "Guedes-Sobrinho"
+        },
+        {
+          "given": "Celso R. C.",
+          "family": "Rêgo"
+        },
+        {
+          "given": "Alexandre C.",
+          "family": "Dias"
+        },
+        {
+          "given": "Krys Elly de Araújo",
+          "family": "Batista"
+        },
+        {
+          "given": "Maurício J.",
+          "family": "Piotrowski"
+        }
+      ],
+      "journal": "Scientific Reports",
+      "volume": "16",
+      "issue": "1",
+      "pages_or_article_number": "14174",
+      "citation_year": 2026,
+      "publisher_url": "https://www.nature.com/articles/s41598-026-50998-x",
+      "role": "DFT plus interpretable machine-learning application; GENIUS grant name in funding does not establish framework use.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              4
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              4
+            ]
+          ]
+        },
+        "published-print": null
+      }
+    },
+    {
+      "doi": "10.1002/aenm.202102638",
+      "bibtex_key": "Schaarschmidt2022Workflow",
+      "title": "Workflow Engineering in Materials Design within the BATTERY 2030+ Project",
+      "authors": [
+        {
+          "given": "Joerg",
+          "family": "Schaarschmidt"
+        },
+        {
+          "given": "Jie",
+          "family": "Yuan"
+        },
+        {
+          "given": "Timo",
+          "family": "Strunk"
+        },
+        {
+          "given": "Ivan",
+          "family": "Kondov"
+        },
+        {
+          "given": "Sebastiaan P.",
+          "family": "Huber"
+        },
+        {
+          "given": "Giovanni",
+          "family": "Pizzi"
+        },
+        {
+          "given": "Leonid",
+          "family": "Kahle"
+        },
+        {
+          "given": "Felix T.",
+          "family": "Bölle"
+        },
+        {
+          "given": "Ivano E.",
+          "family": "Castelli"
+        },
+        {
+          "given": "Tejs",
+          "family": "Vegge"
+        },
+        {
+          "given": "Felix",
+          "family": "Hanke"
+        },
+        {
+          "given": "Tilmann",
+          "family": "Hickel"
+        },
+        {
+          "given": "Jörg",
+          "family": "Neugebauer"
+        },
+        {
+          "given": "Celso R. C.",
+          "family": "Rêgo"
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Wenzel"
+        }
+      ],
+      "journal": "Advanced Energy Materials",
+      "volume": "12",
+      "issue": "17",
+      "pages_or_article_number": "2102638",
+      "citation_year": 2022,
+      "publisher_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202102638",
+      "role": "Workflow-engineering perspective; final issue year 2022, first online 2021.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              12,
+              16
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              12,
+              16
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.3389/fmats.2022.877597",
+      "bibtex_key": "Rego2022SimStack",
+      "title": "SimStack: An Intuitive Workflow Framework",
+      "authors": [
+        {
+          "given": "Celso R. C.",
+          "family": "Rêgo"
+        },
+        {
+          "given": "Jörg",
+          "family": "Schaarschmidt"
+        },
+        {
+          "given": "Tobias",
+          "family": "Schlöder"
+        },
+        {
+          "given": "Montserrat",
+          "family": "Penaloza-Amion"
+        },
+        {
+          "given": "Saientan",
+          "family": "Bag"
+        },
+        {
+          "given": "Tobias",
+          "family": "Neumann"
+        },
+        {
+          "given": "Timo",
+          "family": "Strunk"
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Wenzel"
+        }
+      ],
+      "journal": "Frontiers in Materials",
+      "volume": "9",
+      "issue": null,
+      "pages_or_article_number": "877597",
+      "citation_year": 2022,
+      "publisher_url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2022.877597/full",
+      "role": "Reusable graphical workflow framework with remote HPC execution; not LLM-agent GENIUS.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              5,
+              31
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2022,
+              5,
+              31
+            ]
+          ]
+        },
+        "published-print": null
+      }
+    },
+    {
+      "doi": "10.1039/d3ta06054c",
+      "bibtex_key": "Soleymanibrojeni2024SEI",
+      "title": "An active learning approach to model solid-electrolyte interphase formation in Li-ion batteries",
+      "authors": [
+        {
+          "given": "Mohammad",
+          "family": "Soleymanibrojeni"
+        },
+        {
+          "given": "Celso Ricardo",
+          "family": "Caldeira Rego"
+        },
+        {
+          "given": "Meysam",
+          "family": "Esmaeilpour"
+        },
+        {
+          "given": "Wolfgang",
+          "family": "Wenzel"
+        }
+      ],
+      "journal": "Journal of Materials Chemistry A",
+      "volume": "12",
+      "issue": "4",
+      "pages_or_article_number": "2249-2266",
+      "citation_year": 2024,
+      "publisher_url": "https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta06054c",
+      "role": "Active learning and kinetic Monte Carlo materials application; final citation year 2024, first online 2023.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "published-print": null
+      }
+    },
+    {
+      "doi": "10.1002/adem.202402149",
+      "bibtex_key": "Bekemeier2025MaterialDigital",
+      "title": "Advancing Digital Transformation in Material Science: The Role of Workflows Within the MaterialDigital Initiative",
+      "authors": [
+        {
+          "given": "Simon",
+          "family": "Bekemeier"
+        },
+        {
+          "given": "Celso Ricardo",
+          "family": "Caldeira Rêgo"
+        },
+        {
+          "given": "Han Lin",
+          "family": "Mai"
+        },
+        {
+          "given": "Ujjal",
+          "family": "Saikia"
+        },
+        {
+          "given": "Osamu",
+          "family": "Waseda"
+        },
+        {
+          "given": "Markus",
+          "family": "Apel"
+        },
+        {
+          "given": "Felix",
+          "family": "Arendt"
+        },
+        {
+          "given": "Alexander",
+          "family": "Aschemann"
+        },
+        {
+          "given": "Bernd",
+          "family": "Bayerlein"
+        },
+        {
+          "given": "Robert",
+          "family": "Courant"
+        },
+        {
+          "given": "Gordian",
+          "family": "Dziwis"
+        },
+        {
+          "given": "Florian",
+          "family": "Fuchs"
+        },
+        {
+          "given": "Ulrich",
+          "family": "Giese"
+        },
+        {
+          "given": "Kurt",
+          "family": "Junghanns"
+        },
+        {
+          "given": "Mohamed",
+          "family": "Kamal"
+        },
+        {
+          "given": "Lukas",
+          "family": "Koschmieder"
+        },
+        {
+          "given": "Sebastian",
+          "family": "Leineweber"
+        },
+        {
+          "given": "Marc",
+          "family": "Luger"
+        },
+        {
+          "given": "Marco",
+          "family": "Lukas"
+        },
+        {
+          "given": "Jürgen",
+          "family": "Maas"
+        },
+        {
+          "given": "Jana",
+          "family": "Mertens"
+        },
+        {
+          "given": "Björn",
+          "family": "Mieller"
+        },
+        {
+          "given": "Ludger",
+          "family": "Overmeyer"
+        },
+        {
+          "given": "Norbert",
+          "family": "Pirch"
+        },
+        {
+          "given": "Jan",
+          "family": "Reimann"
+        },
+        {
+          "given": "Sebastian",
+          "family": "Schröck"
+        },
+        {
+          "given": "Philipp",
+          "family": "Schulze"
+        },
+        {
+          "given": "Jörg",
+          "family": "Schuster"
+        },
+        {
+          "given": "Alexander",
+          "family": "Seidel"
+        },
+        {
+          "given": "Oleg",
+          "family": "Shchyglo"
+        },
+        {
+          "given": "Marek",
+          "family": "Sierka"
+        },
+        {
+          "given": "Frank",
+          "family": "Silze"
+        },
+        {
+          "given": "Simon",
+          "family": "Stier"
+        },
+        {
+          "given": "Marvin",
+          "family": "Tegeler"
+        },
+        {
+          "given": "Jörg F.",
+          "family": "Unger"
+        },
+        {
+          "given": "Matthias",
+          "family": "Weber"
+        },
+        {
+          "given": "Tilmann",
+          "family": "Hickel"
+        },
+        {
+          "given": "Jörg",
+          "family": "Schaarschmidt"
+        }
+      ],
+      "journal": "Advanced Engineering Materials",
+      "volume": "27",
+      "issue": "8",
+      "pages_or_article_number": "2402149",
+      "citation_year": 2025,
+      "publisher_url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adem.202402149",
+      "role": "Workflow sharing, standards and interoperability initiative; not GENIUS architecture.",
+      "deposited_publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              13
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              13
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              4
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "missing_extension_reproducibility_details": [
+    "Version/commit and accessible location of the Extended Graph-Agentic implementation.",
+    "Specific calculation and analysis stages/run IDs handled by that implementation.",
+    "FHI-aims/postprocessing adapters, agent/model configuration and knowledge-graph version actually used.",
+    "Available workflow records, validation checks and human review responsibilities."
+  ]
+}
